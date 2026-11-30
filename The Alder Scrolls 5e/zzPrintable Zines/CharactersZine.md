@@ -32,17 +32,17 @@ Use the following steps to create a character.
 Roll six d6s and allocate each die to a different ability, choosing how to allocate them or doing it at random. Use the table below to determine their abilities. Then allocate 2 points to your abilities, with each point granting +1. You can allocate both points to the same ability for a +2 bonus.
 
 | d6  | Ability Score |
-| --- | ------------- |
-| 1   | -1            |
-| 2   | +0            |
-| 3-4 | +1            |
-| 5-6 | +2            |
+| :-: | :-----------: |
+|  1  |      -1       |
+|  2  |      +0       |
+| 3-4 |      +1       |
+| 5-6 |      +2       |
 
-If you did not roll at least one 5 on your six d6 rolls, you may re-roll.
+If you did not roll at least one 5 or 6 on your six d6 rolls, you may re-roll.
 
 ## Class
 
-Choose one of the available Classes that fits with your character's abilities.
+Choose one of the available classes that fits with your character's abilities.
 
 ## Ancestry
 
@@ -59,10 +59,10 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 **Elven Background.** Pick one of the following options.
 
 - **Fleet of Foot.** You gain proficiency with Dexterity saves and one related skill. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
-- **Resilient Body.** You gain proficiency with Constitution saves and one related skill. If your class grants you proficiency with such saves, you instead gain expertise with them.
-- **Wizened Mind.** You gain proficiency with Wisdom saves and one related skill. If your class grants you proficiency with such saves, you instead gain expertise with them.
+- **Resilient Body.** You gain proficiency with Constitution saves and Athletics. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
+- **Wizened Mind.** You gain proficiency with Wisdom saves and one related skill. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
 
-**Arcane Soul.** You know one cantrip of your choice from any spell list. Choose any stat as your casting stat for it.
+**Arcane Soul.** You can detect magic at will.
 
 ### Human
 
@@ -78,16 +78,20 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 ### Orc
 
-**Orcish Determination.** On your turn, you can enter a focused, determined state. For the next 10 minutes you gain advantage on all attacks, checks, and saving throws. You also gain a bonus to damage rolls equal to half your level (minimum +1). Once you use this feature, you cannot use it again until you finish a long rest.
+**Determination.** On your turn, you can enter a focused, determined state. For the next 10 minutes you gain advantage on all attacks, checks, and saving throws. You also gain a bonus to damage rolls equal to half your level (minimum +1). Once you use this feature, you cannot use it again until you finish a long rest.
 
 **Indomitable.** On your turn, you can tap into a well of energy and toughness. You regain 1d8 + your Constitution modifier hit points. This amount increases by 1d8 when you reach level 5 (2d8) and 9 (3d8). Once you use this feature, you cannot use it again until you finish a long rest.
+
+```{=latex}
+\onecolumn
+```
 
 ## Background
 
 You have decided to embark on a life of adventure. Why grind away at a mundane career when you can risk life and limb in search of treasures hidden in monster infested holes in the ground? You background grants a unique narrative benefit to your character that improves as you gain experience and levels.
 
 | Background | Benefit                                                                                                                                                                                                                                                                                     |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Acolyte    | You are trained in the rites and rituals of a particular faith.                                                                                                                                                                                                                             |
 | Alchemist  | You know how to craft basic potions.                                                                                                                                                                                                                                                        |
 | Blacksmith | You know how to craft basic weapons and armor.                                                                                                                                                                                                                                              |
@@ -115,20 +119,14 @@ Common, Old Common, Common Sign Language, High Elvish, Dark Elvish, Wood Elvish,
 
 ## Star Sign
 
-Choose your Star Sign, what constellation were you born under?
-
-## Equipment
-
-You start with a belt pouch, and a pack of choice. Each starter pack contains basic adventurer equipment like torches and rations along with a few special items tailored to their specific context. Your class grants you starting weapons and armor. When in doubt, choose either the traveler's pack or the dungeoneer's pack. Backgrounds without a specialized pack are expected to choose one of those also.
-
-```{=latex}
-\onecolumn
-```
+Choose your star sign, what constellation were you born under?
 
 ## Starter Packs
 
+You start with a belt pouch, and a pack of choice. Each starter pack contains basic adventurer equipment like torches and rations along with a few special items tailored to their specific context. Your class grants you starting weapons and armor. When in doubt, choose either the traveler's pack or the dungeoneer's pack. Backgrounds without a specialized pack are expected to choose one of those also.
+
 | Pack              | Bonus Specialty Items                                                 |
-| ----------------- | --------------------------------------------------------------------- |
+|-------------------|-----------------------------------------------------------------------|
 | Acolyte's Pack    | Incense, Censer, Vestments, Sacred Book, Pencil                       |
 | Alchemist's Pack  | Book of Formulae, 6 empty vials, Mortar & Pestle, Alembic             |
 | Burglar's Pack    | Crowbar, Thieves' Tools, Bag of ball bearings, 10 caltrops            |
@@ -179,15 +177,11 @@ If you try carrying too much weight, it slows you down.
 
 **Encumbered.** If you are carrying above your weight limit, you are encumbered. While encumbered, on your turn you can either move or use an action, not both. You have disadvantage on all rolls, and attacks against you have advantage. If you try carrying more than double your limit, you cannot move or use actions in addition to the other penalties listed above.
 
-```{=latex}
-\onecolumn
-```
-
 ## Weapons
 
-The weapons table after this section summarizes the armaments you can purchase. The table features several headers, starting with the weapon's name.
+The weapons table below summarizes the armaments you can purchase. The table features several headers, starting with the weapon's name.
 
-**Category.** Every weapon falls into a category: Blade, Blunt, Bow, Mechanical, Polearm, and Shield.
+**Category.** Every weapon falls into a category: Blade, Blunt, Bow, Mechanical, Polearm, and Shield. Gaining proficiency with bows costs two weapon proficiency "slots".
 
 **Damage.** The table lists the amount of damage a weapon deals as well as the type of that damage. Weapons deal either bludgeoning, slashing, or piercing damage based on their category. Blades can do slashing or piercing damage, blunt does bludgeoning damage, etc.
 
@@ -197,12 +191,16 @@ The weapons table after this section summarizes the armaments you can purchase. 
 
 **Price.** The item's cost.
 
+```{=latex}
+\onecolumn
+```
+
 | Weapon         | Category   | Damage | Hands | Properties                    | Price |
 | -------------- | ---------- | ------ | ----- | ----------------------------- | ----- |
 | Club           | Blunt      | 1d4    | One   | Light, Melee                  | 1sp   |
 | Mace           | Blunt      | 1d6    | One   | Melee                         | 5gp   |
 | Warhammer      | Blunt      | 1d8    | One   | Melee                         | 10gp  |
-| Maul           | Blunt      | 1d12   | Two   | Melee                         | 15gp  |
+| Maul           | Blunt      | 1d12   | Two   | Melee, Heavy                  | 15gp  |
 | Staff          | Polearm    | 1d6    | One   | Melee                         | 2 sp  |
 | Spear          | Polearm    | 1d6    | One   | Melee, Thrown                 | 5 gp  |
 | Halberd        | Polearm    | 1d10   | Two   | Melee, Reach                  | 10 gp |
@@ -212,15 +210,19 @@ The weapons table after this section summarizes the armaments you can purchase. 
 | Sabre          | Blade      | 1d6    | One   | Finesse, Light, Melee         | 10 gp |
 | Longsword      | Blade      | 1d8    | One   | Melee                         | 15 gp |
 | Rapier         | Blade      | 1d8    | One   | Finesse, Melee                | 15 gp |
-| Greataxe       | Blade      | 1d12   | Two   | Melee                         | 20 gp |
-| Greatsword     | Blade      | 2d6    | Two   | Melee                         | 30 gp |
-| Sling          | Bow        | 1d4    | One   | Ammo (bullets), Ranged        | 1 sp  |
-| Shortbow       | Bow        | 1d6    | Two   | Ammo (arrows), Ranged         | 2 gp  |
-| Longbow        | Bow        | 1d8    | Two   | Ammo (arrows), Ranged         | 3 gp  |
-| Hand Crossbow  | Mechanical | 1d6    | One   | Ammo (bolts), Ranged          | 15 gp |
-| Heavy Crossbow | Mechanical | 1d8    | Two   | Ammo (bolts), Ranged          | 25 gp |
+| Greataxe       | Blade      | 1d12   | Two   | Melee, Heavy                  | 20 gp |
+| Greatsword     | Blade      | 2d6    | Two   | Melee, Heavy                  | 30 gp |
+| Sling          | Bow        | 1d4    | One   | Ammo, Ranged (120')           | 1 sp  |
+| Shortbow       | Bow        | 1d6    | Two   | Ammo, Ranged (120'), Fast     | 2 gp  |
+| Longbow        | Bow        | 1d8    | Two   | Ammo, Ranged (300')           | 3 gp  |
+| Light Crossbow | Mechanical | 1d6    | One   | Ammo, Ranged (60'), Loading   | 15 gp |
+| Heavy Crossbow | Mechanical | 1d8    | Two   | Ammo, Ranged (60'), Loading   | 25 gp |
 | Small Shield   | Shield     | ——     | One   | Melee                         | 5gp   |
 | Large Shield   | Shield     | 1d4    | One   | Melee                         | 10gp  |
+
+```{=latex}
+\twocolumn
+```
 
 ## Weapon Properties
 
@@ -228,17 +230,27 @@ This section details the different weapon properties.
 
 **Ammo.** This ranged weapon consumes the listed ammo each time you use it to attack. You draw and ready the ammo as part of attacking with it. If you don't have that ammo, you can't attack with that weapon. The prices for these weapons includes 20 pieces of ammo.
 
+**Fast.** When you make an attack with this weapon, you can make two attacks in rapid succession. If you do, roll the damage die with advantage.
+
 **Finesse.** When you make an attack with this weapon, you can use your Dexterity modifier in place of Strength for attack and damage rolls.
+
+**Heavy.** If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to your Strength modifier. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.
 
 **Light.** Some features and abilities specify the use of a light weapon, mainly two-weapon fighting.
 
+**Loading.** You must spend 30 feet of movement to reload this weapon. If you have less than 30 feet of movement remaining, you can still reload but your next attack is made with disadvantage.
+
 **Melee.** This weapon can be used to make melee attacks.
 
-**Ranged.** This weapon can be used to make ranged attacks against targets within 300 feet. You use your Dexterity modifier for ranged attack and damage rolls.
+**Ranged.** This weapon can be used to make ranged attacks against targets within the listed range. You use your Dexterity modifier for ranged attack and damage rolls.
 
 **Reach.** This long weapon adds 5 feet to your reach.
 
 **Thrown.** This weapon can be used to make ranged attacks against targets within 30 feet.
+
+```{=latex}
+\newpage
+```
 
 ## Armor and Shields
 
@@ -255,6 +267,10 @@ The armor listings below summarize the protection you can purchase. The descript
 **Disadvantage.** While wearing the armor, you have disadvantage on the listed checks and saves.
 
 **Price.** The item's cost.
+
+```{=latex}
+\onecolumn
+```
 
 | Armor         | Strength | Weight |        AC        | Disadvantage                                                  |    Price |
 | ------------- | :------: | :----: | :--------------: | :------------------------------------------------------------ | -------: |
@@ -357,3 +373,45 @@ Mortals born under a certain sign are thought to have certain characteristics gr
 *The Serpent has no month. It wanders through the sky at will, unbound to the calendar, and its appearance is said to herald upheaval.*
 
 **Star-Cursed.** You are severed spiritually from others, but yearn to be connected. You are comfortable in silence and emptiness. You feel a latent power rests deep within you, destined to be awoken one day. Until then, you can't help but envy the connection shared by those around you. One day, you can't help but feel that everything will change.
+
+```{=latex}
+\newpage
+```
+
+# Talents
+
+Talents are special features that you can use to customize your character.
+
+**Optional Rule.** Talents are an optional rule. You can ignore them in a game where you prefer streamlined, simpler characters. The DM might also customize the list of available talents to reflect the campaign setting and tone.
+
+**Gaining Talents.** You can gain a talent whenever there is an extended period of downtime in a campaign after finishing an arc. You can gain at most 1 talent prior to level 5 and 2 talents prior to level 9. The DM may allow you to start with a talent at level 1 at the cost of reducing your starting HP by an amount they deem is fair.
+
+**Prerequisites.** Some talents require proficiency in a skill, weapon, or other specific attributes of your character. Some talents also have a minimum level.
+
+# Basic Talents
+
+## Customizer
+
+**Prerequisite:** Level 10 or higher
+
+Work with the DM to create an ability unique to your character!
+
+## Skill Training
+
+**Prerequisite:** Intelligence +1 or higher
+
+You gain proficiency with a skill, or expertise in a skill that you are already proficient with.
+
+## Unorthodox Caster
+
+**Prerequisite:** Spellcasting class feature
+
+Change you casting ability from whatever it is to be Intelligence, Wisdom, or Charisma instead.
+
+*This should be taken for narrative reasons only.*
+
+## Weapon Training
+
+**Prerequisite:** Strength or Dexterity +1 or higher
+
+You gain proficiency with a weapon category of your choice.
