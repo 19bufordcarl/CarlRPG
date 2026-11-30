@@ -1,6 +1,6 @@
-# Mystic (Lore)
+# Lore Mystic
 
-## Core Mystic (Lore) Traits
+## Core Lore Mystic Traits
 
 | **Primary Ability**            | Intelligence                             |
 | ------------------------------ | ---------------------------------------- |
@@ -10,7 +10,7 @@
 | **Weapon Proficiencies**       | Choose 1 category                        |
 | **Starting Equipment**         | Breastplate, 2 Daggers, Staff, Orb, Robe |
 
-## Mystic (Lore) Features
+## Lore Mystic Features
 
 | Level | Proficiency | Class Features                 |
 | ----- | ----------- | ------------------------------ |
@@ -18,7 +18,7 @@
 | 2     | +2          | —                              |
 | 3     | +2          | Ability Bonus                  |
 | 4     | +2          | —                              |
-| 5     | +2          | Wise and Studied               |
+| 5     | +2          | —                              |
 | 6     | +2          | —                              |
 | 7     | +2          | Ability Bonus                  |
 | 8     | +2          | —                              |
@@ -27,7 +27,7 @@
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Mystic (Lore) spell list. Intelligence is your casting ability. You know two cantrips.
+You can cast spells from the Lore Mystic spell list. Intelligence is your casting ability. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -56,15 +56,11 @@ You can spend 10 minutes in quiet meditation, studying a page of text written in
 
 You gain a +1 bonus to two different abilities of your choice.
 
-## Level 5: Wise and Studied
-
-When you fail a check using Intelligence or Wisdom, you may immediately try again using the other ability without using an action. Once you use this feature, you cannot use it again until you complete a long rest.
-
 ## Level 7: Ability Bonus
 
 You gain a +1 bonus to two different abilities of your choice.
 
-## Mystic (Lore) Spells
+## Lore Mystic Spells
 
 The tables are numbered for random spell selection.
 
@@ -120,7 +116,7 @@ The tables are numbered for random spell selection.
 | 7   | Spirit Guardians |
 | 8   | Water Breathing  |
 
-# Mystic (Lore) Spell List
+# Lore Mystic Spell List
 
 Spells descriptions are listed below.
 
@@ -340,7 +336,7 @@ An object you touch sheds dim light in a 30-foot radius and Dim Light for an add
 
 **Duration:** 8 hours
 
-You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Dexterity modifier.
+You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Wisdom modifier. The spell ends if you cast it again.
 
 ---
 

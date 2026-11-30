@@ -1,35 +1,35 @@
-# Druid
+# Druid Shifter
 
-## Core Druid Traits
+## Core Druid Shifter Traits
 
 | **Primary Ability**            | Wisdom                                     |
 | ------------------------------ | ------------------------------------------ |
-| **Hit Points**                 | 1d4                                        |
+| **Hit Points**                 | 1d6                                        |
 | **Saving Throw Proficiencies** | Intelligence, Wisdom                       |
 | **Skill Proficiencies**        | Choose 2 skills                            |
 | **Weapon Proficiencies**       | Choose 1 category                          |
 | **Starting Equipment**         | Padded Jacket, Robe, Staff, Thorny Circlet |
 
-## Druid Features
+## Druid Shifter Features
 
-| Level | Proficiency | Class Features                       |
-| ----- | ----------- | ------------------------------------ |
-| 1     | +2          | Spellcasting, Wild Shape, Beast Bond |
-| 2     | +2          | —                                    |
-| 3     | +2          | Ability Bonus                        |
-| 4     | +2          | —                                    |
-| 5     | +2          | —                                    |
-| 6     | +2          | —                                    |
-| 7     | +2          | Ability Bonus                        |
-| 8     | +2          | —                                    |
-| 9     | +3          | —                                    |
-| 10    | +3          | —                                    |
+| Level | Proficiency | Class Features         |
+| ----- | ----------- | ---------------------- |
+| 1     | +2          | Wild Shape, Beast Bond |
+| 2     | +2          | —                      |
+| 3     | +2          | Ability Bonus          |
+| 4     | +2          | —                      |
+| 5     | +2          | —                      |
+| 6     | +2          | —                      |
+| 7     | +2          | Ability Bonus          |
+| 8     | +2          | —                      |
+| 9     | +3          | —                      |
+| 10    | +3          | —                      |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Druid spell list. Wisdom is your casting ability. You know two cantrips.
+You can cast spells from the Druid Shifter spell list. Wisdom is your casting ability. You know two cantrips.
 
-You prepare a number of spells equal to your Intelligence modifier. You may change your prepared spells after an extended period of downtime.
+You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
 You regain all expended spell slots when you finish a long rest. Once per day, you may regain 1 expended spell slot when you finish a short rest.
 
@@ -39,14 +39,14 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 | ----- | --- | --- | --- |
 | 1     | 2   | –   | –   |
 | 2     | 2   | –   | –   |
-| 3     | 3   | –   | –   |
-| 4     | 3   | –   | –   |
-| 5     | 4   | 2   | –   |
-| 6     | 4   | 2   | –   |
-| 7     | 4   | 3   | –   |
-| 8     | 4   | 3   | –   |
-| 9     | 4   | 3   | 2   |
-| 10    | 4   | 3   | 2   |
+| 3     | 2   | –   | –   |
+| 4     | 2   | –   | –   |
+| 5     | 3   | –   | –   |
+| 6     | 3   | –   | –   |
+| 7     | 3   | –   | –   |
+| 8     | 3   | –   | –   |
+| 9     | 4   | 2   | –   |
+| 10    | 4   | 2   | –   |
 
 ## Level 1: Wild Shape
 
@@ -54,7 +54,7 @@ As an action, you can transform into a beast you have seen. While transformed, y
 
 You can remain transformed for up to 1 hour, and you can transform back as an action. Once you use this feature, you can't use it again until you finish a short rest.
 
-Several beast forms are detailed at the bottom of the class description. A form requires the druid be a certain level to transform into them. When you transform, any non-metal items you are wearing or carrying can meld into your new form, while metallic items drop to the ground.
+Several beast forms are detailed at the bottom of the class description. A form requires the Druid Shifter be a certain level to transform into them. When you transform, any non-metal items you are wearing or carrying can meld into your new form, while metallic items drop to the ground.
 
 ## Level 1: Beast Bond
 
@@ -70,7 +70,7 @@ You gain a +1 bonus to two different abilities of your choice.
 
 ## Wild Shape Forms
 
-Each form lists a level. You can only transform into a form whose level is less than or equal to your druid level.
+Each form lists a level. You can only transform into a form whose level is less than or equal to your Druid Shifter level.
 
 **Damage.** The feature lists the damage dice an attack uses. You also may add the form's Strength or Dexterity modifier to the roll, whichever is higher.
 
@@ -80,7 +80,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Wolf
 
->***Level 1 Form***
+> ***Level 1 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
@@ -102,7 +102,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Rat
 
->***Level 1 Form***
+> ***Level 1 Form***
 
 |     Stat     |        Value         |
 | :----------: | :------------------: |
@@ -122,7 +122,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Fish
 
->***Level 2 Form***
+> ***Level 2 Form***
 
 |     Stat     |       Value        |
 | :----------: | :----------------: |
@@ -142,7 +142,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Bird
 
->***Level 4 Form***
+> ***Level 4 Form***
 
 |     Stat     |       Value        |
 | :----------: | :----------------: |
@@ -160,7 +160,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Bear
 
->***Level 8 Form***
+> ***Level 8 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
@@ -184,7 +184,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Sabre Tooth Tiger
 
->***Level 10 Form***
+> ***Level 10 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
@@ -206,49 +206,54 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ---
 
-## Druid Spells
+## Druid Shifter Spells
 
 The tables are numbered to allow quick generation of spells known for a new character.
 
 ### Cantrips
 
-| d4  | Cantrip      |
-| --- | ------------ |
-| 1   | Light        |
-| 2   | Mending      |
-| 3   | Ray of Frost |
-| 4   | Thaumaturgy  |
+| d6  | Cantrip         |
+| --- | --------------- |
+| 1   | Druidcraft      |
+| 2   | Light           |
+| 3   | Mending         |
+| 4   | Ray of Frost    |
+| 5   | Spare the Dying |
+| 6   | Thorn Whip      |
 
 ### Level 1 Spells
 
-| d4  | Level 1      |
-| --- | ------------ |
-| 1   | Cure Wounds  |
-| 2   | Detect Magic |
-| 3   | Entangle     |
-| 4   | Wall of Fog  |
+| d4  | Level 1        |
+| --- | -------------- |
+| 1   | Cure Wounds    |
+| 2   | Detect Magic   |
+| 3   | Entangle       |
+| 4   | Hail of Thorns |
+| 5   | Thunderwave    |
+| 6   | Wall of Fog    |
 
 ### Level 2 Spells
 
 | d4  | Level 2           |
 | --- | ----------------- |
-| 1   | Levitate          |
-| 2   | Restorative Touch |
-| 3   | See Invisibility  |
-| 4   | Silence           |
+| 1   | Augury            |
+| 2   | Levitate          |
+| 3   | Restorative Touch |
+| 4   | See Invisibility  |
+| 5   | Spike Growth      |
+| 6   | Warding Wind      |
 
-### Level 3 Spells
-
-| d4  | Level 3         |
-| --- | --------------- |
-| 1   | Fly             |
-| 2   | Lightning Bolt  |
-| 3   | Revivify        |
-| 4   | Water Breathing |
-
-# Druid Spell List
+# Druid Shifter Spell List
 
 Spells descriptions are listed below.
+
+---
+
+## Augury
+
+**Level:** 2
+
+You receive an omen from mystical forces about the results of a course of action that you plan to take within the next 30 minutes. The DM chooses whether to answer weal, woe, or a mix of the two, depending on the most likely outcome of the action.
 
 ---
 
@@ -276,6 +281,18 @@ You see the presence of magical effects within 30 feet on objects that are visib
 
 ---
 
+## Druidcraft
+
+**Level:** Cantrip
+
+**Range:** 30 feet
+
+**Duration:** 10 minutes
+
+Whispering to the spirits of nature, you cause a minor natural wonder within range. Some useful examples include: cause an orb to predict the weather, create an ominous sound of nature such as a lion's roar, change the coloration of nearby flora, bond to a friendly beast to feel its emotions, cause a flower to blossom, etc. The effect must be centered around nature and cannot cause direct harm. The spell ends if you cast it again.
+
+---
+
 ## Entangle
 
 **Level:** 1
@@ -290,17 +307,15 @@ A restrained creature can take an action on their turn to repeat the save. On a 
 
 ---
 
-## Fly
+## Hail of Thorns
 
-**Level:** 3
+**Level:** 1
 
-**Range:** Touch
+**Range:** Self
 
-**Duration:** Concentration, up to 10 minutes
+A hail of magical thorns erupts from your palms. Each creature in a 15-foot cone projected from you makes a Dexterity saving throw, taking 2d10 piercing damage on a failed save or half damage on a successful one.
 
-You touch a willing creature. For the duration, the target gains a fly speed.
-
-When the spell ends, the target falls if it is still aloft unless it can stop the fall.
+The damage increases to 3d10 piercing damage if you use a level 2 slot and 4d10 piercing damage if you use a level 3 slot.
 
 ---
 
@@ -329,16 +344,6 @@ When the spell ends, the target floats gently to the ground if it is still aloft
 **Duration:** 1 hour
 
 An object you touch sheds dim light in a 30-foot radius and Dim Light for an additional 20 feet. The spell ends if you cast it again.
-
----
-
-## Lightning Bolt
-
-**Level:** 3
-
-**Range:** 300 feet
-
-You can make ranged spell attacks against up to three targets. The damage is 6d10 lightning damage if you attack three targets, 8d10 lightning damage if you attack two, or 10d10 lightning damage if you attack one. If the attack misses, the target takes half damage.
 
 ---
 
@@ -374,16 +379,6 @@ You touch a creature and end one condition on it: blinded, paralyzed, or poisone
 
 ---
 
-## Revivify
-
-**Level:** 3
-
-**Range:** Touch
-
-You touch a creature. If that creature died within the last minute, it returns to life, restores one failed death save, and regains 1 hit point. It cannot restore failed death saves again until it finishes a long rest.
-
----
-
 ## See Invisibility
 
 **Level:** 2
@@ -396,27 +391,37 @@ You see creatures and objects that are invisible as if they were visible.
 
 ---
 
-## Silence
-
-**Level:** 2
-
-**Range:** 120 feet
-
-**Duration:** Concentration, up to 10 minutes
-
-No sound can be created within or pass through a 20-foot-radius sphere centered on a point you choose within range. Any creature or object entirely inside the sphere has immunity to thunder damage. Spells cannot be cast in the spell's area.
-
----
-
-## Thaumaturgy
+## Spare the Dying
 
 **Level:** Cantrip
 
 **Range:** 30 feet
 
-**Duration:** Up to 1 minute
+Choose a living creature within range that has 0 hit points. It regains 1 hit point.
 
-You manifest a minor wonder within range. You can create minor illusions, alter one of your physical traits, change the sound or volume of your voice, and otherwise make cosmetic changes to yourself or an object in range. The spell ends if you cast it again.
+---
+
+## Spike Growth
+
+**Level:** 2
+
+**Range:** 120 feet
+
+The ground in a 20-foot radius centered on a point within range twists and sprouts hard spikes and thorns. The area becomes difficult terrain for the duration. When a creature moves into or within the area, it takes 2d4 piercing damage for every 5 feet it travels.
+
+The transformation of the ground is camouflaged to look natural. Any creature that can't see the area at the time the spell is cast must make a Wisdom (Perception) check against your spell save DC to recognize the terrain as hazardous before entering it.
+
+---
+
+## Thorn Whip
+
+**Level:** Cantrip
+
+**Range:** 30 feet
+
+A vine or whip you are holding becomes covered in magical vines and thorns and grows to 30 feet in length. Make a melee spell attack against a target within range. If the attack hits, the creature takes 1d6 piercing damage, and if the creature is Large or smaller, you pull the creature up to 10 feet closer to you.
+
+The damage increases to 2d6 at level 5 and 3d6 at level 9.
 
 ---
 
@@ -432,12 +437,20 @@ You create a thick, billowing wall of fog that blocks sight and sound. It is one
 
 ---
 
-## Water Breathing
+## Warding Wind
 
-**Level:** 3
+**Level:** 2
 
-**Range:** 30 feet
+**Range:** Self
 
-**Duration:** 24 hours
+**Duration:** Concentration, up to 10 minutes
 
-This spell grants up to ten willing creatures of your choice within range the ability to breathe underwater until the spell ends. Affected creatures also retain their normal mode of respiration.
+A strong wind (20 miles per hour) blows around you in a 10-foot radius and moves with you, remaining centered on you. The wind lasts for the spell's duration.
+
+The wind has the following effects:
+
+- It deafens you and other creatures in its area.
+- It extinguishes unprotected flames in its area that are torch-sized or smaller.
+- The area is difficult terrain for creatures other than you.
+- The attack rolls of ranged weapon attacks have disadvantage if they pass in or out of the wind.
+- It hedges out vapor, gas, and fog that can be dispersed by strong wind.

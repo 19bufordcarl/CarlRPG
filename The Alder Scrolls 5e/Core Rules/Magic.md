@@ -18,6 +18,8 @@ You must be able to use the magic action to cast a spell. If you cannot do so, y
 
 Each type of spell uses a specific ability modifier to alter its effect. When making an attack with a spell, your attack bonus equals the spellcasting ability modifier + your proficiency modifier. Your spell save DC is 8 + your proficiency bonus + the spellcasting ability modifier.
 
+Magical abilities that reference a casting stat also use this bonus and DC even if they are not specifically spells.
+
 ## Spell Descriptions
 
 Each spell is defined by the following elements.

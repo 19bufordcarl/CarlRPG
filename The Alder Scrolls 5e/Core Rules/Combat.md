@@ -40,13 +40,13 @@ Size determines how much space a creature takes up. If a creature somehow is in 
 Size also determines reach, the distance at which a creature can make melee attacks. The table below lists size and the space a creature takes up. Space gives the length in feet of a cube that represents the space the creature fills.
 
 | Size       | Reach | Space |
-| ---------- | ----- | ----- |
-| Tiny       | 5     | 2.5   |
-| Small      | 5     | 5     |
-| Medium     | 5     | 5     |
-| Large      | 10    | 10    |
-| Huge       | 15    | 15    |
-| Gargantuan | 20    | 20    |
+| :--------- | :---: | :---: |
+| Tiny       |   5   |  2.5  |
+| Small      |   5   |   5   |
+| Medium     |   5   |   5   |
+| Large      |  10   |  10   |
+| Huge       |  15   |  15   |
+| Gargantuan |  20   |  20   |
 
 ## Movement
 
@@ -65,6 +65,12 @@ You can move once during your turn. You can use your action to move, allowing yo
 
 If your movement causes you to leave the reach of a hostile creature, it can make a melee attack against you as an opportunity attack. A creature can make an opportunity attack once per round.
 
+## Held Turns
+
+If you wish to wait for a more opportune moment for your action you can choose to hold your action until later in the round when a specified trigger happens. If you do so, then you can only use half your full movement on that turn in addition to your action.
+
+You cannot hold your turn and make an opportunity attack in the same round.
+
 ## Movement Modes
 
 Every creature can walk with ease and can attempt to climb, swim, or jump.
@@ -74,6 +80,25 @@ Every creature can walk with ease and can attempt to climb, swim, or jump.
 **Jump.** Jumping requires a Strength (Athletics) check with a DC determined by the DM.
 
 **Swim.** You must make a Strength (Athletics) check to swim. The DM chooses the DC. If you succeed, you swim. If you fail, you cannot swim this turn.
+
+## Sprint
+
+As an action, you can move an additional three times on your turn. The path taken must be mostly unobstructed or you must succeed on an Athletics or Acrobatics check as determined by the DM to avoid falling prone. For example, if your movement speed is 30 feet, you could move a total of 120 feet on your turn when sprinting.
+
+After you take the sprint action, the following apply:
+
+1. You cannot make opportunity attacks until the end of your next turn.
+2. You must make a DC 15 Constitution check. On a failure, you increase your Exhaustion Score by 1. Any increases to your Exhaustion Score from sprinting are removed after a short or long rest. See the table below for the penalties associated with exhaustion.
+
+| Exhaustion Score | Effect                                         |
+| :--------------: | :--------------------------------------------- |
+|        1         | Disadvantage on ability checks                 |
+|        2         | Speed halved                                   |
+|        3         | Disadvantage on attack rolls and saving throws |
+|        4         | Hit point maximum halved                       |
+|        5         | Speed reduced to 0                             |
+|        6         | Fall unconscious                               |
+|        7         | Death                                          |
 
 ## Advanced Movement Modes
 
@@ -136,11 +161,11 @@ You can make an unarmed strike as an attack action. If you have any melee weapon
 
 ### Two-Weapon Fighting
 
-If you wield two weapons you are proficient with, you can use an attack action to attack with both. You make one attack roll. Your damage depends on the weapons you wield.
+If you wield two weapons you are proficient with, you can use an attack action to attack with both. You make one attack roll. Your damage depends on the combination of weapons you wield.
 
-- **Two Light Weapons.** Roll both weapon's damage die and add your ability modifier to the combined damage roll.
-- **One Light Weapon.** Roll both weapon's damage die and add your ability modifier to the combined damage roll, then subtract 2 from the damage roll.
-- **No Light Weapons.** You attack with disadvantage. You cannot gain advantage with attacks made with that weapon until your next turn. Roll both weapon's damage die, but do not add your ability modifier to the combined damage roll.
+- **Two Light Weapons.** Roll both weapons' damage dice and add your ability modifier to the combined damage roll.
+- **One Light Weapon.** Roll both weapons' damage dice and add your ability modifier to the combined damage roll, then subtract 2 from the damage roll.
+- **No Light Weapons.** You attack with disadvantage. You cannot gain advantage with attacks made with that weapon until your next turn. Roll both weapons' damage dice, but do not add your ability modifier to the combined damage roll.
 
 **Extra Attacks.** If a class feature or other benefit grants you additional attacks when you use the attack action, you gain those attacks in addition to attacking with both weapons. You can use either weapon for the bonus attacks and apply your ability modifier to damage with the extra attacks as normal.
 

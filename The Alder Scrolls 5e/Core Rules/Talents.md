@@ -16,17 +16,19 @@ Talents are special features that you can use to customize your character.
 
 Work with the DM to create an ability unique to your character!
 
-## Magic Training
-
-**Prerequisite:** Intelligence +1 or higher
-
-You learn any one cantrip of your choice.
-
 ## Skill Training
 
 **Prerequisite:** Intelligence +1 or higher
 
 You gain proficiency with a skill, or expertise in a skill that you are already proficient with.
+
+## Unorthodox Caster
+
+**Prerequisite:** Spellcasting class feature
+
+Change you casting ability from whatever it is to be Intelligence, Wisdom, or Charisma instead.
+
+*This should be taken for narrative reasons only.*
 
 ## Weapon Training
 

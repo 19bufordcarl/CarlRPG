@@ -39,7 +39,7 @@ If you try carrying too much weight, it slows you down.
 
 The weapons table below summarizes the armaments you can purchase. The table features several headers, starting with the weapon's name.
 
-**Category.** Every weapon falls into a category: Blade, Blunt, Bow, Mechanical, Polearm, and Shield.
+**Category.** Every weapon falls into a category: Blade, Blunt, Bow, Mechanical, Polearm, and Shield. Gaining proficiency with bows costs two weapon proficiency "slots".
 
 **Damage.** The table lists the amount of damage a weapon deals as well as the type of that damage. Weapons deal either bludgeoning, slashing, or piercing damage based on their category. Blades can do slashing or piercing damage, blunt does bludgeoning damage, etc.
 
@@ -54,7 +54,7 @@ The weapons table below summarizes the armaments you can purchase. The table fea
 | Club           | Blunt      | 1d4    | One   | Light, Melee                  | 1sp   |
 | Mace           | Blunt      | 1d6    | One   | Melee                         | 5gp   |
 | Warhammer      | Blunt      | 1d8    | One   | Melee                         | 10gp  |
-| Maul           | Blunt      | 1d12   | Two   | Melee                         | 15gp  |
+| Maul           | Blunt      | 1d12   | Two   | Melee, Heavy                  | 15gp  |
 | Staff          | Polearm    | 1d6    | One   | Melee                         | 2 sp  |
 | Spear          | Polearm    | 1d6    | One   | Melee, Thrown                 | 5 gp  |
 | Halberd        | Polearm    | 1d10   | Two   | Melee, Reach                  | 10 gp |
@@ -64,52 +64,13 @@ The weapons table below summarizes the armaments you can purchase. The table fea
 | Sabre          | Blade      | 1d6    | One   | Finesse, Light, Melee         | 10 gp |
 | Longsword      | Blade      | 1d8    | One   | Melee                         | 15 gp |
 | Rapier         | Blade      | 1d8    | One   | Finesse, Melee                | 15 gp |
-| Greataxe       | Blade      | 1d12   | Two   | Melee                         | 20 gp |
-| Greatsword     | Blade      | 2d6    | Two   | Melee                         | 30 gp |
-| Sling          | Bow        | 1d4    | One   | Ammo (bullets), Ranged        | 1 sp  |
-| Shortbow       | Bow        | 1d6    | Two   | Ammo (arrows), Ranged         | 2 gp  |
-| Longbow        | Bow        | 1d8    | Two   | Ammo (arrows), Ranged         | 3 gp  |
-| Light Crossbow | Mechanical | 1d6    | One   | Ammo (bolts), Ranged          | 15 gp |
-| Heavy Crossbow | Mechanical | 1d8    | Two   | Ammo (bolts), Ranged          | 25 gp |
-| Small Shield   | Shield     | ——     | One   | Melee                         | 5gp   |
-| Large Shield   | Shield     | 1d4    | One   | Melee                         | 10gp  |
-
-### Weapon Alternatives
-
-The weapons table below summarizes the armaments you can purchase. The table features several headers, starting with the weapon's name.
-
-**Category.** Every weapon falls into a category: Blade, Blunt, Bow, Mechanical, Polearm, and Shield.
-
-**Damage.** The table lists the amount of damage a weapon deals as well as the type of that damage. Weapons deal either bludgeoning, slashing, or piercing damage based on their category. Blades can do slashing or piercing damage, blunt does bludgeoning damage, etc.
-
-**Hands.** Each weapon lists if you can wield it in one or two hands.
-
-**Properties.** Any properties a weapon has are listed in the Properties column.
-
-**Price.** The item's cost.
-
-| Weapon         | Category   | Damage | Hands | Properties                    | Price |
-| -------------- | ---------- | ------ | ----- | ----------------------------- | ----- |
-| Club           | Blunt      | 1d4    | One   | Light, Melee                  | 1sp   |
-| Mace           | Blunt      | 1d6    | One   | Melee                         | 5gp   |
-| Warhammer      | Blunt      | 1d8    | One   | Melee                         | 10gp  |
-| Maul           | Blunt      | 1d12   | Two   | Melee                         | 15gp  |
-| Staff          | Polearm    | 1d6    | One   | Melee                         | 2 sp  |
-| Spear          | Polearm    | 1d6    | One   | Melee, Thrown                 | 5 gp  |
-| Halberd        | Polearm    | 1d10   | Two   | Melee, Reach                  | 10 gp |
-| Dagger         | Blade      | 1d4    | One   | Finesse, Light, Melee, Thrown | 3 gp  |
-| Handaxe        | Blade      | 1d6    | One   | Light, Melee, Thrown          | 2 gp  |
-| Battleaxe      | Blade      | 1d8    | One   | Melee                         | 10 gp |
-| Sabre          | Blade      | 1d6    | One   | Finesse, Light, Melee         | 10 gp |
-| Longsword      | Blade      | 1d8    | One   | Melee                         | 15 gp |
-| Rapier         | Blade      | 1d8    | One   | Finesse, Melee                | 15 gp |
-| Greataxe       | Blade      | 1d12   | Two   | Melee                         | 20 gp |
-| Greatsword     | Blade      | 2d6    | Two   | Melee                         | 30 gp |
-| Sling          | Bow        | 1d4    | One   | Ammo (bullets), Ranged        | 1 sp  |
-| Shortbow       | Bow        | 1d6    | Two   | Ammo (arrows), Ranged         | 2 gp  |
-| Longbow        | Bow        | 1d8    | Two   | Ammo (arrows), Ranged         | 3 gp  |
-| Hand Crossbow  | Mechanical | 1d6    | One   | Ammo (bolts), Ranged          | 15 gp |
-| Heavy Crossbow | Mechanical | 1d8    | Two   | Ammo (bolts), Ranged          | 25 gp |
+| Greataxe       | Blade      | 1d12   | Two   | Melee, Heavy                  | 20 gp |
+| Greatsword     | Blade      | 2d6    | Two   | Melee, Heavy                  | 30 gp |
+| Sling          | Bow        | 1d4    | One   | Ammo, Ranged (120')           | 1 sp  |
+| Shortbow       | Bow        | 1d6    | Two   | Ammo, Ranged (120'), Fast     | 2 gp  |
+| Longbow        | Bow        | 1d8    | Two   | Ammo, Ranged (300')           | 3 gp  |
+| Light Crossbow | Mechanical | 1d6    | One   | Ammo, Ranged (60'), Loading   | 15 gp |
+| Heavy Crossbow | Mechanical | 1d8    | Two   | Ammo, Ranged (60'), Loading   | 25 gp |
 | Small Shield   | Shield     | ——     | One   | Melee                         | 5gp   |
 | Large Shield   | Shield     | 1d4    | One   | Melee                         | 10gp  |
 
@@ -119,13 +80,19 @@ This section details the different weapon properties.
 
 **Ammo.** This ranged weapon consumes the listed ammo each time you use it to attack. You draw and ready the ammo as part of attacking with it. If you don't have that ammo, you can't attack with that weapon. The prices for these weapons includes 20 pieces of ammo.
 
+**Fast.** When you make an attack with this weapon, you can make two attacks in rapid succession. If you do, roll the damage die with advantage.
+
 **Finesse.** When you make an attack with this weapon, you can use your Dexterity modifier in place of Strength for attack and damage rolls.
+
+**Heavy.** If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to your Strength modifier. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.
 
 **Light.** Some features and abilities specify the use of a light weapon, mainly two-weapon fighting.
 
+**Loading.** You must spend 30 feet of movement to reload this weapon. If you have less than 30 feet of movement remaining, you can still reload but your next attack is made with disadvantage.
+
 **Melee.** This weapon can be used to make melee attacks.
 
-**Ranged.** This weapon can be used to make ranged attacks against targets within 300 feet. You use your Dexterity modifier for ranged attack and damage rolls.
+**Ranged.** This weapon can be used to make ranged attacks against targets within the listed range. You use your Dexterity modifier for ranged attack and damage rolls.
 
 **Reach.** This long weapon adds 5 feet to your reach.
 

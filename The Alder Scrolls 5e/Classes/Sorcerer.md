@@ -2,10 +2,10 @@
 
 ## Core Sorcerer Traits
 
-| **Primary Ability**            | Wisdom                                 |
+| **Primary Ability**            | Varies                                 |
 | ------------------------------ | -------------------------------------- |
 | **Hit Points**                 | 1d6                                    |
-| **Saving Throw Proficiencies** | Wisdom, Charisma                       |
+| **Saving Throw Proficiencies** | Intelligence, Wisdom, Charisma         |
 | **Skill Proficiencies**        | Choose 2 skills                        |
 | **Weapon Proficiencies**       | Choose 1 category                      |
 | **Starting Equipment**         | Padded Jacket, Sabre, Dagger, Grimoire |
@@ -27,11 +27,11 @@
 
 ## Level 1: Sorcery
 
-You channel raw elemental power. Wisdom is your spellcasting ability for sorcerer features. Your spell attack bonus is your Wisdom modifier + proficiency bonus. Your spell save DC is 8 + your Wisdom modifier + your proficiency bonus.
+You channel raw elemental power. Choose one of Intelligence, Wisdom, or Charisma to be your spellcasting ability for sorcerer features. Your spell attack bonus is your spellcasting ability modifier + proficiency bonus. Your spell save DC is 8 + your spellcasting ability modifier + your proficiency bonus.
 
 **Mana Points.** Your magic is powered by mana, as shown in the Sorcerer Features table. You can spend a number of mana points equal to your proficiency bonus on any single turn. You regain up to 3 mana points when you finish a short rest, and all expended mana points when you finish a long rest.
 
-**Arcane Bolt.** As an action, make a ranged attack against a target within 120 feet. On a hit, the target takes 1d10 + your Wisdom modifier damage. The damage type is fire, cold, or lightning, matching your Sorcerous Specialty.
+**Arcane Bolt.** As an action, make a ranged attack against a target within 120 feet. On a hit, the target takes 1d10 + your spellcasting modifier damage. The damage type is fire, cold, or lightning, matching your Sorcerous Specialty.
 
 Before rolling the attack, you can spend 1 or more mana points to increase the damage by 1d10 per point spent. If you spend at least 1 mana point, the target takes half damage on a miss.
 
@@ -53,15 +53,11 @@ The damage type is determined by your specialty, either fire, cold, lightning.
 
 ## Level 5: Elemental Resistance
 
-You gain resistance to fire, cold, or lightning damage in accordance with your sorcery.
+You gain resistance to fire, cold, or lightning damage in accordance with your sorcerous specialty.
 
 ## Level 7: Ability Bonus
 
 You gain a +1 bonus to two abilities of your choice.
-
-## Level 9: Specialty Bonus
-
-Your specialty grants you additional features.
 
 ---
 

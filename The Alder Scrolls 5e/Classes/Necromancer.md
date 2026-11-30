@@ -25,15 +25,13 @@
 | 9     | +3          | 3       | 3     | —                                     |
 | 10    | +3          | 3       | 3     | Endless Undeath                       |
 
-The **Rituals** column shows how many rituals you know. The **Tools** column shows how many tools of death you carry. Both increase automatically as shown.
-
 ## Level 1: Apprentice of Undeath
 
-You have learned to breach the barrier between life and death, commanding the dead to serve you.
+You have learned to breach the barrier between life and death, commanding the dead to serve you. You gain one ritual of your choice from the list at the end of this class.
 
 **Saving Throws.** The saving throw DC of your necromancer features is 8 + your Intelligence modifier + your proficiency bonus.
 
-**Rituals.** You master blasphemous rituals that animate the dead or call forth spirits. Each ritual has a level and your level must be greater than or equal to its level to take it. When you gain a level, you can replace one ritual you know with another.
+**Rituals.** You master blasphemous rituals that animate the dead or call forth spirits. Each ritual has a level and your level must be greater than or equal to its level to take it. When you gain a level, you can replace one ritual you know with another. You learn new rituals as you level up as denoted in the Necromancer Features table.
 
 **Controlling the Dead.** Each summoned undead has a stat block, including the initiative it acts on (undead do not roll initiative). When you summon an undead, it appears within 30 feet of you and obeys a general command you issue. Undead can perform any task you can describe, but lack specialized knowledge or creativity. They cannot craft new things or work autonomously.
 
@@ -43,7 +41,7 @@ You have learned to breach the barrier between life and death, commanding the de
 
 Your ability to pierce the veil allows you to craft objects infused with death energy. You gain two tools of death of your choice from the list at the end of this class.
 
-If you lose a tool, you can craft a replacement as part of a long rest; the item is ready when the rest ends. You can replace one tool each long rest.
+If you lose a tool, you can craft a replacement as part of a long rest; the item is ready when the rest ends. You can replace one tool each long rest. You gain new tools of death as you level up as denoted in the Necromancer Features table.
 
 **Dark Arts.** If you use your action to use a ritual, you can also use a tool of death that turn without using an additional action.
 

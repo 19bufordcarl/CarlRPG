@@ -1,6 +1,6 @@
-# Mystic (Moon)
+# Moon Mystic
 
-## Core Mystic (Moon) Traits
+## Core Moon Mystic Traits
 
 | **Primary Ability**            | Wisdom                                       |
 | ------------------------------ | -------------------------------------------- |
@@ -10,7 +10,7 @@
 | **Weapon Proficiencies**       | Choose 1 category                            |
 | **Starting Equipment**         | Breastplate, Handaxe, Dagger, Moonstone Ring |
 
-## Mystic (Moon) Features
+## Moon Mystic Features
 
 | Level | Proficiency | Class Features |
 | ----- | ----------- | -------------- |
@@ -27,7 +27,7 @@
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Mystic (Moon) spell list. Wisdom is your casting ability. You know two cantrips.
+You can cast spells from the Moon Mystic spell list. Wisdom is your casting ability. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -84,7 +84,7 @@ As an action, you can assume a fluid, moonlit form for 1 minute. While in this f
 
 Once you use this feature, you can't use it again until you finish a long rest.
 
-## Mystic (Moon) Spells
+## Moon Mystic Spells
 
 The tables are numbered for random spell selection.
 
@@ -128,7 +128,7 @@ The tables are numbered for random spell selection.
 | 3  | Speak with Dead |
 | 4  | Water Breathing |
 
-# Mystic (Moon) Spell List
+# Moon Mystic Spell List
 
 Spells descriptions are listed below.
 
@@ -226,7 +226,7 @@ An object you touch sheds dim light in a 30-foot radius and Dim Light for an add
 
 **Duration:** 8 hours
 
-You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Dexterity modifier.
+You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Wisdom modifier. The spell ends if you cast it again.
 
 ---
 

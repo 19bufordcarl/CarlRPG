@@ -1,6 +1,6 @@
-# Mystic (Storm)
+# Storm Mystic
 
-## Core Mystic (Storm) Traits
+## Core Storm Mystic Traits
 
 | **Primary Ability**            | Charisma                             |
 | ------------------------------ | ------------------------------------ |
@@ -10,7 +10,7 @@
 | **Weapon Proficiencies**       | Choose 3 categories                  |
 | **Starting Equipment**         | Chain Mail, Spear, Longsword, Shield |
 
-## Mystic (Storm) Features
+## Storm Mystic Features
 
 | Level | Proficiency | Class Features |
 | ----- | ----------- | -------------- |
@@ -27,7 +27,7 @@
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Mystic (Storm) spell list. Charisma is your casting ability. You know two cantrips.
+You can cast spells from the Storm Mystic spell list. Charisma is your casting ability. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -70,7 +70,7 @@ You gain a +1 bonus to two different abilities of your choice.
 
 When you roll lightning or thunder damage, you can deal maximum damage instead of rolling. You take a failed death save when you use this feature.
 
-## Mystic (Storm) Spells
+## Storm Mystic Spells
 
 The tables are numbered for random spell selection.
 
@@ -110,7 +110,7 @@ The tables are numbered for random spell selection.
 | 3   | Lightning Bolt  |
 | 4   | Water Breathing |
 
-# Mystic (Storm) Spell List
+# Storm Mystic Spell List
 
 Spells descriptions are listed below.
 

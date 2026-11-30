@@ -14,7 +14,7 @@
 
 | Level | Proficiency | Class Features          |
 | ----- | ----------- | ----------------------- |
-| 1     | +2          | Poisoner                |
+| 1     | +2          | Poisoner, Smoke Bomb    |
 | 2     | +2          | —                       |
 | 3     | +2          | Ability Bonus, Ambusher |
 | 4     | +2          | —                       |
@@ -38,6 +38,12 @@ If the poison is ingested or the weapon hits a creature, the target must make a 
 | 5–6   | 3d10          |
 | 7–8   | 4d10          |
 | 9–10  | 5d10          |
+
+## Level 1: Smoke Bomb
+
+You know how to formulate a make-shift smoke bomb. You can spend 1 minute creating a smoke-bomb with access to your poisoner's kit. Your poisoner's kit has enough supplies to make 3 smoke bombs. Resupplying costs 1 gp per smoke bomb and must be done with an alchemical vendor of some sort.
+
+As an action, you can throw a smoke bomb up to 60 feet, causing it to detonate and create a thick, billowing 20-foot radius sphere of fog that blocks sight.
 
 ## Level 3: Ability Bonus
 

@@ -21,13 +21,13 @@ Use the following steps to create a character.
 Roll six d6s and allocate each die to a different ability, choosing how to allocate them or doing it at random. Use the table below to determine their abilities. Then allocate 2 points to your abilities, with each point granting +1. You can allocate both points to the same ability for a +2 bonus.
 
 | d6  | Ability Score |
-| --- | ------------- |
-| 1   | -1            |
-| 2   | +0            |
-| 3-4 | +1            |
-| 5-6 | +2            |
+| :-: | :-----------: |
+|  1  |      -1       |
+|  2  |      +0       |
+| 3-4 |      +1       |
+| 5-6 |      +2       |
 
-If you did not roll at least one 5 on your six d6 rolls, you may re-roll.
+If you did not roll at least one 5 or 6 on your six d6 rolls, you may re-roll.
 
 ## Class
 
@@ -48,10 +48,10 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 **Elven Background.** Pick one of the following options.
 
 - **Fleet of Foot.** You gain proficiency with Dexterity saves and one related skill. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
-- **Resilient Body.** You gain proficiency with Constitution saves and Athletics. If your class grants you proficiency with such saves, you instead gain expertise with them.
-- **Wizened Mind.** You gain proficiency with Wisdom saves and one related skill. If your class grants you proficiency with such saves, you instead gain expertise with them.
+- **Resilient Body.** You gain proficiency with Constitution saves and Athletics. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
+- **Wizened Mind.** You gain proficiency with Wisdom saves and one related skill. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
 
-**Arcane Soul.** You know one cantrip of your choice from any spell list. Choose any stat as your casting stat for it.
+**Arcane Soul.** You can detect magic at will.
 
 ### Human
 
@@ -67,7 +67,7 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 ### Orc
 
-**Orcish Determination.** On your turn, you can enter a focused, determined state. For the next 10 minutes you gain advantage on all attacks, checks, and saving throws. You also gain a bonus to damage rolls equal to half your level (minimum +1). Once you use this feature, you cannot use it again until you finish a long rest.
+**Determination.** On your turn, you can enter a focused, determined state. For the next 10 minutes you gain advantage on all attacks, checks, and saving throws. You also gain a bonus to damage rolls equal to half your level (minimum +1). Once you use this feature, you cannot use it again until you finish a long rest.
 
 **Indomitable.** On your turn, you can tap into a well of energy and toughness. You regain 1d8 + your Constitution modifier hit points. This amount increases by 1d8 when you reach level 5 (2d8) and 9 (3d8). Once you use this feature, you cannot use it again until you finish a long rest.
 
@@ -76,7 +76,7 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 You have decided to embark on a life of adventure. Why grind away at a mundane career when you can risk life and limb in search of treasures hidden in monster infested holes in the ground? You background grants a unique narrative benefit to your character that improves as you gain experience and levels.
 
 | Background | Benefit                                                                                                                                                                                                                                                                                     |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Acolyte    | You are trained in the rites and rituals of a particular faith.                                                                                                                                                                                                                             |
 | Alchemist  | You know how to craft basic potions.                                                                                                                                                                                                                                                        |
 | Blacksmith | You know how to craft basic weapons and armor.                                                                                                                                                                                                                                              |
@@ -106,12 +106,12 @@ Common, Old Common, Common Sign Language, High Elvish, Dark Elvish, Wood Elvish,
 
 Choose your [Star Sign](Star%20Signs.md), what constellation were you born under?
 
-## Equipment
+## Starter Packs
 
 You start with a belt pouch, and a pack of choice. Each starter pack contains basic adventurer equipment like torches and rations along with a few special items tailored to their specific context. Your class grants you starting weapons and armor. When in doubt, choose either the traveler's pack or the dungeoneer's pack. Backgrounds without a specialized pack are expected to choose one of those also.
 
 | Pack              | Bonus Specialty Items                                                 |
-| ----------------- | --------------------------------------------------------------------- |
+|-------------------|-----------------------------------------------------------------------|
 | Acolyte's Pack    | Incense, Censer, Vestments, Sacred Book, Pencil                       |
 | Alchemist's Pack  | Book of Formulae, 6 empty vials, Mortar & Pestle, Alembic             |
 | Burglar's Pack    | Crowbar, Thieves' Tools, Bag of ball bearings, 10 caltrops            |

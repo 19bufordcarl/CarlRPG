@@ -29,7 +29,7 @@
 
 You can sacrifice power for rapid strikes.
 
-**Swift Slash.** You can make two melee attacks as an action, but you do not add your ability modifier to your damage roll.
+**Swift Strike.** You can make two melee attacks as an action, but you do not add your ability modifier to your damage roll.
 
 **Quick Shot.** You can make two ranged attacks as an action, but you do not add your ability modifier to your damage roll.
 
@@ -59,4 +59,4 @@ You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 9: Mighty Strikes
 
-You can now add your ability modifier to damage rolls for attacks made with your Rapid Strike feature.
+You can now add your ability modifier to damage rolls when you use rapid strike.

@@ -1,6 +1,6 @@
-# Mystic (Sun)
+# Sun Mystic
 
-## Core Mystic (Sun) Traits
+## Core Sun Mystic Traits
 
 | **Primary Ability**            | Charisma                                      |
 | ------------------------------ | --------------------------------------------- |
@@ -10,7 +10,7 @@
 | **Weapon Proficiencies**       | Choose 2 categories                           |
 | **Starting Equipment**         | Padded Jacket, Longbow, Dagger, Golden Amulet |
 
-## Mystic (Sun) Features
+## Sun Mystic Features
 
 | Level | Proficiency | Class Features             |
 | ----- | ----------- | -------------------------- |
@@ -27,7 +27,7 @@
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Mystic (Sun) spell list. Wisdom or Charisma is your casting ability, chosen when you cast a spell. You know two cantrips.
+You can cast spells from the Sun Mystic spell list. Charisma is your casting ability. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -62,7 +62,7 @@ You gain a +1 bonus to two different abilities of your choice.
 
 You gain a +1 bonus to two different abilities of your choice.
 
-## Mystic (Sun) Spells
+## Sun Mystic Spells
 
 The tables are numbered for random spell selection.
 
@@ -106,7 +106,7 @@ The tables are numbered for random spell selection.
 | 3  | Speak with Dead |
 | 4  | Spirit Guardians |
 
-# Mystic (Sun) Spell List
+# Sun Mystic Spell List
 
 Spells descriptions are listed below.
 

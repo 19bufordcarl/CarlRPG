@@ -1,16 +1,16 @@
-# Mystic (Life)
+# Life Mystic
 
-## Core Mystic (Life) Traits
+## Core Life Mystic Traits
 
-| **Primary Ability**            | Wisdom                                                     |
-| ------------------------------ | ---------------------------------------------------------- |
-| **Hit Points**                 | 1d6                                                        |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                                       |
-| **Skill Proficiencies**        | Choose 2 skills                                            |
-| **Weapon Proficiencies**       | Choose 2 categories                                        |
-| **Starting Equipment**         | Mace, Dagger, Chain Mail, Open Helm, Shield, Sacred Symbol |
+| **Primary Ability**            | Wisdom                                                |
+| ------------------------------ | ----------------------------------------------------- |
+| **Hit Points**                 | 1d6                                                   |
+| **Saving Throw Proficiencies** | Intelligence, Wisdom                                  |
+| **Skill Proficiencies**        | Choose 2 skills                                       |
+| **Weapon Proficiencies**       | Choose 2 categories                                   |
+| **Starting Equipment**         | Mace, Dagger, Chain Mail, Large Shield, Sacred Symbol |
 
-## Mystic (Life) Features
+## Life Mystic Features
 
 | Level | Proficiency | Class Features            |
 | ----- | ----------- | ------------------------- |
@@ -27,7 +27,7 @@
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Mystic (Life) spell list. Wisdom is your casting ability. You know two cantrips.
+You can cast spells from the Life Mystic spell list. Wisdom is your casting ability. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -60,7 +60,7 @@ You gain a +1 bonus to two different abilities of your choice.
 
 You gain a +1 bonus to two different abilities of your choice.
 
-## Mystic (Life) Spells
+## Life Mystic Spells
 
 The tables are numbered for random spell selection.
 
@@ -88,14 +88,14 @@ The tables are numbered for random spell selection.
 
 ### Level 2 Spells
 
-| d6 | Level 2 |
-| --- | --- |
-| 1 | Augury |
-| 2 | Hold Creature |
-| 3 | Restorative Touch |
-| 4 | Silence |
-| 5 | Spectral Weapon |
-| 6 | Zone of Truth |
+| d6  | Level 2           |
+| --- | ----------------- |
+| 1   | Augury            |
+| 2   | Hold Creature     |
+| 3   | Restorative Touch |
+| 4   | Silence           |
+| 5   | Spectral Weapon   |
+| 6   | Zone of Truth     |
 
 ### Level 3 Spells
 
@@ -108,7 +108,7 @@ The tables are numbered for random spell selection.
 | 5   | Speak with Dead        |
 | 6   | Spirit Guardians       |
 
-# Mystic (Life) Spell List
+# Life Mystic Spell List
 
 Spells descriptions are listed below.
 

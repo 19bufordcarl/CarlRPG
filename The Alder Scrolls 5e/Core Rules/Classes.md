@@ -30,27 +30,29 @@ Instead of rolling abilities, you can use the array provided by the character cl
 
 ## Class List
 
-The classes are detailed in a separate section. There are 8 core classes in this game.
+If random character generation is desired you can reference the table below. The classes themselves are detailed separately.
 
-| d20 | Class                                            |
-| --- | ------------------------------------------------ |
-| 1   | [Arcane Knight](../Classes/Arcane%20Knight.md)   |
-| 2   | [Bard](../Classes/Bard.md)                       |
-| 3   | [Druid](../Classes/Druid.md)                     |
-| 4   | [Evoker](../Classes/Sorcerer.md)                   |
-| 5   | [Fighter](../Classes/Fighter.md)                 |
-| 6   | [Illusionist](../Classes/Illusionist.md)         |
-| 7   | [Mystic (Life)](../Classes/Mystic%20(Life).md)   |
-| 8   | [Mystic (Lore)](../Classes/Mystic%20(Lore).md)   |
-| 9   | [Mystic (Moon)](../Classes/Mystic%20(Moon).md)   |
-| 10  | [Mystic (Storm)](../Classes/Mystic%20(Storm).md) |
-| 11  | [Mystic (Sun)](../Classes/Mystic%20(Sun).md)     |
-| 12  | [Necromancer](../Classes/Necromancer.md)         |
-| 13  | [Paladin](../Classes/Paladin.md)                 |
-| 14  | [Ranger](../Classes/Ranger.md)                   |
-| 15  | [Rogue](../Classes/Rogue.md)                     |
-| 16  | [Viper](../Classes/Viper.md)                     |
-| 17  | [Warlock](../Classes/Warlock.md)                 |
-| 18  | [Witch](../Classes/Witch.md)                     |
-| 19  | [Wizard](../Classes/Wizard.md)                   |
-| 20  | Reroll or Choose!                                |
+|  d100  | Class                                            |
+| :----: | ------------------------------------------------ |
+|  1-5   | [Bard](../Classes/Bard.md)                       |
+|  6-7   | [Beast Master](../Classes/Beast%20Master.md)     |
+|  8-10  | [Dragon Knight](../Classes/Dragon%20Knight.md)   |
+| 11-12  | [Druid, Sage](../Classes/Druid,%20Sage.md)       |
+| 13-14  | [Druid, Shifter](../Classes/Druid,%20Shifter.md) |
+| 15-25  | [Fighter](../Classes/Fighter.md)                 |
+| 26-30  | [Illusionist](../Classes/Illusionist.md)         |
+| 31-35  | [Mystic, Life](../Classes/Mystic,%20Life.md)     |
+| 36-37  | [Mystic, Lore](../Classes/Mystic,%20Lore.md)     |
+| 38-39  | [Mystic, Moon](../Classes/Mystic,%20Moon.md)     |
+| 40-41  | [Mystic, Storm](../Classes/Mystic,%20Storm.md)   |
+| 42-43  | [Mystic, Sun](../Classes/Mystic,%20Sun.md)       |
+|   44   | [Necromancer](../Classes/Necromancer.md)         |
+| 45-50  | [Paladin](../Classes/Paladin.md)                 |
+| 51-55  | [Ranger](../Classes/Ranger.md)                   |
+| 56-65  | [Rogue](../Classes/Rogue.md)                     |
+| 66-70  | [Runesmith](../Classes/Runesmith.md)             |
+| 71-75  | [Sorcerer](../Classes/Sorcerer.md)               |
+| 76-80  | [Viper](../Classes/Viper.md)                     |
+| 81-85  | [Warlock](../Classes/Warlock.md)                 |
+| 86-90  | [Witch](../Classes/Witch.md)                     |
+| 91-100 | [Wizard](../Classes/Wizard.md)                   |

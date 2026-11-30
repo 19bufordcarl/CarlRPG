@@ -8,13 +8,13 @@
 | **Saving Throw Proficiencies** | Strength, Constitution, Wisdom, Charisma    |
 | **Skill Proficiencies**        | Choose 2 skills                             |
 | **Weapon Proficiencies**       | Choose 3 categories                         |
-| **Starting Equipment**         | Chain Mail, Longsword, Large Shield, Dagger |
+| **Starting Equipment**         | Half Plate, Longsword, Large Shield, Dagger |
 
 ## Paladin Features
 
 | Level | Proficiency | Class Features                 |
 | ----- | ----------- | ------------------------------ |
-| 1     | +2          | Detect Alignment, Divine Aura  |
+| 1     | +2          | Detect Alignment, Sacred Aura  |
 | 2     | +2          | —                              |
 | 3     | +2          | Ability Bonus, Turn Undead     |
 | 4     | +2          | —                              |
@@ -51,7 +51,7 @@ You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 7: Protective Aura
 
-Your divine aura grows stronger. You and friendly creatures within 30 feet of you gain a bonus to all saving throws equal to your Charisma modifier (minimum +1).
+Your sacred aura grows stronger. You and friendly creatures within 30 feet of you gain a bonus to all saving throws equal to your Charisma modifier (minimum +1).
 
 ## Level 9: Divine Smite
 

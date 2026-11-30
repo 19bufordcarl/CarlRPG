@@ -376,7 +376,7 @@ You can make ranged spell attacks against up to three targets. The damage is 6d1
 
 **Duration:** 8 hours
 
-You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Dexterity modifier.
+You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Wisdom modifier. The spell ends if you cast it again.
 
 ---
 
