@@ -1,12 +1,12 @@
 ---
-title: Rune Knight
+title: Runesmith
 author: Class Handbook
 tagline: Your trusty class handbook for fantasy gaming.
-coverart: elfPaladin.jpg
+coverart: oseRunes.png
 splashart: magicSword.jpg
 splashart-caption: Nothing makes a hero more than reforging an ancient magic sword.
-endart: deathKnight.png
-endart-caption: An arcane knight wields all forms of power.
+endart: dwarfSmith.jpg
+endart-caption: A runesmith uses their craft to evoke ancient magic.
 ---
 
 # Runesmith
@@ -67,6 +67,10 @@ You gain a +1 bonus to two different abilities of your choice.
 ## Level 7: Mighty Enchantment
 
 If the d4 you roll for Enchanted Weapon rolls a 4, roll an additional 1d4. Repeat this process for the extra dice granted by this feature.
+
+```{=latex}
+\clearpage
+```
 
 # Runes of Power
 
