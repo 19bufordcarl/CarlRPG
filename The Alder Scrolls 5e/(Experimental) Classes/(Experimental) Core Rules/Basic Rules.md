@@ -20,28 +20,28 @@ Advantage reflects an edge that gives you a better chance of success, while disa
 
 ## Ability Checks
 
-You make an ability check when you attempt a risky action.
+You make an ability check when you attempt a risky action. Usually an appropriate skill should be chosen rather than an ability score unless no skill could apply.
 
 ## Format
 
 A check looks like this:
 
-- Make a Strength (Athletics) check.
+- Make a Athletics check.
 - Make a Constitution check.
 
 ## Modifiers
 
-The check format tells you which modifiers to use.
+The check format tells you which modifiers to use. The standard DC in either case is 25. The DM can modify this as needed.
 
-**Ability Modifier.** Use the modifier for the ability listed in the check.
+**Ability Score.** If the check lists an ability, the modifier equals the score for that ability.
 
-**Proficiency.** If the check lists a skill, you add your proficiency to the check if you are proficient with it.
+**Skill Bonus.** If the check lists a skill, the modifier equals the bonus for that skill.
 
 ## Target Number: Difficulty Class
 
 The target number for a skill is a difficulty class, abbreviated DC. The rules often include the DC in the check description, like this:
 
-- Make a DC 15 Strength (Athletics) check.
+- Make a DC 15 Athletics check.
 - Make a DC 10 Constitution check.
 
 ## Resolution

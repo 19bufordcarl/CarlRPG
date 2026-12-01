@@ -12,18 +12,33 @@
 
 ## Dragon Knight Features
 
-| Level | Proficiency |     | Class Features                     |
-| ----- | ----------- | --- | ---------------------------------- |
-| 1     | +2          |     | Breath Weapon, Draconic Resilience |
-| 2     | +2          |     | —                                  |
-| 3     | +2          |     | Ability Bonus                      |
-| 4     | +2          |     | —                                  |
-| 5     | +2          |     | Two Attacks                        |
-| 6     | +2          |     | Enhanced Breath Weapon             |
-| 7     | +2          |     | Ability Bonus                      |
-| 8     | +2          |     | —                                  |
-| 9     | +3          |     | Three Attacks                      |
-| 10    | +3          |     | —                                  |
+| Level | Class Features                     |
+| ----- | ---------------------------------- |
+| 1     | Breath Weapon, Draconic Resilience |
+| 2     | —                                  |
+| 3     | Ability Bonus                      |
+| 4     | —                                  |
+| 5     | Two Attacks                        |
+| 6     | Enhanced Breath Weapon             |
+| 7     | Ability Bonus                      |
+| 8     | —                                  |
+| 9     | Three Attacks                      |
+| 10    | —                                  |
+
+## Dragon Knight Bonuses
+
+| Level | Attack Bonus | Defense Bonus | Spell Bonus |
+| ----- | :----------: | :-----------: | :---------: |
+| 1     |      +5      |      +1       |     +5      |
+| 2     |      +5      |      +1       |     +5      |
+| 3     |      +6      |      +1       |     +6      |
+| 4     |      +6      |      +1       |     +6      |
+| 5     |      +6      |      +2       |     +6      |
+| 6     |      +6      |      +2       |     +6      |
+| 7     |      +7      |      +2       |     +7      |
+| 8     |      +7      |      +2       |     +7      |
+| 9     |      +8      |      +3       |     +8      |
+| 10    |      +8      |      +3       |     +8      |
 
 ## Level 1: Breath Weapon
 
