@@ -1,0 +1,184 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{hyperref}
+
+% Define a custom color for the sheet
+\definecolor{dkred}{RGB}{139,0,0}
+\definecolor{dkgrey}{RGB}{240,240,240}
+
+% Format section titles
+\titleformat{\section}{\Large\bfseries\color{dkred}}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries\color{dkred}}{\thesubsection}{1em}{}
+
+% Custom command for a simple stat block
+\newcommand{\statblock}[2]{%
+  \begin{tabular}{@{}l@{\hspace{2em}}l@{}}
+    \textbf{#1} & #2 \\
+  \end{tabular}%
+}
+
+\title{\textbf{\color{dkred}Dragon Knight}}
+\author{Character Sheet}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section*{Core Traits}
+
+\begin{minipage}[t]{0.48\textwidth}
+  \statblock{Primary Ability}{Strength}
+  \statblock{Hit Points}{1d8}
+  \statblock{Saving Throws}{Strength, Constitution}
+  \statblock{Skill Proficiencies}{Choose 2 skills}
+  \statblock{Weapon Proficiencies}{Choose 4 categories}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \statblock{Starting Equipment}{Half Plate, Greatsword, Longsword, Large Shield}
+\end{minipage}
+
+\vspace{1em}
+
+\section*{Ability Scores (Flavor)}
+
+% Ability scores are presented here for roleplaying purposes. 
+% They do not drive the core math of the class.
+\begin{center}
+  \begin{tabular}{|c|c|c|c|c|c|}
+    \hline
+    \rowcolor{dkgrey}
+    \textbf{STR} & \textbf{DEX} & \textbf{CON} & \textbf{INT} & \textbf{WIS} & \textbf{CHA} \\
+    \hline
+    \rule{0pt}{2.5ex} & & & & & \\
+    \hline
+  \end{tabular}
+\end{center}
+
+\vspace{1em}
+
+\section{Class Features by Level}
+
+\begin{center}
+  \begin{tabular}{|c|p{0.7\textwidth}|}
+    \hline
+    \rowcolor{dkgrey}
+    \textbf{Level} & \textbf{Features} \\
+    \hline
+    1 & Breath Weapon, Draconic Resilience \\
+    \hline
+    2 & --- \\
+    \hline
+    3 & Ability Bonus \\
+    \hline
+    4 & --- \\
+    \hline
+    5 & Two Attacks \\
+    \hline
+    6 & Enhanced Breath Weapon \\
+    \hline
+    7 & Ability Bonus \\
+    \hline
+    8 & --- \\
+    \hline
+    9 & Three Attacks \\
+    \hline
+    10 & --- \\
+    \hline
+  \end{tabular}
+\end{center}
+
+\section{Dragon Knight Bonuses}
+
+% This table is the primary source for the character's core math.
+\begin{center}
+  \begin{tabular}{|c|c|c|c|c|}
+    \hline
+    \rowcolor{dkgrey}
+    \textbf{Level} & \textbf{Attack Bonus} & \textbf{Defense Bonus} & \textbf{Spell Bonus} & \textbf{Skill Bonus} \\
+    \hline
+    1  & +5 & +1 & +5 & +4 \\
+    \hline
+    2  & +5 & +1 & +5 & +4 \\
+    \hline
+    3  & +6 & +1 & +6 & +5 \\
+    \hline
+    4  & +6 & +1 & +6 & +5 \\
+    \hline
+    5  & +6 & +2 & +6 & +5 \\
+    \hline
+    6  & +6 & +2 & +6 & +5 \\
+    \hline
+    7  & +7 & +2 & +7 & +6 \\
+    \hline
+    8  & +7 & +2 & +7 & +6 \\
+    \hline
+    9  & +8 & +3 & +8 & +6 \\
+    \hline
+    10 & +8 & +3 & +8 & +6 \\
+    \hline
+  \end{tabular}
+\end{center}
+
+\newpage
+
+\section{Feature Descriptions}
+
+\subsection*{Level 1: Breath Weapon}
+As a Dragon Knight, you have been trained in the ancient magic of the dragons and are able to evoke their magic by breathing raw elemental power. Choose one of the following damage types for your breath weapon when you become a Dragon Knight.
+
+\begin{center}
+  \begin{tabular}{|l|l|l|}
+    \hline
+    \rowcolor{dkgrey}
+    \textbf{Damage Type} & \textbf{Affected Area} & \textbf{Saving Throw} \\
+    \hline
+    Fire      & 15-foot cone  & Dexterity \\
+    \hline
+    Cold      & 15-foot cone  & Constitution \\
+    \hline
+    Lightning & 30-foot line  & Dexterity \\
+    \hline
+    Acid      & 30-foot line  & Dexterity \\
+    \hline
+    Poison    & 15-foot cube  & Constitution \\
+    \hline
+  \end{tabular}
+\end{center}
+
+Once per turn, whenever you take the attack action, you may replace one of your attacks with your breath weapon. Each creature in the affected area must make a saving throw with the respective ability, taking 3d6 + your level in damage of the respective type on a failed save or half damage on a successful one.
+
+The save DC for your breath weapon is equal to 8 + your Constitution modifier + your proficiency bonus.
+
+\subsection*{Level 1: Draconic Resilience}
+You gain resistance to the damage type associated with your breath weapon. If you already have resistance to that damage type, your breath weapon adds your proficiency bonus to the damage dealt in addition to your level.
+
+\subsection*{Level 3: Ability Bonus}
+You gain a +1 bonus to two different abilities of your choice.
+
+\subsection*{Level 5: Two Attacks}
+When you attack, you can make two weapon attacks. You can replace one of these attacks with your breath weapon.
+
+\subsection*{Level 6: Enhanced Breath Weapon}
+The damage from your breath weapon ignores an enemy's resistance to that damage type. If an enemy is immune to that damage type, treat them as resistant instead.
+
+\subsection*{Level 7: Ability Bonus}
+You gain a +1 bonus to two different abilities of your choice.
+
+\subsection*{Level 9: Three Attacks}
+When you attack, you can make three weapon attacks. You can replace one of these attacks with your breath weapon.
+
+\end{document}
