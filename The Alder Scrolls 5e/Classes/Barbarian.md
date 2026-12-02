@@ -22,7 +22,7 @@
 | 6     | +2          | —                          |
 | 7     | +2          | Ability Bonus              |
 | 8     | +2          | —                          |
-| 9     | +3          | Three Attacks              |
+| 9     | +3          | Primal Strength            |
 | 10    | +3          | —                          |
 
 ## Level 1: Totem Warrior
@@ -57,6 +57,6 @@ When you attack, you can make two weapon attacks.
 
 You gain a +1 bonus to two different abilities of your choice.
 
-## Level 9: Three Attacks
+## Level 9: Primal Strength
 
-When you attack, you can make three weapon attacks.
+You gain a +1 bonus to your Strength and Constitution, up to a maximum of +8.
