@@ -2,10 +2,9 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{geometry}
-\geometry{a4paper, margin=1in}
+\geometry{letterpaper, margin=0.75in, top=0.6in, bottom=0.6in}
 \usepackage{booktabs}
 \usepackage{array}
-\usepackage{multirow}
 \usepackage{tabularx}
 \usepackage{colortbl}
 \usepackage{xcolor}
@@ -13,128 +12,152 @@
 \usepackage{enumitem}
 \usepackage{amssymb}
 \usepackage{hyperref}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable}
 
-% Define a custom color for the sheet
-\definecolor{dkred}{RGB}{139,0,0}
-\definecolor{dkgrey}{RGB}{240,240,240}
+% --- Color Palette (Inspired by official D&D styling) ---
+\definecolor{dkred}{RGB}{139,0,0}      % Deep red for titles
+\definecolor{dkgrey}{RGB}{235,235,235} % Light grey for table headers
+\definecolor{boxborder}{RGB}{180,180,180} % Border color for boxes
+\definecolor{statbg}{RGB}{250,250,250} % Very light background for stat boxes
 
-% Format section titles
-\titleformat{\section}{\Large\bfseries\color{dkred}}{\thesection}{1em}{}
+% --- Section Title Formatting ---
+\titleformat{\section}{\Large\bfseries\color{dkred}}{\thesection}{1em}{}[\vspace{-0.5em}\rule{\textwidth}{0.5pt}]
 \titleformat{\subsection}{\large\bfseries\color{dkred}}{\thesubsection}{1em}{}
 
-% Custom command for a simple stat block
-\newcommand{\statblock}[2]{%
-  \begin{tabular}{@{}l@{\hspace{2em}}l@{}}
-    \textbf{#1} & #2 \\
-  \end{tabular}%
+% --- Custom Commands for the Sheet Layout ---
+% A simple boxed stat for the top section
+\newcommand{\statbox}[2]{%
+  \begin{tcolorbox}[enhanced, colback=statbg, colframe=boxborder, boxrule=0.5pt, arc=2pt, left=4pt, right=4pt, top=2pt, bottom=2pt]
+    \centering
+    \textbf{\small #1} \\[2pt]
+    \large #2
+  \end{tcolorbox}%
 }
 
-\title{\textbf{\color{dkred}Dragon Knight}}
-\author{Character Sheet}
-\date{}
+% A labeled field for traits
+\newcommand{\traitsfield}[2]{%
+  \textbf{#1} & #2 \\
+}
+
+% A simple skill line
+\newcommand{\skillline}[3]{%
+  \makebox[1.5em][l]{\textbf{#1}} #2 \dotfill #3 \\
+}
 
 \begin{document}
 
-\maketitle
+% --- Title Header ---
+\begin{center}
+  {\Huge\bfseries\color{dkred} Dragon Knight} \\[4pt]
+  {\large\itshape Character Sheet} \\[8pt]
+  \rule{\textwidth}{1pt}
+\end{center}
 
-\section*{Core Traits}
-
+% --- Top Section: Core Stats and Ability Scores ---
+\noindent
 \begin{minipage}[t]{0.48\textwidth}
-  \statblock{Primary Ability}{Strength}
-  \statblock{Hit Points}{1d8}
-  \statblock{Saving Throws}{Strength, Constitution}
-  \statblock{Skill Proficiencies}{Choose 2 skills}
-  \statblock{Weapon Proficiencies}{Choose 4 categories}
+  \section*{Core Traits}
+  \begin{tabular}{@{}p{0.35\textwidth}p{0.6\textwidth}@{}}
+    \traitsfield{Primary Ability}{Strength} \\
+    \traitsfield{Hit Points}{1d8} \\
+    \traitsfield{Saving Throws}{Strength, Constitution} \\
+    \traitsfield{Skill Proficiencies}{Choose 2 skills} \\
+    \traitsfield{Weapon Proficiencies}{Choose 4 categories} \\
+    \traitsfield{Starting Equipment}{Half Plate, Greatsword, Longsword, Large Shield} \\
+  \end{tabular}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
-  \statblock{Starting Equipment}{Half Plate, Greatsword, Longsword, Large Shield}
+  \section*{Ability Scores (Flavor)}
+  \vspace{2pt}
+  \begin{center}
+    \begin{tabular}{|c|c|c|c|c|c|}
+      \hline
+      \rowcolor{dkgrey}
+      \textbf{STR} & \textbf{DEX} & \textbf{CON} & \textbf{INT} & \textbf{WIS} & \textbf{CHA} \\
+      \hline
+      \rule{0pt}{2.5ex} & & & & & \\
+      \hline
+    \end{tabular}
+  \end{center}
+  \vspace{2pt}
+  {\footnotesize\itshape These scores are for roleplaying and characterization. Your class features provide the core math for combat and skills.}
 \end{minipage}
 
 \vspace{1em}
 
-\section*{Ability Scores (Flavor)}
+% --- Level and Bonus Tables ---
+\section{Level Progression \& Class Bonuses}
+\begin{multicols}{2}
+  \subsection*{Class Features}
+  \begin{center}
+    \begin{tabular}{|c|p{0.75\linewidth}|}
+      \hline
+      \rowcolor{dkgrey}
+      \textbf{Level} & \textbf{Features} \\
+      \hline
+      1 & Breath Weapon, Draconic Resilience \\
+      \hline
+      2 & --- \\
+      \hline
+      3 & Ability Bonus \\
+      \hline
+      4 & --- \\
+      \hline
+      5 & Two Attacks \\
+      \hline
+      6 & Enhanced Breath Weapon \\
+      \hline
+      7 & Ability Bonus \\
+      \hline
+      8 & --- \\
+      \hline
+      9 & Three Attacks \\
+      \hline
+      10 & --- \\
+      \hline
+    \end{tabular}
+  \end{center}
 
-% Ability scores are presented here for roleplaying purposes. 
-% They do not drive the core math of the class.
-\begin{center}
-  \begin{tabular}{|c|c|c|c|c|c|}
-    \hline
-    \rowcolor{dkgrey}
-    \textbf{STR} & \textbf{DEX} & \textbf{CON} & \textbf{INT} & \textbf{WIS} & \textbf{CHA} \\
-    \hline
-    \rule{0pt}{2.5ex} & & & & & \\
-    \hline
-  \end{tabular}
-\end{center}
+  \columnbreak
 
-\vspace{1em}
-
-\section{Class Features by Level}
-
-\begin{center}
-  \begin{tabular}{|c|p{0.7\textwidth}|}
-    \hline
-    \rowcolor{dkgrey}
-    \textbf{Level} & \textbf{Features} \\
-    \hline
-    1 & Breath Weapon, Draconic Resilience \\
-    \hline
-    2 & --- \\
-    \hline
-    3 & Ability Bonus \\
-    \hline
-    4 & --- \\
-    \hline
-    5 & Two Attacks \\
-    \hline
-    6 & Enhanced Breath Weapon \\
-    \hline
-    7 & Ability Bonus \\
-    \hline
-    8 & --- \\
-    \hline
-    9 & Three Attacks \\
-    \hline
-    10 & --- \\
-    \hline
-  \end{tabular}
-\end{center}
-
-\section{Dragon Knight Bonuses}
-
-% This table is the primary source for the character's core math.
-\begin{center}
-  \begin{tabular}{|c|c|c|c|c|}
-    \hline
-    \rowcolor{dkgrey}
-    \textbf{Level} & \textbf{Attack Bonus} & \textbf{Defense Bonus} & \textbf{Spell Bonus} & \textbf{Skill Bonus} \\
-    \hline
-    1  & +5 & +1 & +5 & +4 \\
-    \hline
-    2  & +5 & +1 & +5 & +4 \\
-    \hline
-    3  & +6 & +1 & +6 & +5 \\
-    \hline
-    4  & +6 & +1 & +6 & +5 \\
-    \hline
-    5  & +6 & +2 & +6 & +5 \\
-    \hline
-    6  & +6 & +2 & +6 & +5 \\
-    \hline
-    7  & +7 & +2 & +7 & +6 \\
-    \hline
-    8  & +7 & +2 & +7 & +6 \\
-    \hline
-    9  & +8 & +3 & +8 & +6 \\
-    \hline
-    10 & +8 & +3 & +8 & +6 \\
-    \hline
-  \end{tabular}
-\end{center}
+  \subsection*{Dragon Knight Bonuses}
+  \begin{center}
+    \begin{tabular}{|c|c|c|c|c|}
+      \hline
+      \rowcolor{dkgrey}
+      \textbf{Level} & \textbf{Attack} & \textbf{Defense} & \textbf{Spell} & \textbf{Skill} \\
+      \hline
+      1  & +5 & +1 & +5 & +4 \\
+      \hline
+      2  & +5 & +1 & +5 & +4 \\
+      \hline
+      3  & +6 & +1 & +6 & +5 \\
+      \hline
+      4  & +6 & +1 & +6 & +5 \\
+      \hline
+      5  & +6 & +2 & +6 & +5 \\
+      \hline
+      6  & +6 & +2 & +6 & +5 \\
+      \hline
+      7  & +7 & +2 & +7 & +6 \\
+      \hline
+      8  & +7 & +2 & +7 & +6 \\
+      \hline
+      9  & +8 & +3 & +8 & +6 \\
+      \hline
+      10 & +8 & +3 & +8 & +6 \\
+      \hline
+    \end{tabular}
+  \end{center}
+\end{multicols}
 
 \newpage
 
+% --- Feature Descriptions ---
 \section{Feature Descriptions}
 
 \subsection*{Level 1: Breath Weapon}
