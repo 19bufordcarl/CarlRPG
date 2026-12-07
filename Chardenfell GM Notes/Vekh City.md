@@ -16,23 +16,15 @@ The city is laid out in a cross shape:
 
 Hanging above the Temple Compound is the **Ministry of Truth**, a hollowed-out celestial rock called **Baar Dau** suspended by Vekh's power, now a prison for dissidents.
 
-### Getting Around
-
-- **Gondolas:** Small boats poled by gondoliers, connecting the major cantons. Cheap and fast; the primary way to move between plazas. Destinations vary by gondolier, but typically include the Foreign Quarter, Hlaalu, Telvanni, Arena, and Temple.
-- **Bridges:** Connect adjacent cantons and the mainland. The Hlaalu bridge leads south toward Seyda Neen and north toward the Ascadian Isles; the Foreign Quarter bridge leads west and north.
-- **Ordinators:** The Temple's militant police. They patrol the plazas and upper levels. They do not go into the Underworks.
-
----
-
 ## Canton 1: The Foreign Quarter (North)
 
 The first canton most travelers encounter. Originally the only place outlanders were permitted; now open, but still the most cosmopolitan and least "Dunmer" part of the city. Four levels: Plaza, Waistworks, Canalworks, Underworks.
 
 ### Key Locations
 
-**Black Shalk Cornerclub** (Lower Waistworks, east end). Tavern and inn catering to foreigners. Publican **Raril Giral** offers food, drink, and beds. Huleeya, an Argonian Morag Tong thrall, can often be found here, though he is periodically harassed by House Hlaalu toughs.
+**Black Shalk Cornerclub** (Lower Waistworks, east end). Tavern and inn catering to foreigners. Publican **Raril Giral** offers food, drink, and beds. **Huleeya**, an Argonian Morag Tong thrall, can often be found here, though he is periodically harassed by House Hlaalu toughs.
 
-**Jobasha's Rare Books** (Lower Waistworks, west corridor). The largest bookshop in Chardenfell. Jobasha is a friend of Huleeya and a useful contact for anyone researching the Tribunal, the Nerevarine prophecies, or the Battle of Red Mountain.
+**Jobasha's Rare Books** (Lower Waistworks, west corridor). The largest bookshop in Chardenfell. **Jobasha** is a friend of **Huleeya** and a useful contact for anyone researching the Tribunal, the Nerevarine prophecies, or the Battle of Red Mountain.
 
 **Ibishammus** (Underworks). A Daedric shrine hidden in the sewers. Ordinators never come here. If the party needs to consort with Daedra or find someone who does, this is the place.
 
@@ -42,8 +34,6 @@ The first canton most travelers encounter. Originally the only place outlanders 
 
 - Huleeya knows things about the Morag Tong and the dissident underground. If the party looks like they might be useful to Mehra Milo, she may suggest they speak with him.
 - The Foreign Quarter is where outlander mercenaries, spies, and treasure-hunters gather. It's the easiest place in the city to hire muscle, or be hired.
-
----
 
 ## Canton 2: Hlaalu Compound (West)
 
@@ -62,8 +52,6 @@ The canton of House Hlaalu: merchants, bureaucrats, and the politics of coin. Th
 - Crassius Curio is a classic "quest-giver with a price." He will help the party, for a favor, a bribe, or something more embarrassing. He has no love for the Temple's stranglehold on the city, but he is not a dissident; he's an opportunist.
 - House Hlaalu has its own tensions with the Temple. A party that makes the right impression here could find quiet, deniable support for actions against the Temple's harder edges.
 
----
-
 ## Canton 3: Redoran Compound (Northwest, center)
 
 The canton of House Redoran: honor, duty, and ancestral tradition. The Redoran are the most martial of the Great Houses, and their canton includes a shrine, ancestral vaults, and the manors of noble families. They are more likely than Hlaalu to side with the Temple on principle, but they are also deeply concerned with *proper* conduct, and Temple corruption may offend their sense of honor.
@@ -79,7 +67,7 @@ The canton of House Redoran: honor, duty, and ancestral tradition. The Redoran a
 - Forvhren Teldren, a old Redoran veteran, could be an antagonist (if the party is seen as lawless) or an uneasy ally (if the party frames their actions as exposing corruption).
 - The ancestral vaults beneath the Redoran shrine are said to hold relics from the Battle of Red Mountain.
 
----
+<!-- pagebreak -->
 
 ## Canton 4: Telvanni Compound (East)
 
@@ -99,8 +87,6 @@ The canton of House Telvanni: wizard-lords, slaves, and monsters. The Telvanni r
 - Mavon Drenim will not help the party for free, but he might help them *against* the Temple if convinced it profits him. He has no loyalty to Almsivi.
 - Freeing Telvanni slaves is a messy, dangerous business, but it is exactly the kind of thing that would open a party's eyes to what the Temple tolerates.
 
----
-
 ## Canton 5: Arena (Northeast, center)
 
 The Arena canton is the city's entertainment district: a great domed arena for public combats, mock battles, and comic plays. Beneath the Arena, however, lies something far more significant: the **secret headquarters of the Morag Tong**, Chardenfell's guild of legal assassins.
@@ -109,14 +95,12 @@ The Arena canton is the city's entertainment district: a great domed arena for p
 
 **The Arena.** Seating for hundreds. Fights are not routinely scheduled; they are special events, often duels of honor or advancement. The Arena is a good place for the party to make a public spectacle, or to be made a spectacle of.
 
-**Morag Tong Guildhall** (Hidden Area, accessible through the Canalworks/Storage). The headquarters of the Morag Tong, presided over by Grandmaster **Eno Hlaalu**. The Tong operates with legal writs, and their targets include Temple officials, Hlaalu councilors, and Telvanni mages. They are, in their own way, a check on the powerful.
+**Morag Tong Guildhall** (Hidden Area, accessible through the Canalworks). The headquarters of the Morag Tong, presided over by Grandmaster **Eno Hlaalu**. The Tong operates with legal writs, and their targets include Temple officials, Hlaalu councilors, and Telvanni mages. They are, in their own way, a check on the powerful.
 
 ### DM Hooks
 
 - The Morag Tong is a potential ally for Mehra Milo, or a threat, if the Temple hires them first. A party carrying Nerevar's shard may be of interest to the Tong, who remember the old oaths.
 - Eno Hlaalu is a pragmatist. He will not risk the Tong for a doomed cause, but he will sell information and, for the right price, a writ.
-
----
 
 ## Canton 6: St. Delyn (Southwest, center)
 
@@ -130,10 +114,8 @@ A residential canton for commoners and paupers, named for **Saint Delyn the Wise
 
 ### DM Hooks
 
-- The Sixth House shrine is a "show, don't tell" opportunity: the Temple cannot or will not root out Dagoth Ur's cult even in its own city. Why? Incompetence? Complicity? Fear?
+- The Sixth House shrine is a clue: the Temple cannot or will not root out Dagoth Ur's cult even in its own city. Why? Incompetence? Complicity? Fear?
 - Commoners in St. Delyn are the people who suffer most from the Temple's policies. A party that treats them with respect can build a network of eyes and ears.
-
----
 
 ## Canton 7: St. Olms (Southeast, center)
 
@@ -149,7 +131,7 @@ The other residential canton, named for **Saint Olms the Just**. Low-cost housin
 
 - The Underworks of St. Olms are a haven for skooma addicts, fugitives, and cultists. A party that goes slumming here can find information, contraband, or trouble.
 
----
+<!-- pagebreak -->
 
 ## Canton 8: The Temple Compound (South)
 
@@ -161,23 +143,26 @@ The spiritual and political heart of Chardenfell. This is where the Tribunal Tem
 
 **The Halls of Wisdom and Justice.** Beneath the High Fane. The executive, administrative, judicial, and martial operations of the Temple. The **Hall of Justice** houses the Ordinators and their offices. The **Hall of Wisdom** contains the **Library of Vekh**, where **Mehra Milo** works.
 
-**The Palace of Vekh.** The abode of the god-hero Vekh. Only the most devout are admitted, and only at his invitation. Beneath the palace is the **Puzzle Canal**, a place of testing for heroes seeking Vekh's favor, guarded by Daedric servants.
+**The Palace of Vekh.** The abode of the god-hero Vekh. Only the most devout are admitted, and only at his invitation. Beneath the palace is the **Puzzle Canal**, a place of testing for heroes seeking Vekh's favor, guarded by several High Ordinators.
 
 **The Ministry of Truth.** The hollowed-out celestial rock hanging above the Temple Compound. A high-security prison accessible only by levitation. This is where the Temple imprisons dissident priests and attempts to "re-educate" them. Mehra Milo will eventually be held here if the party does not act.
 
-### DM Hooks: Showing the Temple's Dark Side
+```
+```
 
-This is the heart of the user's request. Mehra Milo's first task should force the party to *see* the Temple's cruelty without a villain monologue.
+### Mehra Milo's Quest
+
+Mehra Milo's first task should force the party to see the Temple's cruelty firsthand.
 
 **Mehra's First Task: The Missing Acolyte.** Mehra asks the party to look into the disappearance of a young Temple acolyte, a healer named **Sedyni** who worked in the High Fane's infirmary. Sedyni was last seen being taken to the Ministry of Truth for "questioning" after she was overheard expressing doubts about the Tribunal's divinity. Mehra cannot investigate openly; she is watched.
 
-- **The Investigation:** The party can trace Sedyni through the Temple Compound: a frightened healer in the High Fane, a bribable clerk in the Hall of Justice, a former prisoner in the Underworks who survived the Ministry.
-- **The Revelation:** Sedyni is not a criminal. She is a girl who asked questions. The Temple's response was to disappear her. If the party infiltrates the Ministry (or intercepts a transfer), they find her, broken, half-starved, and marked by "re-education."
-- **The Choice:** Rescuing Sedyni is a direct strike against the Temple. It proves Mehra's trust is well-placed and makes the party complicit in her dissident cause.
+- **Secrets and Clues:** The party can trace Sedyni through the Temple Compound.
+- Sedyni grew up in Vekh city and dreamed of becoming a healer since she was young.
+- Sedyni became a frightened after being asked to heal victims of "re-education" in the High Fane, to cover up the temple's unsavory methods. She had a friend named Endith Valodyn who is now terrified to speak to anyone since she is gone.
+- Sedyni couldn't stomach learning about the temple's awful methods. Where most healers are scared into silence, Sedyni kept asking questions to her higher ups, demanding answers even after she was told to drop it.
+- **Important.** The Temple's response was to disappear her after marking her as dissident. If the party infiltrates the Ministry (or intercepts a transfer), they find her, broken, half-starved, and marked by "re-education." Most healers are scared to near silence now.
 
-This task "shows" the Temple's evil: it disappears people for asking questions. It does not *tell* the party that the Temple is bad; it lets them see the machinery of repression firsthand.
-
----
+<!-- pagebreak -->
 
 ## Key NPCs & Factions
 
@@ -209,42 +194,53 @@ Chardenfell's guild of legal assassins. They operate on writs and are, by tradit
 
 A secretive network of Temple clergy who reject the Tribunal's claim to divinity and await the Nerevarine. They are hunted by the Ordinators and imprisoned in the Ministry of Truth. Their monastery at **Holamayan** is hidden from the Temple. Mehra Milo is their agent in Vekh City.
 
----
+<!-- pagebreak -->
 
-## Transport Quick Reference
+### Dunmer First Names
 
-| Destination | Method | Notes |
-|---|---|---|
-| Foreign Quarter ↔ Hlaalu | Gondola | |
-| Foreign Quarter ↔ Temple | Gondola | |
-| Arena ↔ Hlaalu / Telvanni / Temple | Gondola | |
-| Hlaalu ↔ Mainland (Seyda Neen, Ascadian Isles) | Bridge | |
-| Foreign Quarter ↔ Mainland | Bridge | |
-| Telvanni ↔ Mainland (Molag Mar) | Bridge | |
+| Male    | Female   |
+| :------ | :------- |
+| Ano     | Daynasa  |
+| Galos   | Daynila  |
+| Anes    | Felara   |
+| Arns    | Galsa    |
+| Avon    | Mivanu   |
+| Avus    | Thelama  |
+| Balen   | Velsa    |
+| Balis   | Veresa   |
+| Breyns  | Adrusu   |
+| Daris   | Alarvyne |
+| Direr   | Alavesa  |
+| Dranas  | Aldyne   |
+| Draren  | Alenus   |
+| Dravil  | Aleri    |
+| Dreyns  | Alfe     |
+| Enar    | Almse    |
+| Eno     | Almsi    |
+| Ervis   | Aloie    |
+| Fedris  | Alonisea |
+| Fendel  | Alurue   |
 
----
+| Male    | Female   |
+| :------ | :------- |
+| Gaden   | Andalin  |
+| Galar   | Andilo   |
+| Galtis  | Andilu   |
+| Gilas   | Ane      |
+| Gils    | Angahran |
+| Ienas   | Anis     |
+| Llaalam | Anise    |
+| Llerar  | Aralosea |
+| Manos   | Arara    |
+| Novor   | Arnsa    |
+| Ralen   | Arnsi    |
+| Ralyn   | Artisa   |
+| Talis   | Arvama   |
+| Taren   | Arvamea  |
+| Ulms    | Arvela   |
+| Vaval   | Aryne    |
 
-## DM Quick Reference: What the Party Might Do
+### Surnames
 
-| Party Action | Where It Leads | Key NPC |
-|---|---|---|
-| Investigate the missing acolyte | High Fane → Hall of Justice → Ministry of Truth | Mehra Milo, Temple clerks, Sedyni |
-| Seek information on the Dissidents | Library of Vekh (covertly) | Mehra Milo |
-| Hire muscle or assassins | Arena (Morag Tong) | Eno Hlaalu |
-| Make political allies | Hlaalu Compound (Curio Manor) | Crassius Curio |
-| Confront the Temple directly | High Fane / Halls of Wisdom & Justice | Archcanon Tholer Saryoni, Ordinators |
-| Explore the city's underside | Underworks (any canton) | Daedric cults, Sixth House Dreamers, criminals |
-| Research Nerevar / Red Mountain | Foreign Quarter (Jobasha's Rare Books) | Jobasha, Huleeya |
-
----
-
-## Loose Ends & Threads
-
-- **The Sixth House shrine in St. Delyn:** Dagoth Ur's influence is present even in the holy city. Who is protecting it? Or is the Temple simply unable to see it?
-- **The Ministry of Truth:** A prison in the sky. Rescuing a prisoner from it is a heist that requires levitation, inside knowledge, and nerve. Mehra Milo can provide the knowledge; the party must provide the nerve.
-- **Mavon Drenim's writ:** The Morag Tong has a contract on the Telvanni mage. If the party takes it, they gain the Tong's favor, but make an enemy of House Telvanni.
-- **The soul-gem shard:** Vekh himself may sense it. A visit to the Palace of Vekh, if the party can earn it, could reveal truths about Nerevar's fate that even Mehra Milo does not know.
-
----
-
-*This reference is adapted from the UESP wiki's articles on Vivec City, its cantons, and its inhabitants, with modifications for the Chardenfell homebrew setting (Vekh for Vivec, no Empire, Dagoth Ur's populist motivation).*
+**Common Surnames:**
+Aren, Dalen, Darethi, Daryon, Darys, Dran, Drom, Llendu, Llethan, Lloran, Nerano, Nirith, Releth, Romoren, Romori, Rothandus, Samori, Sarandas, Rothalor, Rothan, Rothari, Rurvyn.
