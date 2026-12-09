@@ -1,0 +1,178 @@
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[12pt,letterpaper,twocolumn,openany,nodeprecatedcode,bg=none]{dndbook}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc}
+\usepackage{etoolbox}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{tikz}
+
+% Reset zebra striping at the start of every table
+\AtBeginEnvironment{longtable}{\rowcolors{1}{white}{gray!10}\small}
+\AtBeginEnvironment{table}{\rowcolors{1}{white}{gray!10}}
+
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\captionsetup{labelformat=empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip}
+\setlength{\headheight}{15pt}
+
+% Prevent orphaned subsections
+\let\oldsubsection\subsection
+\renewcommand{\subsection}[1]{%
+  \needspace{5\baselineskip}%
+  \oldsubsection{#1}%
+}
+
+\begin{document}
+\onecolumn
+
+      \title{\includegraphics[width=0.9\textwidth,height=0.55\textheight,keepaspectratio]{barbarian.jpg}\\[1.5cm]Barbarian}
+  \author{Class Handbook}
+\date{}
+\maketitle
+
+
+
+\clearpage
+\twocolumn
+
+\section{Barbarian}\label{barbarian}
+
+\subsection{Core Barbarian Traits}\label{core-barbarian-traits}
+
+\needspace{11\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.4407}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5593}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Primary Ability}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Strength
+\end{minipage} \\
+\midrule\noalign{}
+\textbf{Hit Points} & 1d8 \\
+\textbf{Saving Throw Proficiencies} & Strength, Constitution \\
+\textbf{Skill Proficiencies} & Choose 2 skills \\
+\textbf{Weapon Proficiencies} & Choose 4 categories \\
+\textbf{Starting Equipment} & Padded Jacket (Hide), 2 Greataxes \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Barbarian Features}\label{barbarian-features}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1190}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2619}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6190}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Proficiency
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Class Features
+\end{minipage} \\
+\midrule\noalign{}
+1 & +2 & Totem Warrior, Distrustful \\
+2 & +2 & â€'' \\
+3 & +2 & Ability Bonus \\
+4 & +2 & â€'' \\
+5 & +2 & Two Attacks \\
+6 & +2 & â€'' \\
+7 & +2 & Ability Bonus \\
+8 & +2 & â€'' \\
+9 & +3 & Primal Strength \\
+10 & +3 & â€'' \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Level 1: Totem Warrior}\label{level-1-totem-warrior}
+
+As a Barbarian, you have been given a totem charm by your clan that is
+imbued with ancient magic of the wilds. On your turn, you can grasp your
+charm to activate its magic. You grow to be Large size and gain several
+effects which are listed below.
+
+\textbf{Duration.} This form lasts for 1 minute after which you enter an
+exhausted state, falling unconscious for 1 minute.
+
+\textbf{Activations.} You can activate your totem a number of times per
+long rest equal to your Constitution modifier.
+
+\textbf{Two-Handed Weapons.} You can wield two-handed weapons using only
+one hand. You can dual wield two-handed weapons as if they were light
+weapons. This means you roll both weapons' damage dice and add your
+ability modifier to the combined damage roll.
+
+\textbf{Throw Rocks.} As a ranged attack, you can throw large rocks and
+other massive objects for huge damage. They have a range of 60 feet, use
+1d12 as their damage die, and deal bludgeoning damage. You count as
+proficient when throwing rocks or other improvised weapons.
+
+\textbf{Primal Fortitude.} You gain resistance to poison damage and have
+advantage on saving throws against the effects of poison.
+
+\textbf{Metal Armor.} Metallic armor and other unnatural materials do
+not grow with you.
+
+\subsection{Level 1: Distrustful}\label{level-1-distrustful}
+
+As a Barbarian, you have been raised outside of standard civilization
+and thus are distrustful of many of its institutions. Narratively, you
+should decide on how this distrust will manifest in an interesting way.
+The classic form of distrust is that Barbarians do not trust tricksy
+wizards and their profane magic.
+
+\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
+
+You gain a +1 bonus to two different abilities of your choice.
+
+\subsection{Level 5: Two Attacks}\label{level-5-two-attacks}
+
+When you attack, you can make two weapon attacks.
+
+\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
+
+You gain a +1 bonus to two different abilities of your choice.
+
+\subsection{Level 9: Primal Strength}\label{level-9-primal-strength}
+
+You gain a +1 bonus to your Strength and Constitution, up to a maximum
+of +8.
+
+\onecolumn
+
+\clearpage
+\thispagestyle{empty}
+\begin{center}
+\vspace*{\fill}
+\includegraphics[width=0.7\textwidth,keepaspectratio]{giantGuy.jpg}\par
+\vspace{0.4cm}
+{\itshape The primal force of the wilds flows through its warriors.}\par
+\vspace*{\fill}
+\end{center}
+
+\end{document}

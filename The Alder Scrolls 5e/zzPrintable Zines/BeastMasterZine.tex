@@ -1,0 +1,222 @@
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[12pt,letterpaper,twocolumn,openany,nodeprecatedcode,bg=none]{dndbook}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc}
+\usepackage{etoolbox}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{tikz}
+
+% Reset zebra striping at the start of every table
+\AtBeginEnvironment{longtable}{\rowcolors{1}{white}{gray!10}\small}
+\AtBeginEnvironment{table}{\rowcolors{1}{white}{gray!10}}
+
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\captionsetup{labelformat=empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip}
+\setlength{\headheight}{15pt}
+
+% Prevent orphaned subsections
+\let\oldsubsection\subsection
+\renewcommand{\subsection}[1]{%
+  \needspace{5\baselineskip}%
+  \oldsubsection{#1}%
+}
+
+\begin{document}
+\onecolumn
+
+      \title{Beast Master}
+  \author{Class Handbook}
+\date{}
+\maketitle
+
+
+
+\clearpage
+\twocolumn
+
+\section{Beast Master}\label{beast-master}
+
+\subsection{Core Beast Master Traits}\label{core-beast-master-traits}
+
+\needspace{11\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Primary Ability}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wisdom
+\end{minipage} \\
+\midrule\noalign{}
+\textbf{Hit Points} & 1d6 \\
+\textbf{Saving Throw Proficiencies} & Dexterity, Wisdom \\
+\textbf{Skill Proficiencies} & Choose 3 skills \\
+\textbf{Weapon Proficiencies} & Choose 3 categories \\
+\textbf{Starting Equipment} & Padded Jacket, Cloak, 2 Handaxes, 2
+Daggers, Longbow \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Beast Master Features}\label{beast-master-features}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6800}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Proficiency
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Class Features
+\end{minipage} \\
+\midrule\noalign{}
+1 & +2 & Animal Companions, Beast Whisperer \\
+2 & +2 & â€'' \\
+3 & +2 & Ability Bonus \\
+4 & +2 & â€'' \\
+5 & +2 & Two Attacks, Warg \\
+6 & +2 & â€'' \\
+7 & +2 & Ability Bonus \\
+8 & +2 & â€'' \\
+9 & +3 & â€'' \\
+10 & +3 & â€'' \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Level 1: Animal Companions}\label{level-1-animal-companions}
+
+A Beast Master may attempt to forge a bond with an encountered animal.
+If the attempt succeeds, the animal becomes the Beast Master's loyal
+companion.
+
+\textbf{Establishing a connection.} The Beast Master must approach a
+single animal in a peaceful manner and make a DC 10 Wisdom (Animal
+Handling) check. On a success, the animal becomes the Beast Master's
+loyal companion.
+
+\textbf{Type of animals.} Both wild and domestic animals may be
+companions. Giant or magical animals may be companions at the DM's
+discretion.
+
+\textbf{Maximum companions.} A Beast Master may multiple companions, but
+the sum of the tiers of their companions may not exceed the Beast
+Master's Wisdom modifier. The Companion Combat Statistics table denotes
+the basic statistics of companions by tier. For example, a Beast Master
+
+\subsubsection{Companion Combat
+Statistics}\label{companion-combat-statistics}
+
+\needspace{11\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0750}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0750}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.3000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.3000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Tier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+AC
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+HP
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+No.~Attacks
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Attack Bonus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Damage
+\end{minipage} \\
+\midrule\noalign{}
+1 & 10 & 1 & 1 & +3 & 1d2 \\
+2 & 11 & 5 & 1 & +4 & 1d4 \\
+3 & 12 & 10 & 1 & +5 & 1d6+3 \\
+4 & 14 & 20 & 1 & +6 & 1d6+4 \\
+5 & 15 & 40 & 2 & +7 & 1d6+3 \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\textbf{Death or dismissal.} Animal companions use death saving throws
+as if they were another player character. If an animal companion dies or
+is dismissed, the Beast Master may attempt to forge a connection with a
+new animal.
+
+\textbf{Companions' behavior.} Once a connection is successfully
+established, the animal companion follows the Beast Master everywhere.
+It obeys basic commands from the Beast Master and will fight to defend
+the Beast Master. Companions take their own turn in combat immediately
+after the Beast Master's turn, they do not roll their own initiative.
+
+\textbf{Special abilities.} Each animal may have its own special
+abilities as determined by the DM. For example, a wolf might have a keen
+sense of smell for tracking, while an eagle would have keen sight for
+spotting features from great distances.
+
+\subsection{Level 1: Beast Whisperer}\label{level-1-beast-whisperer}
+
+Animals understand the basic meaning of a Beast Master's words.
+
+\textbf{At 2nd level:} The Beast Master can also understand the speech
+of animals through practice of druidic magic.
+
+\textbf{At 4th level:} The Beast Master can communicate empathically
+with animals within sight, without the need for words.
+
+Communication with animals is always commensurate to their Intelligence.
+
+\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
+
+You gain a +1 bonus to two different abilities of your choice.
+
+\subsection{Level 5: Two Attacks}\label{level-5-two-attacks}
+
+When you attack, you can make two weapon attacks.
+
+\subsection{Level 5: Warg}\label{level-5-warg}
+
+Through practice of druidic magic, a Beast Master can close their own
+eyes to see through the eyes as well as the other senses of their animal
+companions, wherever they may be. This requires deep concentration.
+
+\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
+
+You gain a +1 bonus to two different abilities of your choice.
+
+\onecolumn
+
+
+\end{document}

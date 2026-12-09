@@ -1,7 +1,7 @@
 ---
 title: Ranger
 author: Class Handbook
-tagline:
+tagline: 
 coverart: orcRanger.jpg
 splashart: rangerSD.png
 splashart-caption: A ranger is at home in the wilds.
@@ -26,21 +26,21 @@ endart-caption: A ranger is a natural companion to animals.
 | Level | Proficiency | Class Features                 |
 | ----- | ----------- | ------------------------------ |
 | 1     | +2          | Rapid Strike, Natural Leader   |
-| 2     | +2          | —                              |
+| 2     | +2          | â€”                              |
 | 3     | +2          | Superior Strike, Ability Bonus |
-| 4     | +2          | —                              |
+| 4     | +2          | â€”                              |
 | 5     | +2          | Whirling Strikes               |
-| 6     | +2          | —                              |
+| 6     | +2          | â€”                              |
 | 7     | +2          | Ability Bonus                  |
-| 8     | +2          | —                              |
+| 8     | +2          | â€”                              |
 | 9     | +3          | Mighty Strikes                 |
-| 10    | +3          | —                              |
+| 10    | +3          | â€”                              |
 
 ## Level 1: Rapid Strike
 
 You can sacrifice power for rapid strikes.
 
-**Swift Slash.** You can make two melee attacks as an action, but you do not add your ability modifier to your damage roll.
+**Swift Strike.** You can make two melee attacks as an action, but you do not add your ability modifier to your damage roll.
 
 **Quick Shot.** You can make two ranged attacks as an action, but you do not add your ability modifier to your damage roll.
 
@@ -70,4 +70,5 @@ You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 9: Mighty Strikes
 
-You can now add your ability modifier to damage rolls for attacks made with your Rapid Strike feature.
+You can now add your ability modifier to damage rolls when you use rapid strike.
+

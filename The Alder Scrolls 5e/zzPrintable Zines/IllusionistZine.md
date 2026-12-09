@@ -13,10 +13,10 @@ endart-caption: An illusionist is a master of the shadows.
 
 ## Core Illusionist Traits
 
-| **Primary Ability**            | Charisma                           |
+| **Primary Ability**            | Intelligence                       |
 | ------------------------------ | ---------------------------------- |
 | **Hit Points**                 | 1d6                                |
-| **Saving Throw Proficiencies** | Wisdom, Charisma                   |
+| **Saving Throw Proficiencies** | Intelligence, Wisdom, Charisma     |
 | **Skill Proficiencies**        | Choose 3 skills                    |
 | **Weapon Proficiencies**       | Choose 1 category                  |
 | **Starting Equipment**         | Padded Jacket, Dagger, Cloak, Wand |
@@ -26,19 +26,19 @@ endart-caption: An illusionist is a master of the shadows.
 | Level | Proficiency | Class Features |
 | ----- | ----------- | -------------- |
 | 1     | +2          | Spellcasting   |
-| 2     | +2          | —              |
+| 2     | +2          | â€”              |
 | 3     | +2          | Ability Bonus  |
-| 4     | +2          | —              |
+| 4     | +2          | â€”              |
 | 5     | +2          | Illusory Copy  |
-| 6     | +2          | —              |
+| 6     | +2          | â€”              |
 | 7     | +2          | Ability Bonus  |
-| 8     | +2          | —              |
-| 9     | +3          | —              |
-| 10    | +3          | —              |
+| 8     | +2          | â€”              |
+| 9     | +3          | â€”              |
+| 10    | +3          | â€”              |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Illusionist spell list. Charisma is your casting ability. You know two cantrips.
+You can cast spells from the Illusionist spell list. Intelligence is your casting ability. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -48,14 +48,14 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 | Level | 1 | 2 | 3 |
 | ----- | - | - | - |
-| 1     | 1 | – | – |
-| 2     | 2 | – | – |
-| 3     | 2 | – | – |
-| 4     | 3 | – | – |
-| 5     | 4 | 1 | – |
-| 6     | 4 | 2 | – |
-| 7     | 4 | 2 | – |
-| 8     | 4 | 3 | – |
+| 1     | 1 | â€“ | â€“ |
+| 2     | 2 | â€“ | â€“ |
+| 3     | 2 | â€“ | â€“ |
+| 4     | 3 | â€“ | â€“ |
+| 5     | 4 | 1 | â€“ |
+| 6     | 4 | 2 | â€“ |
+| 7     | 4 | 2 | â€“ |
+| 8     | 4 | 3 | â€“ |
 | 9     | 4 | 3 | 1 |
 | 10    | 4 | 3 | 2 |
 
@@ -112,10 +112,6 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5  | Mirror Image |
 | 6  | Misty Step |
 
-```{=latex}
-\newpage
-```
-
 ### Level 3 Spells
 
 | d6 | Level 3 |
@@ -126,10 +122,6 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 4  | Hallucinatory Terrain |
 | 5  | Rope Trick |
 | 6  | Spectral Force |
-
-```{=latex}
-\newpage
-```
 
 # Illusionist Spell List
 
@@ -281,24 +273,24 @@ Choose a creature that you can see within range. The target must succeed on a Wi
 
 **Duration:** Up to 10 minutes
 
-You create the illusion of a creature with the stats listed below and an appearance of your choice. The illusion acts as you wish. Each time it takes damage, you must make a Charisma save. If you fail, the spell ends early. Otherwise, reduce the damage to 0.
+You create the illusion of a creature with the stats listed below and an appearance of your choice. The illusion acts as you wish. Each time it takes damage, you must make an Intelligence save. If you fail, the spell ends early. Otherwise, reduce the damage to 0.
 
 The force is incapable of moving objects, opening doors, and so on. The damage from its attacks reflects psychic distress.
 
->**Improved Phantasmal Force**
->*Level 3 Large Construct, Unaligned*
+> **Improved Phantasmal Force**
+> *Level 3 Large Construct, Unaligned*
 >
->**AC:** 15
+> **AC:** 15
 >
->**HP:** 20
+> **HP:** 20
 >
->**Tests:** +0
+> **Tests:** +0
 >
->**Spd:** 40
+> **Spd:** 40
 >
->**XP:** 0
+> **XP:** 0
 >
->**Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 2d6 psychic damage, and the target is either goaded for 1 round or it is pushed 10 feet.
+> **Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 2d6 psychic damage, and the target is either goaded for 1 round or it is pushed 10 feet.
 
 ---
 
@@ -346,10 +338,6 @@ A creature can determine that it is an illusion with a successful Intelligence (
 
 ---
 
-```{=latex}
-\newpage
-```
-
 ## Mirror Image
 
 **Level:** 2
@@ -376,10 +364,6 @@ Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied 
 
 ---
 
-```{=latex}
-\newpage
-```
-
 ## Phantasmal Force
 
 **Level:** 1
@@ -388,26 +372,26 @@ Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied 
 
 **Duration:** Up to 10 minutes
 
-You create the illusion of a creature with the stats listed below and an appearance of your choice. The illusion acts as you wish. Each time it takes damage, you must make a Charisma save. If you fail, the spell ends early. Otherwise, reduce the damage to 0.
+You create the illusion of a creature with the stats listed below and an appearance of your choice. The illusion acts as you wish. Each time it takes damage, you must make an Intelligence save. If you fail, the spell ends early. Otherwise, reduce the damage to 0.
 
 The force is incapable of moving objects, opening doors, and so on. The damage from its attacks reflects psychic distress.
 
->**Phantasmal Force**
->*Level 1 Medium Construct, Unaligned*
+> **Phantasmal Force**
+> *Level 1 Medium Construct, Unaligned*
 >
->**AC:** 14
+> **AC:** 14
 >
->**HP:** 8
+> **HP:** 8
 >
->**Tests:** +0
+> **Tests:** +0
 >
->**Spd:** 30
+> **Spd:** 30
 >
->**XP:** 0
+> **XP:** 0
 >
->**Skirmisher.** Can dash without using an action.
+> **Skirmisher.** Can dash without using an action.
 >
->**Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 1d10 psychic damage.
+> **Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 1d10 psychic damage.
 
 ---
 
@@ -437,10 +421,6 @@ Creatures on the platform remain invisible until they take damage or target a ho
 
 ---
 
-```{=latex}
-\newpage
-```
-
 ## Spectral Force
 
 **Level:** 3
@@ -449,24 +429,24 @@ Creatures on the platform remain invisible until they take damage or target a ho
 
 **Duration:** Up to 10 minutes
 
-You create the illusion of a creature with the stats listed below and an appearance of your choice. When you create the illusion, you can choose for it to be invisible until it attacks. The illusion acts as you wish. Each time it takes damage, you must make a Charisma save. If you fail, the spell ends early. Otherwise, reduce the damage to 0.
+You create the illusion of a creature with the stats listed below and an appearance of your choice. When you create the illusion, you can choose for it to be invisible until it attacks. The illusion acts as you wish. Each time it takes damage, you must make an Intelligence save. If you fail, the spell ends early. Otherwise, reduce the damage to 0.
 
 The force is incapable of moving objects, opening doors, and so on. The damage from its attacks reflects psychic distress.
 
->**Spectral Force**
->*Level 5 Medium Construct, Unaligned*
+> **Spectral Force**
+> *Level 5 Medium Construct, Unaligned*
 >
->**AC:** 16
+> **AC:** 16
 >
->**HP:** 30
+> **HP:** 30
 >
->**Tests:** +2
+> **Tests:** +2
 >
->**Spd:** 40 ft., fly
+> **Spd:** 40 ft., fly
 >
->**XP:** 0
+> **XP:** 0
 >
->**Initiative 20: Phantasmal Strike.** Melee attack, +6 to hit. 2d8 psychic damage, and the target is either goaded or frightened until after its next turn.
+> **Initiative 20: Phantasmal Strike.** Melee attack, +6 to hit. 2d8 psychic damage, and the target is either goaded or frightened until after its next turn.
 
 ---
 
@@ -480,8 +460,3 @@ The force is incapable of moving objects, opening doors, and so on. The damage f
 
 You create a thick, billowing wall of fog that blocks sight and sound. It is one-foot thick, 10 feet high, and up to 30 feet long. The wall can bend and turn as you wish, but all of it must be within the spell's range when you create it.
 
-```{=latex}
-\onecolumn
-```
-
-![](spellRune2.jpg){ width=100% }

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  18 NOV 2026 23:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 22:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1270,31 +1270,42 @@ Overfull \hbox (1.57657pt too wide) in paragraph at lines 71--71
  []
 
 
-Overfull \hbox (12.478pt too wide) in paragraph at lines 92--93
+Overfull \hbox (14.88615pt too wide) in paragraph at lines 93--94
 []\T1/pbk/l/n/12 (-20) Level  
  []
 
 
-Overfull \hbox (25.92151pt too wide) in paragraph at lines 94--95
+Overfull \hbox (31.20358pt too wide) in paragraph at lines 95--96
 []\T1/pbk/l/n/12 (-20) Proficiency  
  []
 
+
+Overfull \hbox (29.14772pt too wide) in paragraph at lines 97--98
+[]\T1/pbk/l/n/12 (-20) Charms  
+ []
+
+
+Overfull \hbox (0.53906pt too wide) in paragraph at lines 111--111
+[]|\T1/pbk/l/n/12 (-20) 10|  
+ []
+
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 175.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 181.
 [2
 
 
-] [3
+]
+LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
+(Font)              Font shape `T1/pbk/l/it' tried instead on input line 214.
+ [3] [4
 
 ]
-<bardSD.png, id=17, 448.67625pt x 637.63219pt>
+<bardSD.png, id=21, 448.67625pt x 637.63219pt>
 File: bardSD.png Graphic file (type png)
 <use bardSD.png>
-Package pdftex.def Info: bardSD.png  used on input line 227.
+Package pdftex.def Info: bardSD.png  used on input line 285.
 (pdftex.def)             Requested size: 354.12144pt x 503.27635pt.
-LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 229.
- [4
+ [5
 
 
  <./bardSD.png>] (BardZine.aux)
@@ -1304,20 +1315,20 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26704 strings out of 467392
- 569289 string characters out of 5405638
- 1040015 words of memory out of 5000000
- 55421 multiletter control sequences out of 15000+600000
- 654591 words of font info for 136 fonts, out of 8000000 for 9000
+ 26733 strings out of 467392
+ 569605 string characters out of 5405638
+ 1043301 words of memory out of 5000000
+ 55434 multiletter control sequences out of 15000+600000
+ 655650 words of font info for 147 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 136i,18n,156p,1007b,861s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 136i,17n,156p,1007b,867s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on BardZine.pdf (4 pages, 1910793 bytes).
+Output written on BardZine.pdf (5 pages, 1915662 bytes).
 PDF statistics:
- 38 PDF objects out of 1000 (max. 8388607)
+ 41 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  48663 words of extra memory for PDF output out of 51595 (max. 10000000)
 

@@ -1,3 +1,14 @@
+---
+title: Barbarian
+author: Class Handbook
+tagline: 
+coverart: barbarian.jpg
+splashart: 
+splashart-caption: 
+endart: giantGuy.jpg
+endart-caption: The primal force of the wilds flows through its warriors.
+---
+
 # Barbarian
 
 ## Core Barbarian Traits
@@ -15,15 +26,15 @@
 | Level | Proficiency | Class Features             |
 | ----- | ----------- | -------------------------- |
 | 1     | +2          | Totem Warrior, Distrustful |
-| 2     | +2          | —                          |
+| 2     | +2          | â€”                          |
 | 3     | +2          | Ability Bonus              |
-| 4     | +2          | —                          |
+| 4     | +2          | â€”                          |
 | 5     | +2          | Two Attacks                |
-| 6     | +2          | —                          |
+| 6     | +2          | â€”                          |
 | 7     | +2          | Ability Bonus              |
-| 8     | +2          | —                          |
+| 8     | +2          | â€”                          |
 | 9     | +3          | Primal Strength            |
-| 10    | +3          | —                          |
+| 10    | +3          | â€”                          |
 
 ## Level 1: Totem Warrior
 
@@ -60,3 +71,4 @@ You gain a +1 bonus to two different abilities of your choice.
 ## Level 9: Primal Strength
 
 You gain a +1 bonus to your Strength and Constitution, up to a maximum of +8.
+

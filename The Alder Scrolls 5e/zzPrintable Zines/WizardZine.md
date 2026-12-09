@@ -26,15 +26,15 @@ endart-caption: Does the wizard make the spellbook? Or does the spellbook make t
 | Level | Proficiency | Class Features |
 | ----- | ----------- | -------------- |
 | 1     | +2          | Spellcasting   |
-| 2     | +2          | —              |
+| 2     | +2          | â€”              |
 | 3     | +2          | Ability Bonus  |
-| 4     | +2          | —              |
-| 5     | +2          | —              |
-| 6     | +2          | —              |
+| 4     | +2          | â€”              |
+| 5     | +2          | â€”              |
+| 6     | +2          | â€”              |
 | 7     | +2          | Ability Bonus  |
-| 8     | +2          | —              |
-| 9     | +3          | —              |
-| 10    | +3          | —              |
+| 8     | +2          | â€”              |
+| 9     | +3          | â€”              |
+| 10    | +3          | â€”              |
 
 ## Level 1: Spellcasting
 
@@ -48,14 +48,14 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 | Level | 1   | 2   | 3   |
 | ----- | --- | --- | --- |
-| 1     | 2   | –   | –   |
-| 2     | 2   | –   | –   |
-| 3     | 3   | –   | –   |
-| 4     | 3   | –   | –   |
-| 5     | 4   | 2   | –   |
-| 6     | 4   | 2   | –   |
-| 7     | 4   | 3   | –   |
-| 8     | 4   | 3   | –   |
+| 1     | 2   | â€“   | â€“   |
+| 2     | 2   | â€“   | â€“   |
+| 3     | 3   | â€“   | â€“   |
+| 4     | 3   | â€“   | â€“   |
+| 5     | 4   | 2   | â€“   |
+| 6     | 4   | 2   | â€“   |
+| 7     | 4   | 3   | â€“   |
+| 8     | 4   | 3   | â€“   |
 | 9     | 4   | 3   | 2   |
 | 10    | 4   | 3   | 2   |
 
@@ -81,10 +81,6 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 4   | Minor Illusion   |
 | 5   | Prestidigitation |
 | 6   | Ray of Frost     |
-
-```{=latex}
-\clearpage
-```
 
 ### Level 1 Spells
 
@@ -126,10 +122,6 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 6   | Lightning Bolt  |
 | 7   | Speak with Dead |
 | 8   | Water Breathing |
-
-```{=latex}
-\newpage
-```
 
 # Wizard Spell List
 
@@ -395,7 +387,7 @@ You can make ranged spell attacks against up to three targets. The damage is 6d1
 
 **Duration:** 8 hours
 
-You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Dexterity modifier.
+You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Wisdom modifier. The spell ends if you cast it again.
 
 ---
 
@@ -560,3 +552,4 @@ The damage increases to 3d8 thunder damage if you use a level 2 slot and 4d8 thu
 **Duration:** 24 hours
 
 This spell grants up to ten willing creatures of your choice within range the ability to breathe underwater until the spell ends. Affected creatures also retain their normal mode of respiration.
+

@@ -1,10 +1,10 @@
 ---
 title: Bard
 author: Class Handbook
-tagline:
+tagline: 
 coverart: bard.jpg
-splashart:
-splashart-caption:
+splashart: 
+splashart-caption: 
 endart: bardSD.png
 endart-caption: A bard is never alone so long as they have a song in their heart.
 ---
@@ -24,18 +24,18 @@ endart-caption: A bard is never alone so long as they have a song in their heart
 
 ## Bard Features
 
-| Level | Proficiency | Class Features                                     |
-| ----- | ----------- | -------------------------------------------------- |
-| 1     | +2          | Bardic Influence, Bardic Inspiration, Bardic Magic |
-| 2     | +2          | —                                                  |
-| 3     | +2          | Ability Bonus                                      |
-| 4     | +2          | —                                                  |
-| 5     | +2          | —                                                  |
-| 6     | +2          | —                                                  |
-| 7     | +2          | Ability Bonus                                      |
-| 8     | +2          | —                                                  |
-| 9     | +3          | —                                                  |
-| 10    | +3          | —                                                  |
+| Level | Proficiency | Charms | Class Features                                      |
+| ----- | ----------- | ------ | --------------------------------------------------- |
+| 1     | +2          | 2      | Bardic Influence, Bardic Inspiration, Bardic Charms |
+| 2     | +2          | 2      | â€”                                                   |
+| 3     | +2          | 2      | Ability Bonus                                       |
+| 4     | +2          | 3      | â€”                                                   |
+| 5     | +2          | 3      | â€”                                                   |
+| 6     | +2          | 4      | â€”                                                   |
+| 7     | +2          | 4      | Ability Bonus                                       |
+| 8     | +2          | 5      | â€”                                                   |
+| 9     | +3          | 5      | â€”                                                   |
+| 10    | +3          | 5      | â€”                                                   |
 
 ## Level 1: Bardic Influence
 
@@ -60,27 +60,81 @@ All dice you gained on your last turn are lost at the start of your next turn wh
 | 9     | 5d6                     |
 | 10    | 5d6                     |
 
-## Level 1: Bardic Magic
+## Level 1: Bardic Charms
 
-You pick up a strange mix of magic from your travels and studies. The table below summarizes when you learn spells. When you gain a spell, pick another class and roll on its table of your new spell's level. You learn that spell. Alternatively, you can learn a spell taught to you by a tutor, scroll, or other source of magic found during your adventure's as determined by the DM. Charisma is your spellcasting ability for all spells and magic abilities you learn.
+**Charms.** You pick up a strange mix of magic from your travels and studies called charms. These are a specific type of spell that do not have levels.
 
-After you cast the spell, you cannot cast it again until you finish a long rest unless the spell is a cantrip. You cast a non-cantrip spell as if you used a spell slot equal to the spell's level.
+**Saving Throws.** The saving throw DC of your Bard features is 8 + your Charisma modifier + your proficiency bonus.
 
-The 'C' column is for cantrips.
+**Casting Charms.** As an action, you can attempt to cast a charm by making a Charisma check against its DC. If the charm calls for a saving throw, your spell save DC is 8 + your Charisma modifier + your proficiency bonus.
 
-| Level | C   | 1   | 2   |
-| ----- | --- | --- | --- |
-| 1     | 1   | –   | –   |
-| 2     | 1   | 1   | –   |
-| 4     | 2   | 1   | –   |
-| 6     | 2   | 2   | –   |
-| 8     | 2   | 2   | 1   |
-| 10    | 2   | 2   | 2   |
+**Learning Charms.** You start with 2 charms known. You gain new charms as you level up as denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
+
+**Magical Mishaps.** If you ever roll a critical failure on your Charisma check to cast a charm, it backfires. The DM decides the nature of the backfire, but the standard backfire is that if the charm targets a foe, it targets an ally instead and vice versa.
 
 ## Level 3: Ability Bonus
 
 You gain a +1 bonus to two different abilities of your choice.
 
+## Level 5: Enhanced Charm
+
+Choose one charm. You gain advantage on Charisma checks to cast that charm.
+
 ## Level 7: Ability Bonus
 
 You gain a +1 bonus to two different abilities of your choice.
+
+## Level 9: Masterful Charm
+
+Choose one charm. Enemies have disadvantage on saving throws to resist that charm.
+
+# Charms
+
+## Detect Magic
+
+*DC 5*
+
+You see the presence of magical effects within 30 feet on objects that are visible to you. Magic appears as a faint aura, the details of which allow you to determine its origin and the basic details of its effect.
+
+If the object is a magic item, you can figure out how to use it even if using it is normally restricted to a different class.
+
+## Fear
+
+*DC 15*
+
+A creature within 30 feet of you must succeed on a Wisdom saving throw or drop whatever it is holding and become frightened of you for the duration.
+
+If the creature ends its turn in a space where it doesn't have line of sight to you, the creature makes a Wisdom saving throw. On a successful save, the effect ends on that creature.
+
+## Healing Hands
+
+*DC 15*
+
+You touch a creature and end one condition on it: blinded, paralyzed, or poisoned. If the creature has no such conditions, it heals 1d6 hit points per Bard level you have.
+
+On a failed Charisma check, the creature takes 1d6 necrotic damage instead and you cannot heal that creature until you finish a long rest.
+
+## Rally
+
+*DC 10*
+
+Ends the frightened condition on all allies within 30 feet.
+
+## Sleep
+
+*DC 10*
+
+Choose any number of creatures within 30 feet of you. They must succeed on a Constitution saving throw or fall asleep for a number of turns equal to your Bard level. Any damage or sudden motion or shaking awakens them.
+
+## Suggestion
+
+*DC 15*
+
+Choose any number of creatures within 30 feet of you. They must succeed on a Wisdom saving throw or follow your suggestion for a number of turns equal to your Bard level. If the suggestion is obviously harmful to them or their allies they resist it. When the charm ends, they realize that you have magically manipulated them.
+
+## Weakness
+
+*DC 10*
+
+Choose a creature within 30 feet of you. The creature loses any resistances or immunities to one damage type of your choosing, allowing you to harm otherwise invulnerable monsters.
+

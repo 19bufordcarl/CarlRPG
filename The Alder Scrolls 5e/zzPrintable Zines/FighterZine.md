@@ -1,10 +1,10 @@
 ---
 title: Fighter
 author: Class Handbook
-tagline:
+tagline: 
 coverart: orcFighter.png
-splashart:
-splashart-caption:
+splashart: 
+splashart-caption: 
 endart: monsterHunter.jpg
 endart-caption: A fighter stands tall against all odds.
 ---
@@ -13,28 +13,28 @@ endart-caption: A fighter stands tall against all odds.
 
 ## Core Fighter Traits
 
-| **Primary Ability**            | Strength                                               |
-| ------------------------------ | ------------------------------------------------------ |
-| **Hit Points**                 | 1d8                                                    |
-| **Saving Throw Proficiencies** | Strength, Dexterity, Constitution                      |
-| **Skill Proficiencies**        | Choose 2 skills                                        |
-| **Weapon Proficiencies**       | Choose 4 categories                                    |
-| **Starting Equipment**         | Chain Mail, Open Helm, Greatsword, Sabre, Large Shield |
+| **Primary Ability**            | Strength                                    |
+| ------------------------------ | ------------------------------------------- |
+| **Hit Points**                 | 1d8                                         |
+| **Saving Throw Proficiencies** | Strength, Dexterity, Constitution           |
+| **Skill Proficiencies**        | Choose 2 skills                             |
+| **Weapon Proficiencies**       | Choose 4 categories                         |
+| **Starting Equipment**         | Chain Mail, Greatsword, Sabre, Large Shield |
 
 ## Fighter Features
 
 | Level | Proficiency | Class Features                        |
 | ----- | ----------- | ------------------------------------- |
 | 1     | +2          | Weapon Specialization, Fighting Style |
-| 2     | +2          | —                                     |
+| 2     | +2          | â€”                                     |
 | 3     | +2          | Specialist Attack, Ability Bonus      |
-| 4     | +2          | —                                     |
+| 4     | +2          | â€”                                     |
 | 5     | +2          | Two Attacks                           |
-| 6     | +2          | —                                     |
+| 6     | +2          | â€”                                     |
 | 7     | +2          | Ability Bonus                         |
-| 8     | +2          | —                                     |
+| 8     | +2          | â€”                                     |
 | 9     | +3          | Three Attacks                         |
-| 10    | +3          | —                                     |
+| 10    | +3          | â€”                                     |
 
 ## Level 1: Weapon Specialization
 
@@ -72,3 +72,4 @@ You gain a +1 bonus to two different abilities of your choice.
 ## Level 9: Three Attacks
 
 When you attack, you can make three weapon attacks.
+

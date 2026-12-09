@@ -84,28 +84,31 @@ Instruments \\
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.0758}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1667}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.7576}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0685}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1507}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0822}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.6986}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Proficiency
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Charms
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & Bardic Influence, Bardic Inspiration, Bardic Magic \\
-2 & +2 & --- \\
-3 & +2 & Ability Bonus \\
-4 & +2 & --- \\
-5 & +2 & --- \\
-6 & +2 & --- \\
-7 & +2 & Ability Bonus \\
-8 & +2 & --- \\
-9 & +3 & --- \\
-10 & +3 & --- \\
+1 & +2 & 2 & Bardic Influence, Bardic Inspiration, Bardic Charms \\
+2 & +2 & 2 & â€'' \\
+3 & +2 & 2 & Ability Bonus \\
+4 & +2 & 3 & â€'' \\
+5 & +2 & 3 & â€'' \\
+6 & +2 & 4 & â€'' \\
+7 & +2 & 4 & Ability Bonus \\
+8 & +2 & 5 & â€'' \\
+9 & +3 & 5 & â€'' \\
+10 & +3 & 5 & â€'' \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -162,61 +165,116 @@ Bardic Inspiration Dice
 \end{table}
 }
 
-\subsection{Level 1: Bardic Magic}\label{level-1-bardic-magic}
+\subsection{Level 1: Bardic Charms}\label{level-1-bardic-charms}
 
-You pick up a strange mix of magic from your travels and studies. The
-table below summarizes when you learn spells. When you gain a spell,
-pick another class and roll on its table of your new spell's level. You
-learn that spell. Alternatively, you can learn a spell taught to you by
-a tutor, scroll, or other source of magic found during your adventure's
-as determined by the DM. Charisma is your spellcasting ability for all
-spells and magic abilities you learn.
+\textbf{Charms.} You pick up a strange mix of magic from your travels
+and studies called charms. These are a specific type of spell that do
+not have levels.
 
-After you cast the spell, you cannot cast it again until you finish a
-long rest unless the spell is a cantrip. You cast a non-cantrip spell as
-if you used a spell slot equal to the spell's level.
+\textbf{Saving Throws.} The saving throw DC of your Bard features is 8 +
+your Charisma modifier + your proficiency bonus.
 
-The `C' column is for cantrips.
+\textbf{Casting Charms.} As an action, you can attempt to cast a charm
+by making a Charisma check against its DC. If the charm calls for a
+saving throw, your spell save DC is 8 + your Charisma modifier + your
+proficiency bonus.
 
-\needspace{13\baselineskip}
+\textbf{Learning Charms.} You start with 2 charms known. You gain new
+charms as you level up as denoted in the Bard Features table. You can
+change the charms you know with different charms whenever you finish a
+period of extended downtime.
 
-{\def\LTcaptype{none} % do not increment counter
-\begin{table}[!htbp]
-\centering
-\begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3571}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}@{}}
-\toprule\noalign{}
-\begin{minipage}[b]{\linewidth}\raggedright
-Level
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-C
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-1
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-2
-\end{minipage} \\
-\midrule\noalign{}
-1 & 1 & -- & -- \\
-2 & 1 & 1 & -- \\
-4 & 2 & 1 & -- \\
-6 & 2 & 2 & -- \\
-8 & 2 & 2 & 1 \\
-10 & 2 & 2 & 2 \\
-\bottomrule\noalign{}
-\end{tabular}
-\end{table}
-}
+\textbf{Magical Mishaps.} If you ever roll a critical failure on your
+Charisma check to cast a charm, it backfires. The DM decides the nature
+of the backfire, but the standard backfire is that if the charm targets
+a foe, it targets an ally instead and vice versa.
 
 \subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
 
 You gain a +1 bonus to two different abilities of your choice.
 
+\subsection{Level 5: Enhanced Charm}\label{level-5-enhanced-charm}
+
+Choose one charm. You gain advantage on Charisma checks to cast that
+charm.
+
 \subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
 
 You gain a +1 bonus to two different abilities of your choice.
+
+\subsection{Level 9: Masterful Charm}\label{level-9-masterful-charm}
+
+Choose one charm. Enemies have disadvantage on saving throws to resist
+that charm.
+
+\section{Charms}\label{charms}
+
+\subsection{Detect Magic}\label{detect-magic}
+
+\emph{DC 5}
+
+You see the presence of magical effects within 30 feet on objects that
+are visible to you. Magic appears as a faint aura, the details of which
+allow you to determine its origin and the basic details of its effect.
+
+If the object is a magic item, you can figure out how to use it even if
+using it is normally restricted to a different class.
+
+\subsection{Fear}\label{fear}
+
+\emph{DC 15}
+
+A creature within 30 feet of you must succeed on a Wisdom saving throw
+or drop whatever it is holding and become frightened of you for the
+duration.
+
+If the creature ends its turn in a space where it doesn't have line of
+sight to you, the creature makes a Wisdom saving throw. On a successful
+save, the effect ends on that creature.
+
+\subsection{Healing Hands}\label{healing-hands}
+
+\emph{DC 15}
+
+You touch a creature and end one condition on it: blinded, paralyzed, or
+poisoned. If the creature has no such conditions, it heals 1d6 hit
+points per Bard level you have.
+
+On a failed Charisma check, the creature takes 1d6 necrotic damage
+instead and you cannot heal that creature until you finish a long rest.
+
+\subsection{Rally}\label{rally}
+
+\emph{DC 10}
+
+Ends the frightened condition on all allies within 30 feet.
+
+\subsection{Sleep}\label{sleep}
+
+\emph{DC 10}
+
+Choose any number of creatures within 30 feet of you. They must succeed
+on a Constitution saving throw or fall asleep for a number of turns
+equal to your Bard level. Any damage or sudden motion or shaking awakens
+them.
+
+\subsection{Suggestion}\label{suggestion}
+
+\emph{DC 15}
+
+Choose any number of creatures within 30 feet of you. They must succeed
+on a Wisdom saving throw or follow your suggestion for a number of turns
+equal to your Bard level. If the suggestion is obviously harmful to them
+or their allies they resist it. When the charm ends, they realize that
+you have magically manipulated them.
+
+\subsection{Weakness}\label{weakness}
+
+\emph{DC 10}
+
+Choose a creature within 30 feet of you. The creature loses any
+resistances or immunities to one damage type of your choosing, allowing
+you to harm otherwise invulnerable monsters.
 
 \onecolumn
 

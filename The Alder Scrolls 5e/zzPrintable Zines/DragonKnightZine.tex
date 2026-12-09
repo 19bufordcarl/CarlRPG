@@ -1,0 +1,193 @@
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[12pt,letterpaper,twocolumn,openany,nodeprecatedcode,bg=none]{dndbook}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc}
+\usepackage{etoolbox}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{tikz}
+
+% Reset zebra striping at the start of every table
+\AtBeginEnvironment{longtable}{\rowcolors{1}{white}{gray!10}\small}
+\AtBeginEnvironment{table}{\rowcolors{1}{white}{gray!10}}
+
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\captionsetup{labelformat=empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip}
+\setlength{\headheight}{15pt}
+
+% Prevent orphaned subsections
+\let\oldsubsection\subsection
+\renewcommand{\subsection}[1]{%
+  \needspace{5\baselineskip}%
+  \oldsubsection{#1}%
+}
+
+\begin{document}
+\onecolumn
+
+      \title{Dragon Knight}
+  \author{Class Handbook}
+\date{}
+\maketitle
+
+
+
+\clearpage
+\twocolumn
+
+\section{Dragon Knight}\label{dragon-knight}
+
+\subsection{Core Dragon Knight Traits}\label{core-dragon-knight-traits}
+
+\needspace{11\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.3562}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6438}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Primary Ability}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Strength
+\end{minipage} \\
+\midrule\noalign{}
+\textbf{Hit Points} & 1d8 \\
+\textbf{Saving Throw Proficiencies} & Strength, Constitution \\
+\textbf{Skill Proficiencies} & Choose 2 skills \\
+\textbf{Weapon Proficiencies} & Choose 4 categories \\
+\textbf{Starting Equipment} & Half Plate, Greatsword, Longsword, Large
+Shield \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Dragon Knight Features}\label{dragon-knight-features}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6800}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Proficiency
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Class Features
+\end{minipage} \\
+\midrule\noalign{}
+1 & +2 & Breath Weapon, Draconic Resilience \\
+2 & +2 & â€'' \\
+3 & +2 & Ability Bonus \\
+4 & +2 & â€'' \\
+5 & +2 & Two Attacks \\
+6 & +2 & Enhanced Breath Weapon \\
+7 & +2 & Ability Bonus \\
+8 & +2 & â€'' \\
+9 & +3 & Three Attacks \\
+10 & +3 & â€'' \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Level 1: Breath Weapon}\label{level-1-breath-weapon}
+
+As a Dragon Knight, you have been trained in the ancient magic of the
+dragons and are able to evoke their magic by breathing raw elemental
+power. Choose one of the following damage types for your breath weapon
+when you become a Dragon Knight.
+
+\needspace{11\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3056}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3611}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Damage Type
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Affected Area
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Saving Throw
+\end{minipage} \\
+\midrule\noalign{}
+Fire & 15-foot cone & Dexterity \\
+Cold & 15-foot cone & Constitution \\
+Lightning & 30-foot line & Dexterity \\
+Acid & 30-foot line & Dexterity \\
+Poison & 15-foot cube & Constitution \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+Once per turn, whenever you take the attack action, you may replace one
+of your attacks with your breath weapon. Each creature in the affected
+area must make a saving throw with the respective ability, taking 3d6 +
+your level in damage of the respective type on a failed save or half
+damage on a successful one.
+
+The save DC for your breath weapon is equal to 8 + your Constitution
+modifier + your proficiency bonus.
+
+\subsection{Level 1: Draconic
+Resilience}\label{level-1-draconic-resilience}
+
+You gain resistance to the damage type associated with your breath
+weapon. If you already have resistance to that damage type, your breath
+weapon adds your proficiency bonus to the damage dealt in addition to
+your level.
+
+\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
+
+You gain a +1 bonus to two different abilities of your choice.
+
+\subsection{Level 5: Two Attacks}\label{level-5-two-attacks}
+
+When you attack, you can make two weapon attacks. You can replace one of
+these attacks with your breath weapon.
+
+\subsection{Level 6: Enhanced Breath
+Weapon}\label{level-6-enhanced-breath-weapon}
+
+The damage from your breath weapon ignores an enemy's resistance to that
+damage type. If an enemy is immune to that damage type, treat them as
+resistant instead.
+
+\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
+
+You gain a +1 bonus to two different abilities of your choice.
+
+\subsection{Level 9: Three Attacks}\label{level-9-three-attacks}
+
+When you attack, you can make three weapon attacks. You can replace one
+of these attacks with your breath weapon.
+
+\onecolumn
+
+
+\end{document}

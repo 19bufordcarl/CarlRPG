@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  18 NOV 2026 23:52
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 22:01
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1265,22 +1265,16 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
 [2
 
 
-]
-<darkKnight.jpg, id=14, 727.71875pt x 1106.1325pt>
-File: darkKnight.jpg Graphic file (type jpg)
-<use darkKnight.jpg>
-Package pdftex.def Info: darkKnight.jpg  used on input line 164.
-(pdftex.def)             Requested size: 354.1313pt x 538.27959pt.
-LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 165.
- [3
+] [3
 
- <./darkKnight.jpg>]
-<knight.jpg, id=19, 451.6875pt x 451.6875pt>
+]
+<knight.jpg, id=17, 451.6875pt x 451.6875pt>
 File: knight.jpg Graphic file (type jpg)
 <use knight.jpg>
-Package pdftex.def Info: knight.jpg  used on input line 174.
+Package pdftex.def Info: knight.jpg  used on input line 165.
 (pdftex.def)             Requested size: 354.12144pt x 354.14125pt.
+LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
+(Font)              Font shape `T1/pbk/l/it' tried instead on input line 167.
  [4
 
 
@@ -1291,20 +1285,20 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26713 strings out of 467392
- 569668 string characters out of 5405638
- 1034124 words of memory out of 5000000
- 55439 multiletter control sequences out of 15000+600000
+ 26699 strings out of 467392
+ 569378 string characters out of 5405638
+ 1035124 words of memory out of 5000000
+ 55425 multiletter control sequences out of 15000+600000
  653918 words of font info for 129 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 136i,17n,156p,1010b,857s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 136i,17n,156p,1010b,861s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on PaladinZine.pdf (4 pages, 438828 bytes).
+Output written on PaladinZine.pdf (4 pages, 271652 bytes).
 PDF statistics:
- 37 PDF objects out of 1000 (max. 8388607)
+ 36 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 48668 words of extra memory for PDF output out of 51595 (max. 10000000)
+ 48663 words of extra memory for PDF output out of 51595 (max. 10000000)
 

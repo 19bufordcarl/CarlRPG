@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  25 OCT 2026 23:50
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 22:00
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1272,68 +1272,132 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <10> not available
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <10> not available
 (Font)              Font shape `TS1/pbk/l/n' tried instead on input line 146.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 166.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 165.
 
 [4
 
 
+] [5
+
 ]
+Overfull \hbox (53.34146pt too wide) in paragraph at lines 207--208
+[]\T1/pbk/l/n/12 (-20) Background  
+ []
+
+
+Overfull \hbox (24.31621pt too wide) in paragraph at lines 212--212
+[]|\T1/pbk/l/n/12 (-20) Acolyte|  
+ []
+
+
+Overfull \hbox (39.83931pt too wide) in paragraph at lines 214--214
+[]|\T1/pbk/l/n/12 (-20) Alchemist|  
+ []
+
+
+Overfull \hbox (48.54161pt too wide) in paragraph at lines 215--215
+[]|\T1/pbk/l/n/12 (-20) Blacksmith|  
+ []
+
+
+Overfull \hbox (20.31792pt too wide) in paragraph at lines 216--216
+[]|\T1/pbk/l/n/12 (-20) Healer|  
+ []
+
+
+Overfull \hbox (38.27687pt too wide) in paragraph at lines 217--217
+[]|\T1/pbk/l/n/12 (-20) Merchant|  
+ []
+
+
+Overfull \hbox (15.37878pt too wide) in paragraph at lines 218--218
+[]|\T1/pbk/l/n/12 (-20) Noble|  
+ []
+
+
+Overfull \hbox (28.5498pt too wide) in paragraph at lines 219--219
+[]|\T1/pbk/l/n/12 (-20) Peasant|  
+ []
+
+
+Overfull \hbox (19.1419pt too wide) in paragraph at lines 221--221
+[]|\T1/pbk/l/n/12 (-20) Scribe|  
+ []
+
+
+Overfull \hbox (23.14034pt too wide) in paragraph at lines 226--226
+[]|\T1/pbk/l/n/12 (-20) Soldier|  
+ []
+
+
+Overfull \hbox (29.94632pt too wide) in paragraph at lines 227--227
+[]|\T1/pbk/l/n/12 (-20) Traveler|  
+ []
+
 LaTeX Font Info:    Font shape `T1/pbk/b/sl' in size <12> not available
-(Font)              Font shape `T1/pbk/db/sl' tried instead on input line 226.
- [5] [6
+(Font)              Font shape `T1/pbk/db/sl' tried instead on input line 250.
+[6
 
-] [7
+] [7] [8
 
-] [8
+] [9
 
 ]
-Overfull \hbox (7.7742pt too wide) in paragraph at lines 391--392
+Overfull \hbox (7.7742pt too wide) in paragraph at lines 418--419
 []\T1/pbk/l/n/12 (-20) Damage  
  []
 
 
-Overfull \hbox (5.07198pt too wide) in paragraph at lines 393--394
+Overfull \hbox (5.07198pt too wide) in paragraph at lines 420--421
 []\T1/pbk/l/n/12 (-20) Hands  
  []
 
 
-Overfull \hbox (0.77675pt too wide) in paragraph at lines 418--418
+Overfull \hbox (0.77675pt too wide) in paragraph at lines 445--445
 []|\T1/pbk/l/n/12 (-20) Mechanical|  
  []
 
 
-Overfull \hbox (0.77675pt too wide) in paragraph at lines 420--420
+Overfull \hbox (0.77675pt too wide) in paragraph at lines 447--447
 []|\T1/pbk/l/n/12 (-20) Mechanical|  
  []
 
-[9]
-Overfull \hbox (14.27376pt too wide) in paragraph at lines 499--500
- []\T1/pbk/l/n/12 (-20) Strength 
- []
-
-
-Overfull \hbox (11.35701pt too wide) in paragraph at lines 501--502
- []\T1/pbk/l/n/12 (-20) Weight 
- []
-
-
-Overfull \hbox (7.73604pt too wide) in paragraph at lines 511--511
-[]|\T1/pbk/l/n/12 (-20) Breastplate|  
- []
-
-[10] [11] [12
+[10
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [13]
-[14] [15]
-<mirror.jpg, id=60, 451.6875pt x 451.6875pt>
+ [11
+
+]
+[12
+
+]
+Overfull \hbox (16.28087pt too wide) in paragraph at lines 548--549
+ []\T1/pbk/l/n/12 (-20) Strength 
+ []
+
+
+Overfull \hbox (12.87424pt too wide) in paragraph at lines 550--551
+ []\T1/pbk/l/n/12 (-20) Weight 
+ []
+
+
+Overfull \hbox (11.03584pt too wide) in paragraph at lines 560--560
+[]|\T1/pbk/l/n/12 (-20) Breastplate|  
+ []
+
+[13
+
+] [14
+
+] [15] [16]
+<mirror.jpg, id=63, 451.6875pt x 451.6875pt>
 File: mirror.jpg Graphic file (type jpg)
 <use mirror.jpg>
-Package pdftex.def Info: mirror.jpg  used on input line 873.
+Package pdftex.def Info: mirror.jpg  used on input line 805.
 (pdftex.def)             Requested size: 354.12144pt x 354.14125pt.
- [16
+ [17
 
 
  <./mirror.jpg>] (CharactersZine.aux)
@@ -1341,27 +1405,23 @@ Package pdftex.def Info: mirror.jpg  used on input line 873.
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
  ) 
 Here is how much of TeX's memory you used:
- 26891 strings out of 467392
- 571790 string characters out of 5405638
- 1053562 words of memory out of 5000000
- 55517 multiletter control sequences out of 15000+600000
- 667073 words of font info for 197 fonts, out of 8000000 for 9000
+ 26884 strings out of 467392
+ 571680 string characters out of 5405638
+ 1050350 words of memory out of 5000000
+ 55510 multiletter control sequences out of 15000+600000
+ 667071 words of font info for 197 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 136i,17n,156p,1013b,861s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 136i,18n,156p,1013b,859s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 l8a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/u
 bkli8a.pfb>
-Output written on CharactersZine.pdf (16 pages, 4801625 bytes).
+Output written on CharactersZine.pdf (17 pages, 4801252 bytes).
 PDF statistics:
- 83 PDF objects out of 1000 (max. 8388607)
+ 86 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  67100 words of extra memory for PDF output out of 74296 (max. 10000000)
 

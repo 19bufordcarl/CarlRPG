@@ -26,19 +26,19 @@ endart-caption: A runesmith uses their craft to evoke ancient magic.
 | Level | Proficiency | Class Features                    |
 | ----- | ----------- | --------------------------------- |
 | 1     | +2          | Rune Magic, Enchanted Weapon      |
-| 2     | +2          | —                                 |
+| 2     | +2          | â€”                                 |
 | 3     | +2          | Ability Bonus                     |
-| 4     | +2          | —                                 |
+| 4     | +2          | â€”                                 |
 | 5     | +2          | Two Attacks                       |
-| 6     | +2          | —                                 |
+| 6     | +2          | â€”                                 |
 | 7     | +2          | Ability Bonus, Mighty Enchantment |
-| 8     | +2          | —                                 |
-| 9     | +3          | —                                 |
-| 10    | +3          | —                                 |
+| 8     | +2          | â€”                                 |
+| 9     | +3          | â€”                                 |
+| 10    | +3          | â€”                                 |
 
 ## Level 1: Rune Magic
 
-Runesmiths learn to craft runes of power — secret, carved symbols imbued with magic. At 1st level, a Runesmith has knowledge of two runes of power, detailed at the end of this class description.
+Runesmiths learn to craft runes of power â€” secret, carved symbols imbued with magic. At 1st level, a Runesmith has knowledge of two runes of power, detailed at the end of this class description.
 
 **Learning new runes:** Upon gaining an experience level, a Runesmith can learn a single new rune.
 
@@ -67,10 +67,6 @@ You gain a +1 bonus to two different abilities of your choice.
 ## Level 7: Mighty Enchantment
 
 If the d4 you roll for Enchanted Weapon rolls a 4, roll an additional 1d4. Repeat this process for the extra dice granted by this feature.
-
-```{=latex}
-\clearpage
-```
 
 # Runes of Power
 
@@ -163,3 +159,4 @@ The weapon inscribed with this rune is enchanted to kill a certain type of foe. 
 **Duration:** 1 minute.
 
 When you hit a creature with the enchanted weapon, they take 1d8 thunder damage and must succeed on a Strength saving throw or be flung backwards 10 feet.
+

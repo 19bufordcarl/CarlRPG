@@ -1,10 +1,10 @@
 ---
 title: Paladin
 author: Class Handbook
-tagline:
+tagline: 
 coverart: crownPaladin.jpg
-splashart:
-splashart-caption:
+splashart: 
+splashart-caption: 
 endart: knight.jpg
 endart-caption: A cornered paladin bests their foe.
 ---
@@ -19,22 +19,22 @@ endart-caption: A cornered paladin bests their foe.
 | **Saving Throw Proficiencies** | Strength, Constitution, Wisdom, Charisma    |
 | **Skill Proficiencies**        | Choose 2 skills                             |
 | **Weapon Proficiencies**       | Choose 3 categories                         |
-| **Starting Equipment**         | Chain Mail, Longsword, Large Shield, Dagger |
+| **Starting Equipment**         | Half Plate, Longsword, Large Shield, Dagger |
 
 ## Paladin Features
 
 | Level | Proficiency | Class Features                 |
 | ----- | ----------- | ------------------------------ |
-| 1     | +2          | Detect Alignment, Divine Aura  |
-| 2     | +2          | —                              |
+| 1     | +2          | Detect Alignment, Sacred Aura  |
+| 2     | +2          | â€”                              |
 | 3     | +2          | Ability Bonus, Turn Undead     |
-| 4     | +2          | —                              |
+| 4     | +2          | â€”                              |
 | 5     | +2          | Two Attacks                    |
-| 6     | +2          | —                              |
+| 6     | +2          | â€”                              |
 | 7     | +2          | Ability Bonus, Protective Aura |
-| 8     | +2          | —                              |
+| 8     | +2          | â€”                              |
 | 9     | +3          | Divine Smite                   |
-| 10    | +3          | —                              |
+| 10    | +3          | â€”                              |
 
 ## Level 1: Detect Soul
 
@@ -62,14 +62,9 @@ You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 7: Protective Aura
 
-Your divine aura grows stronger. You and friendly creatures within 30 feet of you gain a bonus to all saving throws equal to your Charisma modifier (minimum +1).
-
-```{=latex}
-\onecolumn
-```
+Your sacred aura grows stronger. You and friendly creatures within 30 feet of you gain a bonus to all saving throws equal to your Charisma modifier (minimum +1).
 
 ## Level 9: Divine Smite
 
 Once per turn when you hit a creature with an attack, you can smite it to increase your damage by 3d10.
 
-![*Not all paladins serve a righteous cause...*](darkKnight.jpg){ width=70% }

@@ -94,12 +94,12 @@ a +2 bonus.
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1875}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8125}}@{}}
+  >{\centering\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1875}}
+  >{\centering\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8125}}@{}}
 \toprule\noalign{}
-\begin{minipage}[b]{\linewidth}\raggedright
+\begin{minipage}[b]{\linewidth}\centering
 d6
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
 Ability Score
 \end{minipage} \\
 \midrule\noalign{}
@@ -112,12 +112,12 @@ Ability Score
 \end{table}
 }
 
-If you did not roll at least one 5 on your six d6 rolls, you may
+If you did not roll at least one 5 or 6 on your six d6 rolls, you may
 re-roll.
 
 \subsection{Class}\label{class}
 
-Choose one of the available Classes that fits with your character's
+Choose one of the available classes that fits with your character's
 abilities.
 
 \subsection{Ancestry}\label{ancestry}
@@ -148,16 +148,15 @@ hit.
   saves or skills, you instead gain expertise with them.
 \item
   \textbf{Resilient Body.} You gain proficiency with Constitution saves
-  and one related skill. If your class grants you proficiency with such
-  saves, you instead gain expertise with them.
+  and Athletics. If your class grants you proficiency with such saves or
+  skills, you instead gain expertise with them.
 \item
   \textbf{Wizened Mind.} You gain proficiency with Wisdom saves and one
-  related skill. If your class grants you proficiency with such saves,
-  you instead gain expertise with them.
+  related skill. If your class grants you proficiency with such saves or
+  skills, you instead gain expertise with them.
 \end{itemize}
 
-\textbf{Arcane Soul.} You know one cantrip of your choice from any spell
-list. Choose any stat as your casting stat for it.
+\textbf{Arcane Soul.} You can detect magic at will.
 
 \subsubsection{Human}\label{human}
 
@@ -173,7 +172,7 @@ list. Choose any stat as your casting stat for it.
 
 \subsubsection{Orc}\label{orc}
 
-\textbf{Orcish Determination.} On your turn, you can enter a focused,
+\textbf{Determination.} On your turn, you can enter a focused,
 determined state. For the next 10 minutes you gain advantage on all
 attacks, checks, and saving throws. You also gain a bonus to damage
 rolls equal to half your level (minimum +1). Once you use this feature,
@@ -185,86 +184,114 @@ This amount increases by 1d8 when you reach level 5 (2d8) and 9 (3d8).
 Once you use this feature, you cannot use it again until you finish a
 long rest.
 
+\onecolumn
+
 \subsection{Background}\label{background}
 
 You have decided to embark on a life of adventure. Why grind away at a
 mundane career when you can risk life and limb in search of treasures
-hidden in monster infested holes in the ground? You background
-determines your skills and languages.
+hidden in monster infested holes in the ground? You background grants a
+unique narrative benefit to your character that improves as you gain
+experience and levels.
 
-\subsubsection{Skills}\label{skills}
-
-You select one of the skill packages listed below.
-
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Merchant}: Deception, Insight, Performance, Persuasion
-\item
-  \textbf{Scholar}: Arcana, History, Medicine, Religion
-\item
-  \textbf{Soldier}: Athletics, Intimidation, Medicine, Perception
-\item
-  \textbf{Thief}: Athletics, Investigation, Sleight of Hand, Stealth
-\item
-  \textbf{Wanderer}: Animal Handling, Nature, Perception, Survival
-\end{itemize}
-
-With your DM's permission, you can create your own skill package by
-picking four skills.
-
-Expertise and Ancestry. If your background gives you a skill granted by
-your ancestry, you gain expertise with that skill.
-
-\subsubsection{Languages}\label{languages}
-
-You know Common. The DM may provide you a list of languages in their
-world that scholar's might reasonably study. If they do, you may choose
-a number of those languages to learn equal to to your Intelligence
-modifier (minimum 0).
-
-\paragraph{Known Languages}\label{known-languages}
-
-Common, High Elvish, Dark Elvish, Wood Elvish, Orcish, Saxhleel, Taagra,
-and Daedric.
-
-\subsection{Star Sign}\label{star-sign}
-
-Choose your Star Sign, what constellation were you born under?
-
-\subsection{Equipment}\label{equipment}
-
-You start with a belt pouch, and a pack of choice. Each starter pack
-contains basic adventurer equipment like torches and rations along with
-a few special items tailored to their specific context. Your class
-grants you starting weapons and armor.
-
-\onecolumn
-
-\subsection{Starter Packs}\label{starter-packs}
-
-\needspace{11\baselineskip}
+\needspace{20\baselineskip}
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1977}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8023}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.0341}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.9659}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Background
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Benefit
+\end{minipage} \\
+\midrule\noalign{}
+Acolyte & You are trained in the rites and rituals of a particular
+faith. \\
+Alchemist & You know how to craft basic potions. \\
+Blacksmith & You know how to craft basic weapons and armor. \\
+Healer & You are trained in non-magical healing and herbalism. \\
+Merchant & You have various contacts for buying and selling goods. \\
+Noble & You have friends in high places and start with +100 gp. \\
+Peasant & You know various mundane skills such as carpentry, weaving,
+farming, etc. \\
+Scribe & You are trained in various languages. Whenever you read or hear
+a language, you can make a DC 10 Intelligence check. On a success, you
+understand at least half of the words and meaning of the text or spoken
+words. If the result was a 20 or higher, you understand at least 90
+percent. \\
+Soldier & You are familiar with military strategy and logistics. \\
+Traveler & You are familiar with camping and navigation in the wilds. \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsubsection{Skills}\label{skills}
+
+Every background also lets you choose 4 skills that make sense with your
+background.
+
+\textbf{Expertise}. If you ever gain proficiency with skill you are
+already proficient with, you gain expertise with that skill instead,
+allowing you to add your proficiency bonus twice. If you would gain
+proficiency with a skill you already have expertise in, you can choose a
+different skill to gain proficiency with instead.
+
+\subsubsection{Languages}\label{languages}
+
+You know Common and one other language indicative of where your
+character grew up. The scribe background grants basic knowledge in most
+of the known languages of the world.
+
+\paragraph{Known Languages}\label{known-languages}
+
+Common, Old Common, Common Sign Language, High Elvish, Dark Elvish, Wood
+Elvish, Orcish, Saxhleel, Taagra, and Daedric.
+
+\subsection{Star Sign}\label{star-sign}
+
+Choose your star sign, what constellation were you born under?
+
+\subsection{Starter Packs}\label{starter-packs}
+
+You start with a belt pouch, and a pack of choice. Each starter pack
+contains basic adventurer equipment like torches and rations along with
+a few special items tailored to their specific context. Your class
+grants you starting weapons and armor. When in doubt, choose either the
+traveler's pack or the dungeoneer's pack. Backgrounds without a
+specialized pack are expected to choose one of those also.
+
+\needspace{17\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2159}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.7841}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Pack
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Bonus Items
+Bonus Specialty Items
 \end{minipage} \\
 \midrule\noalign{}
-Merchant's Pack & Scale, Lockbox, Fine Clothes, Mirror \\
-Scholar's Pack & Book, Ink pen, 10 pieces of parchment and envelopes,
-Signet ring, Wax \\
-Soldier's Pack & Crowbar, Rope (50'), 8 oil flasks \\
-Thieves' Pack & Crowbar, Thieves' Tools, Bag of ball bearings, 10
+Acolyte's Pack & Incense, Censer, Vestments, Sacred Book, Pencil \\
+Alchemist's Pack & Book of Formulae, 6 empty vials, Mortar \& Pestle,
+Alembic \\
+Burglar's Pack & Crowbar, Thieves' Tools, Bag of ball bearings, 10
 caltrops \\
-Wanderer's Pack & Tent, Hunting trap, Rope (50') \\
+Dungeoneer's Pack & Crowbar, Rope (50'), 8 oil flasks \\
+Healer's Pack & Healing Herbs, Rubbing Alcohol, Scalpel, Bandages,
+Mortar \& Pestle \\
+Merchant's Pack & Scale, Lockbox, Fine Clothes, Mirror \\
+Scribe's Pack & Book, Ink pen, 10 pieces of parchment and envelopes,
+Signet ring, Wax \\
+Traveler's Pack & Tent, Hunting trap, Rope (50') \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -272,7 +299,7 @@ Wanderer's Pack & Tent, Hunting trap, Rope (50') \\
 
 \twocolumn
 
-\section{Equipment}\label{equipment-1}
+\section{Equipment}\label{equipment}
 
 This section provides the rules for equipment that characters can buy.
 
@@ -346,16 +373,14 @@ against you have advantage. If you try carrying more than double your
 limit, you cannot move or use actions in addition to the other penalties
 listed above.
 
-\onecolumn
-
 \subsection{Weapons}\label{weapons}
 
-The weapons table after this section summarizes the armaments you can
-purchase. The table features several headers, starting with the weapon's
-name.
+The weapons table below summarizes the armaments you can purchase. The
+table features several headers, starting with the weapon's name.
 
 \textbf{Category.} Every weapon falls into a category: Blade, Blunt,
-Bow, Mechanical, Polearm, and Shield.
+Bow, Mechanical, Polearm, and Shield. Gaining proficiency with bows
+costs two weapon proficiency ``slots''.
 
 \textbf{Damage.} The table lists the amount of damage a weapon deals as
 well as the type of that damage. Weapons deal either bludgeoning,
@@ -369,6 +394,8 @@ hands.
 Properties column.
 
 \textbf{Price.} The item's cost.
+
+\onecolumn
 
 \needspace{42\baselineskip}
 
@@ -400,7 +427,7 @@ Price
 Club & Blunt & 1d4 & One & Light, Melee & 1sp \\
 Mace & Blunt & 1d6 & One & Melee & 5gp \\
 Warhammer & Blunt & 1d8 & One & Melee & 10gp \\
-Maul & Blunt & 1d12 & Two & Melee & 15gp \\
+Maul & Blunt & 1d12 & Two & Melee, Heavy & 15gp \\
 Staff & Polearm & 1d6 & One & Melee & 2 sp \\
 Spear & Polearm & 1d6 & One & Melee, Thrown & 5 gp \\
 Halberd & Polearm & 1d10 & Two & Melee, Reach & 10 gp \\
@@ -410,21 +437,23 @@ Battleaxe & Blade & 1d8 & One & Melee & 10 gp \\
 Sabre & Blade & 1d6 & One & Finesse, Light, Melee & 10 gp \\
 Longsword & Blade & 1d8 & One & Melee & 15 gp \\
 Rapier & Blade & 1d8 & One & Finesse, Melee & 15 gp \\
-Greataxe & Blade & 1d12 & Two & Melee & 20 gp \\
-Greatsword & Blade & 2d6 & Two & Melee & 30 gp \\
-Sling & Bow & 1d4 & One & Ammo (bullets), Ranged & 1 sp \\
-Shortbow & Bow & 1d6 & Two & Ammo (arrows), Ranged & 2 gp \\
-Longbow & Bow & 1d8 & Two & Ammo (arrows), Ranged & 3 gp \\
-Light Crossbow & Mechanical & 1d6 & One & Ammo (bolts), Ranged & 15
-gp \\
-Heavy Crossbow & Mechanical & 1d8 & Two & Ammo (bolts), Ranged & 25
-gp \\
+Greataxe & Blade & 1d12 & Two & Melee, Heavy & 20 gp \\
+Greatsword & Blade & 2d6 & Two & Melee, Heavy & 30 gp \\
+Sling & Bow & 1d4 & One & Ammo, Ranged (120') & 1 sp \\
+Shortbow & Bow & 1d6 & Two & Ammo, Ranged (120'), Fast & 2 gp \\
+Longbow & Bow & 1d8 & Two & Ammo, Ranged (300') & 3 gp \\
+Light Crossbow & Mechanical & 1d6 & One & Ammo, Ranged (60'), Loading &
+15 gp \\
+Heavy Crossbow & Mechanical & 1d8 & Two & Ammo, Ranged (60'), Loading &
+25 gp \\
 Small Shield & Shield & ------ & One & Melee & 5gp \\
 Large Shield & Shield & 1d4 & One & Melee & 10gp \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
 }
+
+\twocolumn
 
 \subsection{Weapon Properties}\label{weapon-properties}
 
@@ -435,30 +464,48 @@ use it to attack. You draw and ready the ammo as part of attacking with
 it. If you don't have that ammo, you can't attack with that weapon. The
 prices for these weapons includes 20 pieces of ammo.
 
+\textbf{Fast.} When you make an attack with this weapon, you can make
+two attacks in rapid succession. If you do, roll the damage die with
+advantage.
+
 \textbf{Finesse.} When you make an attack with this weapon, you can use
 your Dexterity modifier in place of Strength for attack and damage
 rolls.
 
+\textbf{Heavy.} If your attack roll with this weapon misses a creature,
+you can deal damage to that creature equal to your Strength modifier.
+This damage is the same type dealt by the weapon, and the damage can be
+increased only by increasing the ability modifier.
+
 \textbf{Light.} Some features and abilities specify the use of a light
 weapon, mainly two-weapon fighting.
+
+\textbf{Loading.} You must spend 30 feet of movement to reload this
+weapon. If you have less than 30 feet of movement remaining, you can
+still reload but your next attack is made with disadvantage.
 
 \textbf{Melee.} This weapon can be used to make melee attacks.
 
 \textbf{Ranged.} This weapon can be used to make ranged attacks against
-targets within 300 feet. You use your Dexterity modifier for ranged
-attack and damage rolls.
+targets within the listed range. You use your Dexterity modifier for
+ranged attack and damage rolls.
 
 \textbf{Reach.} This long weapon adds 5 feet to your reach.
 
 \textbf{Thrown.} This weapon can be used to make ranged attacks against
 targets within 30 feet.
 
+\newpage
+
 \subsection{Armor and Shields}\label{armor-and-shields}
 
-The armor listings after this section summarize the protection you can
-purchase. The description features several components, starting with the
-armor's name. All armor has a combination of benefits and drawbacks
-depending on its design.
+The armor listings below summarize the protection you can purchase. The
+description features several components, starting with the armor's name.
+All armor has a combination of benefits and drawbacks depending on its
+design. All armor is expected to already included some form of torso
+protection, hand protection, and head protection. Lighter armors
+generally include some sort of open-faced helmet, while heavier armors
+generally include a closed-faced helmet.
 
 \textbf{Strength.} How much Strength you must have to wear the armor
 without becoming tired after 10 minutes of activity in the armor,
@@ -471,14 +518,16 @@ it is to wear.
 \textbf{AC.} When you wear the armor, use the listed calculation to
 determine your AC
 
-\textbf{AC Bonus.} Shields give a bonus to AC while you wield them.
-Helmets give a bonus to AC while you wear them. You can gain the AC
-bonus from one shield and one helmet at a time.
+\textbf{AC Bonus.} Shields give a bonus to AC while you wield them. You
+can gain the AC bonus from one shield at a time. You must be proficient
+with the shields weapon category to gain this bonus.
 
 \textbf{Disadvantage.} While wearing the armor, you have disadvantage on
 the listed checks and saves.
 
 \textbf{Price.} The item's cost.
+
+\onecolumn
 
 \needspace{13\baselineskip}
 
@@ -486,12 +535,12 @@ the listed checks and saves.
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1300}}
-  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0800}}
-  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0600}}
-  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1600}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.4900}}
-  >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0800}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1226}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0755}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0566}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1509}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.5189}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0755}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Armor
@@ -507,51 +556,15 @@ Disadvantage
 Price
 \end{minipage} \\
 \midrule\noalign{}
-Padded Jacket & ------ & 5 & 8 + Dex & Swim & 10 gp \\
-Breastplate & 0 & 10 & 9 + Dex & Swim & 50 gp \\
-Scale Mail & 1 & 20 & 11 + Dex (Max 2) & Swim, Acrobatics, Dexterity
-Saves & 30 gp \\
-Chain Mail & 2 & 40 & 12 + Dex (Max 1) & Swim, Acrobatics,
-StealthDexterity Saves & 50 gp \\
-Half Plate & 3 & 60 & 14 & Swim, Acrobatics, Stealth, Dexterity Saves &
-500 gp \\
-Plate Armor & 4 & 80 & 15 & Swim, Acrobatics, Stealth, Dexterity Saves,
-Bows & 1,500 gp \\
-\bottomrule\noalign{}
-\end{tabular}
-\end{table}
-}
-
-In addition to the suit of armor you wear, you can separately choose
-whether to don a helmet or wield a shield. Shields require you have
-their weapon proficiency to gain the bonus to AC.
-
-\needspace{6\baselineskip}
-
-{\def\LTcaptype{none} % do not increment counter
-\begin{table}[!htbp]
-\centering
-\begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1786}}
-  >{\centering\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1071}}
-  >{\centering\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1429}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.4643}}
-  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1071}}@{}}
-\toprule\noalign{}
-\begin{minipage}[b]{\linewidth}\raggedright
-Helment
-\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
-Weight
-\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
-AC Bonus
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Disadvantage
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
-Price
-\end{minipage} \\
-\midrule\noalign{}
-Open Helm & 2 & +1 & Perception & 10 gp \\
-Great Helm & 5 & +2 & Perception, Ranged attacks & 100 gp \\
+Padded Jacket & ------ & 5 & 8 + Dex & ------ & 10 gp \\
+Breastplate & 0 & 10 & 10 + Dex & Swim & 50 gp \\
+Scale Mail & 1 & 20 & 12 + Dex (Max 2) & Swim, Acrobatics & 30 gp \\
+Chain Mail & 2 & 40 & 13 + Dex (Max 2) & Swim, Acrobatics, Stealth & 50
+gp \\
+Half Plate & 3 & 60 & 15 & Swim, Acrobatics, Stealth, Perception & 500
+gp \\
+Full Plate & 4 & 80 & 16 & Swim, Acrobatics, Stealth, Perception, Ranged
+Attacks & 1,500 gp \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -581,8 +594,8 @@ AC Bonus
 Price
 \end{minipage} \\
 \midrule\noalign{}
-Shield, Small & 1 & 5 & +1 & 5 gp \\
-Shield, Large & 2 & 10 & +2 & 10 gp \\
+Shield, Small & ------ & 5 & +1 & 5 gp \\
+Shield, Large & 1 & 10 & +2 & 10 gp \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -731,7 +744,7 @@ Until then, you can't help but envy the connection shared by those
 around you. One day, you can't help but feel that everything will
 change.
 
-\pagebreak
+\newpage
 
 \section{Talents}\label{talents}
 
@@ -746,110 +759,20 @@ campaign setting and tone.
 \textbf{Gaining Talents.} You can gain a talent whenever there is an
 extended period of downtime in a campaign after finishing an arc. You
 can gain at most 1 talent prior to level 5 and 2 talents prior to level
-9. Once you reach level 10, gaining talents becomes the dominant form of
-character progression since 10 is the max level.
+9. The DM may allow you to start with a talent at level 1 at the cost of
+reducing your starting HP by an amount they deem is fair.
 
 \textbf{Prerequisites.} Some talents require proficiency in a skill,
 weapon, or other specific attributes of your character. Some talents
 also have a minimum level.
 
-\subsection{Alchemist Novice}\label{alchemist-novice}
-
-\textbf{Prerequisite:} Intelligence +2 or higher
-
-You learn how to craft common potions and weapons from exotic materials.
-Crafting items requires a period of downtime and raw materials as
-determined by the DM. At minimum, the raw materials can be purchased at
-any market that sells the appropriate supply gear and costs half the
-price of what the crafted item would normally cost to buy.
-
-\subsection{Alchemist Adept}\label{alchemist-adept}
-
-\textbf{Prerequisite:} Intelligence +3 or higher, Alchemist Novice
-
-You learn how to craft uncommon potions and armor from exotic materials.
-Crafting items requires a period of downtime and raw materials as
-determined by the DM. At minimum, the raw materials can be purchased at
-any market that sells the appropriate supply gear and costs half the
-price of what the crafted item would normally cost to buy.
-
-\subsection{Alchemist Master}\label{alchemist-master}
-
-\textbf{Prerequisite:} Intelligence +5 or higher, Alchemist Adept
-
-You learn how to craft rare magic items of any type, provided you have
-the formulae for them. Crafting items requires a period of downtime and
-raw materials as determined by the DM. At minimum, the raw materials can
-be purchased at any market that sells the appropriate supply gear and
-costs half the price of what the crafted item would normally cost to
-buy. Some rare magic items require special ingredients from monsters or
-other sources that cannot be bought easily.
-
-\subsection{Arcane Training}\label{arcane-training}
-
-\textbf{Prerequisite:} Intelligence +1 or higher
-
-You learn a wizard or illusionist cantrip of your choice.
+\section{Basic Talents}\label{basic-talents}
 
 \subsection{Customizer}\label{customizer}
 
-\textbf{Prerequisite:} Level 10
+\textbf{Prerequisite:} Level 10 or higher
 
 Work with the DM to create an ability unique to your character!
-
-\subsection{Druidic Training}\label{druidic-training}
-
-\textbf{Prerequisite:} Wisdom +1 or higher
-
-You learn druidic magic allowing you to speak with animals. You must
-perform a ritual that takes 1 minute in order to activate this ability
-which then lasts for 1 hour.
-
-\subsection{Linguist}\label{linguist}
-
-\textbf{Prerequisite:} Intelligence +1 or higher
-
-You pick up basic training in many different languages, both current and
-ancient. Whenever you read or hear a language, you can make a DC 10
-Intelligence check. On a success, you understand at least half of the
-words and meaning of the text or spoken words. If the result was a 20 or
-higher, you understand at least 90 percent.
-
-\subsection{Merchant Apprentice}\label{merchant-apprentice}
-
-\textbf{Prerequisite:} Charisma +2 or higher
-
-You have developed the connections and experience to have readily
-available contacts that carry exquisite items most folk would have a
-hard time tracking down. This may come in the form of attracting an
-alchemist to your local town, or knowing the right trading caravan
-routes and associates. However your character as acquired these
-contacts, you have access to buying fine weapons and armor from exotic
-materials. You also have access to buying or selling common an uncommon
-magic items and potions at a fair price, along with many ingredients
-needed for crafting.
-
-\subsection{Merchant Journeyman}\label{merchant-journeyman}
-
-\textbf{Prerequisite:} Charisma +3 or higher, Merchant Apprentice
-
-Your connections grow in their talent and breadth. You now have access
-to rare items and ingredients.
-
-\subsection{Merchant Master}\label{merchant-master}
-
-\textbf{Prerequisite:} Charisma +5 or higher, Merchant Journeyman
-
-Your connections grow in their talent and breadth to master levels. You
-now have access to very rare items and ingredients. Note, some magic
-items are legendary or unique, and cannot be bought or sold, even with
-access to the best alchemists and enchanters in the realm.
-
-\subsection{Mystic Training}\label{mystic-training}
-
-\textbf{Prerequisite:} Wisdom +1 or higher
-
-You learn a mystic cantrip of your choice.
 
 \subsection{Skill Training}\label{skill-training}
 
@@ -857,6 +780,15 @@ You learn a mystic cantrip of your choice.
 
 You gain proficiency with a skill, or expertise in a skill that you are
 already proficient with.
+
+\subsection{Unorthodox Caster}\label{unorthodox-caster}
+
+\textbf{Prerequisite:} Spellcasting class feature
+
+Change you casting ability from whatever it is to be Intelligence,
+Wisdom, or Charisma instead.
+
+\emph{This should be taken for narrative reasons only.}
 
 \subsection{Weapon Training}\label{weapon-training}
 
