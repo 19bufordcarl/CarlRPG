@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 23:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 23:30
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1212,111 +1212,119 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
 
 {C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/carl
 d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./bard.jpg>]
-<oseBard.png, id=10, 465.23813pt x 498.36188pt>
-File: oseBard.png Graphic file (type png)
-<use oseBard.png>
-Package pdftex.def Info: oseBard.png  used on input line 48.
-(pdftex.def)             Requested size: 505.90688pt x 541.92615pt.
+(0BardZine-cheatsheet.tex
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <24.88> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 1.
+LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 1.
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 11.
+LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 11.
+LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
+(Font)              Font shape `T1/pbk/db/n' tried instead on input line 16.
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <10> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 43.
+LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 4
+3.
+
+(C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
+File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
+)
+LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <10> not available
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 43.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `pbk' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
 
 [2
 
- <./oseBard.png>]
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 55.
-LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 55.
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 57.
-LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 57.
 
+]) [3]
+<oseBard.png, id=17, 445.665pt x 476.53032pt>
+File: oseBard.png Graphic file (type png)
+<use oseBard.png>
+Package pdftex.def Info: oseBard.png  used on input line 56.
+(pdftex.def)             Requested size: 505.89409pt x 540.93068pt.
+ [4
+
+
+
+ <./oseBard.png>]
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 66.
+(Font)              <12> on input line 74.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 66.
+(Font)              <8> on input line 74.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 66.
-LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 6
-6.
-
-(C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
-File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
-)
+(Font)              <6> on input line 74.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <12> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 66.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `pbk' (encoding: TS1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 74.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <8> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 66.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 74.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <6> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 66.
-LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
-(Font)              Font shape `T1/pbk/db/n' tried instead on input line 69.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 74.
 
-Overfull \hbox (1.57657pt too wide) in paragraph at lines 75--75
+Overfull \hbox (1.57657pt too wide) in paragraph at lines 83--83
 \T1/pbk/db/n/12 (-20) Pro-fi-cien-cies|  
  []
 
 
-Overfull \hbox (1.57657pt too wide) in paragraph at lines 76--76
+Overfull \hbox (1.57657pt too wide) in paragraph at lines 84--84
 \T1/pbk/db/n/12 (-20) Pro-fi-cien-cies|  
  []
 
 
-Overfull \hbox (1.57657pt too wide) in paragraph at lines 77--77
+Overfull \hbox (1.57657pt too wide) in paragraph at lines 85--85
 \T1/pbk/db/n/12 (-20) Pro-fi-cien-cies|  
  []
 
 
-Overfull \hbox (1.57657pt too wide) in paragraph at lines 78--78
+Overfull \hbox (1.57657pt too wide) in paragraph at lines 86--86
 \T1/pbk/db/n/12 (-20) Pro-fi-cien-cies|  
  []
 
 
-Overfull \hbox (14.88615pt too wide) in paragraph at lines 100--101
+Overfull \hbox (14.88615pt too wide) in paragraph at lines 108--109
 []\T1/pbk/l/n/12 (-20) Level  
  []
 
 
-Overfull \hbox (31.20358pt too wide) in paragraph at lines 102--103
+Overfull \hbox (31.20358pt too wide) in paragraph at lines 110--111
 []\T1/pbk/l/n/12 (-20) Proficiency  
  []
 
 
-Overfull \hbox (29.14772pt too wide) in paragraph at lines 104--105
+Overfull \hbox (29.14772pt too wide) in paragraph at lines 112--113
 []\T1/pbk/l/n/12 (-20) Charms  
  []
 
 
-Overfull \hbox (0.53906pt too wide) in paragraph at lines 118--118
+Overfull \hbox (0.53906pt too wide) in paragraph at lines 126--126
 []|\T1/pbk/l/n/12 (-20) 10|  
  []
 
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 188.
-[3
+[5
 
 
-] [4
+] [6
 
 ]
 LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 223.
- [5
+(Font)              Font shape `T1/pbk/l/it' tried instead on input line 231.
+ [7
 
 ]
-<bardSD.png, id=27, 448.67625pt x 637.63219pt>
+<bardSD.png, id=34, 448.67625pt x 637.63219pt>
 File: bardSD.png Graphic file (type png)
 <use bardSD.png>
-Package pdftex.def Info: bardSD.png  used on input line 294.
+Package pdftex.def Info: bardSD.png  used on input line 302.
 (pdftex.def)             Requested size: 354.12144pt x 503.27635pt.
- [6
+ [8
 
 
  <./bardSD.png>] (BardZine.aux)
@@ -1326,20 +1334,20 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26739 strings out of 467392
- 569719 string characters out of 5405638
- 1043303 words of memory out of 5000000
- 55440 multiletter control sequences out of 15000+600000
- 655650 words of font info for 147 fonts, out of 8000000 for 9000
+ 26732 strings out of 467392
+ 569028 string characters out of 5405638
+ 1043559 words of memory out of 5000000
+ 55408 multiletter control sequences out of 15000+600000
+ 657183 words of font info for 162 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 136i,17n,156p,1007b,863s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 136i,12n,156p,1007b,381s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on BardZine.pdf (6 pages, 3250608 bytes).
+Output written on BardZine.pdf (8 pages, 3161841 bytes).
 PDF statistics:
- 46 PDF objects out of 1000 (max. 8388607)
+ 54 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 48668 words of extra memory for PDF output out of 51595 (max. 10000000)
+ 50716 words of extra memory for PDF output out of 51595 (max. 10000000)
 

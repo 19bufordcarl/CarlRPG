@@ -7,6 +7,7 @@ splashart: oseBard.png
 splashart-caption: 
 endart: bardSD.png
 endart-caption: A bard is never alone so long as they have a song in their heart.
+covercheat: 0BardZine-cheatsheet
 ---
 
 # Bard
