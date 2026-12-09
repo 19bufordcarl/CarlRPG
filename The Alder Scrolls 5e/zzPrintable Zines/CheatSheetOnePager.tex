@@ -1,0 +1,143 @@
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[12pt,letterpaper,twocolumn,openany,nodeprecatedcode,bg=none]{dndbook}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc}
+\usepackage{etoolbox}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{tikz}
+
+% Reset zebra striping at the start of every table
+\AtBeginEnvironment{longtable}{\rowcolors{1}{white}{gray!10}\small}
+\AtBeginEnvironment{table}{\rowcolors{1}{white}{gray!10}}
+
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\captionsetup{labelformat=empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip}
+\setlength{\headheight}{15pt}
+
+% Prevent orphaned subsections
+\let\oldsubsection\subsection
+\renewcommand{\subsection}[1]{%
+  \needspace{5\baselineskip}%
+  \oldsubsection{#1}%
+}
+
+\begin{document}
+\onecolumn
+
+
+\date{}
+\maketitle
+
+
+
+\clearpage
+\twocolumn
+
+\section{Basic Rules}\label{basic-rules}
+
+When the DM determines the outcome is uncertain, they ask you to roll a
+20-sided die, add and subtract modifiers based on the type of roll, and
+compare the total to a target number.
+
+If the total of the roll is greater than or equal to the target number,
+you succeed. Otherwise, something goes wrong.
+
+\subsection{Ability Checks}\label{ability-checks}
+
+You make an ability check when you attempt a risky action. An ability
+check looks like this:
+
+\begin{itemize}
+\tightlist
+\item
+  Make a Strength (Athletics) check.
+\item
+  Make a Constitution check.
+\end{itemize}
+
+\subsection{Modifiers}\label{modifiers}
+
+The check format tells you which modifiers to use.
+
+\textbf{Ability Modifier.} Use the modifier for the ability listed in
+the check.
+
+\textbf{Proficiency.} If the check lists a skill, you add your
+proficiency to the check if you are proficient with it.
+
+\textbf{Advantage} means roll twice and take the highest.
+\textbf{Disadvantage} means roll twice and take the lowest.
+
+\subsection{Target Number: DC}\label{target-number-dc}
+
+The target number for a skill is called the difficulty class,
+abbreviated DC. The rules often include the DC in the check description,
+like this:
+
+\begin{itemize}
+\tightlist
+\item
+  Make a DC 15 Strength (Athletics) check.
+\item
+  Make a DC 10 Constitution check.
+\end{itemize}
+
+\subsection{Saving Throws}\label{saving-throws}
+
+A saving throw, often called a save, represents an attempt to evade
+danger. When the game calls for a saving throw, it refers to an ability,
+like this: Make a Strength save. Whenever the game refers to a test, it
+means a d20 roll, so a saving throw or a check. Saving throws have their
+own modifiers like abilities and skills, but tracked separately.
+
+\subsection{Combat}\label{combat}
+
+In combat you take turns around the table. On your turn, you can move
+and perform an action. With an action you can:
+
+\begin{itemize}
+\tightlist
+\item
+  Attack (d20 to hit then separate damage roll)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Weapons add Strength to attack and damage roll
+  \item
+    Finesse weapons can use Dexterity instead
+  \item
+    If proficient with the weapon, add bonus to hit roll
+  \end{itemize}
+\item
+  Cast a spell (magic action)
+\item
+  Dash to move a second time
+\item
+  Dodge to grant disadvantage on attacks against you for 1 round
+\item
+  Disengage, allowing you to move this turn without provoking
+  opportunity attacks
+\item
+  Hide from sight (Stealth check)
+\item
+  Influence a creature's attitude (Charisma check)
+\item
+  Use a skill (Relevant skill check)
+\end{itemize}
+
+\onecolumn
+
+
+\end{document}

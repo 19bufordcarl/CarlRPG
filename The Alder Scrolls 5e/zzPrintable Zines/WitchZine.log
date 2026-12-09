@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 22:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 22:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1289,10 +1289,10 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26744 strings out of 467392
- 569868 string characters out of 5405638
+ 26743 strings out of 467392
+ 569857 string characters out of 5405638
  1035258 words of memory out of 5000000
- 55443 multiletter control sequences out of 15000+600000
+ 55442 multiletter control sequences out of 15000+600000
  657281 words of font info for 147 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  136i,17n,156p,1008b,859s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1300,7 +1300,7 @@ Here is how much of TeX's memory you used:
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on WitchZine.pdf (7 pages, 501452 bytes).
+Output written on WitchZine.pdf (7 pages, 500815 bytes).
 PDF statistics:
  50 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)

@@ -5,27 +5,34 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$OutputDir = Join-Path $PSScriptRoot "zines"
+$OutputDir  = Join-Path $PSScriptRoot "zines"
+$ZinePrefix = '0'   # keep in sync with prep-zines.ps1
 
 function Build-Zine($baseName) {
-    $md   = "$baseName.md"
-    $tex  = "$baseName.tex"
-    $pdf  = "$baseName.pdf"
-    $btex = "$baseName-booklet.tex"
+    # Split "0BardZine" into prefix="0", core="BardZine". Intermediates stay
+    # unprefixed so pandoc/pdflatex never see a leading digit-lookalike.
+    $prefix   = if ($baseName -match '^0') { '0' } else { '' }
+    $coreName = $baseName -replace '^0', ''
+    if (-not $coreName) { $coreName = $baseName; $prefix = '' }
+
+    $md   = "$baseName.md"           # 0BardZine.md   (matches on disk)
+    $tex  = "$coreName.tex"          # BardZine.tex
+    $pdf  = "$coreName.pdf"          # BardZine.pdf
+    $btex = "$coreName-booklet.tex"
 
     if (-not (Test-Path $md)) {
         Write-Host "Skipping $baseName (no $md)" -ForegroundColor Yellow
         return
     }
 
-    $displayName = $baseName -replace 'Zine$', ''
-    $jobName = "$displayName-Zine"
+    $displayName = $coreName -replace 'Zine$', ''
+    $jobName     = "$displayName-Zine"   # Bard-Zine
 
     Write-Host "`n=== $baseName ===" -ForegroundColor Cyan
 
     # Clean stale aux/log so we don't hit the pgfsyspdfmark bug
-    Remove-Item "$baseName.aux","$baseName.log","$baseName.out" -ErrorAction SilentlyContinue
-    Remove-Item "$baseName-booklet.aux","$baseName-booklet.log" -ErrorAction SilentlyContinue
+    Remove-Item "$coreName.aux","$coreName.log","$coreName.out" -ErrorAction SilentlyContinue
+    Remove-Item "$coreName-booklet.aux","$coreName-booklet.log" -ErrorAction SilentlyContinue
     Remove-Item "$jobName.aux","$jobName.log","$jobName.out" -ErrorAction SilentlyContinue
 
     Write-Host "  [1/4] pandoc: $md -> $tex"
@@ -37,8 +44,15 @@ function Build-Zine($baseName) {
     Write-Host "  [3/4] pdflatex pass 2"
     pdflatex -interaction=nonstopmode $tex | Out-Null
 
+    # Page-count feedback (parsed from the log; pdflatex wraps lines at 79 chars).
+    if ((Get-Content "$coreName.log" -Raw -ErrorAction SilentlyContinue) -match 'Output written on[\s\S]+?\((\d+)\s+pages') {
+        $n = [int]$Matches[1]
+        $color = if ($n % 4) { 'Yellow' } else { 'Green' }
+        Write-Host ("  pages: {0}  (mod 4: {1}, mod 8: {2})" -f $n, ($n % 4), ($n % 8)) -ForegroundColor $color
+    }
+
     if (-not (Test-Path $pdf)) {
-        Write-Host "  ERROR: $pdf not generated. Check $baseName.log" -ForegroundColor Red
+        Write-Host "  ERROR: $pdf not generated. Check $coreName.log" -ForegroundColor Red
         return
     }
 
@@ -57,7 +71,6 @@ function Build-Zine($baseName) {
 "@
 } else { "" }
 
-    # pdflatex runs from the root folder, so plain $pdf works (no ../)
     $bookletTex = @"
 \documentclass{scrartcl}
 \usepackage{pdfpages}
@@ -74,15 +87,20 @@ $foldBlock
     pdflatex -jobname="$jobName" -interaction=nonstopmode $btex | Out-Null
     pdflatex -jobname="$jobName" -interaction=nonstopmode $btex | Out-Null
 
-    # Move finished booklet into zines/
-    $rootPdf  = "$jobName.pdf"
-    $finalPdf = Join-Path $OutputDir "$jobName.pdf"
+    # Rename the ASCII main PDF to its prefixed final name.
+    $finalMainPdf = "$prefix$coreName.pdf"    # 0BardZine.pdf
+    if (($finalMainPdf -ne $pdf) -and (Test-Path $pdf)) {
+        Move-Item $pdf $finalMainPdf -Force
+    }
+
+    # Move finished booklet into zines/ with prefix restored.
+    $rootPdf  = "$jobName.pdf"                              # Bard-Zine.pdf
+    $finalPdf = Join-Path $OutputDir "$prefix$jobName.pdf"  # zines/0Bard-Zine.pdf
 
     if (Test-Path $rootPdf) {
         Move-Item $rootPdf $finalPdf -Force
-        # Also move the log for debugging if something goes wrong later
         if (Test-Path "$jobName.log") {
-            Move-Item "$jobName.log" (Join-Path $OutputDir "$jobName.log") -Force
+            Move-Item "$jobName.log" (Join-Path $OutputDir "$($prefix)$jobName.log") -Force
         }
         if (Test-Path "$jobName.aux") {
             Remove-Item "$jobName.aux" -ErrorAction SilentlyContinue
@@ -102,7 +120,12 @@ if ($All) {
     }
 } else {
     if (-not $Name) {
-        $Name = Read-Host "Class name (e.g. WitchZine, ViperZine, WizardZine)"
+        $Name = Read-Host "Class name (e.g. WizardZine; leading 0 optional)"
+    }
+    # Accept the friendly form (without prefix) as well.
+    if (-not (Test-Path "$Name.md")) {
+        $alt = "$ZinePrefix$Name"
+        if (Test-Path "$alt.md") { $Name = $alt }
     }
     Build-Zine $Name
 }

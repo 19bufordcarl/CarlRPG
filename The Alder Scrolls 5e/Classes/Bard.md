@@ -77,6 +77,8 @@ You gain a +1 bonus to two different abilities of your choice.
 
 Choose one charm. Enemies have disadvantage on saving throws to resist that charm.
 
+<!-- latex: \clearpage -->
+
 # Charms
 
 ## Detect Magic
