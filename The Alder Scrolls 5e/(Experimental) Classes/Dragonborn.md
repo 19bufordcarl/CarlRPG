@@ -2,9 +2,8 @@
 
 ## Core Dragon Knight Traits
 
-| **Primary Ability**            | Strength                                        |
-| ------------------------------ | ----------------------------------------------- |
 | **Hit Points**                 | 1d8                                             |
+| ------------------------------ | ----------------------------------------------- |
 | **Saving Throw Proficiencies** | Strength, Constitution                          |
 | **Skill Proficiencies**        | Choose 2 skills                                 |
 | **Weapon Proficiencies**       | Choose 4 categories                             |
@@ -27,18 +26,18 @@
 
 ## Dragon Knight Bonuses
 
-| Level | Attack Bonus | Defense Bonus | Spell Bonus | Skill Bonus |
-| ----- | :----------: | :-----------: | :---------: | :---------: |
-| 1     |      +5      |      +1       |     +5      |     +4      |
-| 2     |      +5      |      +1       |     +5      |     +4      |
-| 3     |      +6      |      +1       |     +6      |     +5      |
-| 4     |      +6      |      +1       |     +6      |     +5      |
-| 5     |      +6      |      +2       |     +6      |     +5      |
-| 6     |      +6      |      +2       |     +6      |     +5      |
-| 7     |      +7      |      +2       |     +7      |     +6      |
-| 8     |      +7      |      +2       |     +7      |     +6      |
-| 9     |      +8      |      +3       |     +8      |     +6      |
-| 10    |      +8      |      +3       |     +8      |     +6      |
+| Level | Combat Bonus | Magic Bonus | Skill Bonus |
+| ----- | :----------: | :---------: | :---------: |
+| 1     |      +5      |     +5      |     +4      |
+| 2     |      +5      |     +5      |     +4      |
+| 3     |      +6      |     +6      |     +4      |
+| 4     |      +6      |     +6      |     +4      |
+| 5     |      +6      |     +6      |     +5      |
+| 6     |      +6      |     +6      |     +5      |
+| 7     |      +7      |     +7      |     +5      |
+| 8     |      +7      |     +7      |     +5      |
+| 9     |      +8      |     +8      |     +6      |
+| 10    |      +8      |     +8      |     +6      |
 
 ## Level 1: Breath Weapon
 
