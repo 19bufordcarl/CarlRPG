@@ -18,14 +18,20 @@ Use the following steps to create a character.
 
 ## Determine Abilities
 
-Roll six d6s and allocate each die to a different ability, choosing how to allocate them or doing it at random. Use the table below to determine their abilities. Then allocate 2 points to your abilities, with each point granting +1. You can allocate both points to the same ability for a +2 bonus.
+Roll four d6s and record the total of the highest three dice. Do this five more times, so you have six numbers. Once you've generated six scores, assign them to Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma. Fill in the ability modifiers as well.
 
-| d6  | Ability Score |
-| :-: | :-----------: |
-|  1  |      -1       |
-|  2  |      +0       |
-| 3-4 |      +1       |
-| 5-6 |      +2       |
+| Score | Modifier |
+| :---: | :------: |
+|   3   |    −4    |
+|  4–5  |    −3    |
+|  6–7  |    −2    |
+|  8–9  |    −1    |
+| 10–11 |    +0    |
+| 12–13 |    +1    |
+| 14–15 |    +2    |
+| 16–17 |    +3    |
+| 18–19 |    +4    |
+|  20   |    +5    |
 
 If you did not roll at least one 5 or 6 on your six d6 rolls, you may re-roll.
 

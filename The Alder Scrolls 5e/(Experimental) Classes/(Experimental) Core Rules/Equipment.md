@@ -99,7 +99,7 @@ This section details the different weapon properties.
 
 The armor listings below summarize the protection you can purchase. The description features several components, starting with the armor's name. All armor has a combination of benefits and drawbacks depending on its design. All armor is expected to already included some form of torso protection, hand protection, and head protection. Lighter armors generally include some sort of open-faced helmet, while heavier armors generally include a closed-faced helmet.
 
-**Athletics.** In order to wear armor without becoming tired after 10 minutes of activity in the armor, you must have a certain amount of Athletics training.
+**Athletics.** In order to wear armor without becoming tired after 10 minutes of activity in the armor, you must have the required Athletics training listed.
 
 **Weight.** How much the armor weighs in pounds and thus how tiring it is to wear.
 
@@ -120,9 +120,9 @@ The armor listings below summarize the protection you can purchase. The descript
 | Half Plate    | Expertise  |   60   |        15        | Swim, Acrobatics, <br>Stealth, Perception                     |   500 gp |
 | Full Plate    | Expertise  |   80   |        16        | Swim, Acrobatics, <br>Stealth, Perception, <br>Ranged Attacks | 1,500 gp |
 
-| Shield        | Strength | Weight | AC Bonus | Price |
-| ------------- | :------: | :----: | :------: | ----: |
-| Shield, Small |    ——    |   5    |    +1    |  5 gp |
-| Shield, Large |    1     |   10   |    +2    | 10 gp |
+| Shield        | Athletics  | Weight | AC Bonus | Price |
+| ------------- | :--------: | :----: | :------: | ----: |
+| Shield, Small |     ——     |   5    |    +1    |  5 gp |
+| Shield, Large | Proficient |   10   |    +2    | 10 gp |
 
 *See more miscellaneous equipment in the [Prices List](../../Core%20Rules/Prices%20List.md) section.*

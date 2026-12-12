@@ -20,7 +20,7 @@ You must also meet this requirement for keeping quiet:
 
 ## Check
 
-You make a Dexterity (Stealth) check. The DC is normally 15, but the DM can adjust the DC up or down depending on how easy it is to hide in an area. Typically, foes with magical senses such as blindsight will have a higher DC required to foil their heightened senses of perception.
+You make a Stealth check. The DC is normally 15, but the DM can adjust the DC up or down depending on how easy it is to hide in an area. Typically, foes with magical senses such as blindsight will have a higher DC required to foil their heightened senses of perception.
 
 ## Result
 

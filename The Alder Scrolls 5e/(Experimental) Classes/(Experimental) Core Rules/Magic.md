@@ -8,7 +8,7 @@ Each spell description has a series of entries that provide the details needed t
 
 ### Casting in Armor
 
-You must have the necessary Strength to wear armor and not tire to cast spells while wearing it. You are otherwise too hampered by the armor for spellcasting.
+You must have the necessary training to wear armor and not tire to cast spells while wearing it. You are otherwise too hampered by the armor for spellcasting.
 
 ### Magic Action
 
@@ -16,9 +16,9 @@ You must be able to use the magic action to cast a spell. If you cannot do so, y
 
 ### Spellcasting Abilities
 
-Each type of spell uses a specific ability modifier to alter its effect. When making an attack with a spell, your attack bonus equals the spellcasting ability modifier + your proficiency modifier. Your spell save DC is 8 + your proficiency bonus + the spellcasting ability modifier.
+Each type of spell uses your Magic Bonus modifier to alter its effect. When making an attack with a spell, your attack bonus equals your Magic Bonus. Your spell save DC is 8 + your Magic Bonus.
 
-Magical abilities that reference a casting stat also use this bonus and DC even if they are not specifically spells.
+Magical abilities also use this bonus and DC even if they are not specifically spells.
 
 ## Spell Descriptions
 
@@ -75,7 +75,7 @@ A typical spell requires the caster to pick one or more targets to be affected b
 
 ### Saving Throws
 
-Many spells specify that a target makes a saving throw to avoid some or all of a spell's effects. The spell specifies the ability that the target uses for the save and what happens on a success or failure. The DC is determined by the class feature, magic item, or other effect that allows you to cast the spell. When a spell calls for a saving throw, the DC it the caster's spell save DC unless stated otherwise.
+Many spells specify that a target makes a saving throw to avoid some or all of a spell's effects. The spell specifies the ability that the target uses for the save and what happens on a success or failure. The DC is determined by the class feature, magic item, or other effect that allows you to cast the spell. When a spell calls for a saving throw, the DC is the caster's spell save DC unless stated otherwise.
 
 ### Attack Rolls
 
