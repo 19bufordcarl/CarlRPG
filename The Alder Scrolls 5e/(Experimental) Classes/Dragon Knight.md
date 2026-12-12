@@ -26,18 +26,18 @@
 
 ## Dragon Knight Bonuses
 
-| Level | Accuracy Bonus | Damage Bonus | Magic Bonus | Skill Bonus |
-| ----- | :------------: | :----------: | :---------: | :---------: |
-| 1     |       +5       |      +3      |     +5      |     +4      |
-| 2     |       +5       |      +3      |     +5      |     +4      |
-| 3     |       +6       |      +4      |     +6      |     +4      |
-| 4     |       +6       |      +4      |     +6      |     +4      |
-| 5     |       +6       |      +4      |     +6      |     +5      |
-| 6     |       +6       |      +4      |     +6      |     +5      |
-| 7     |       +7       |      +5      |     +7      |     +5      |
-| 8     |       +7       |      +5      |     +7      |     +5      |
-| 9     |       +8       |      +5      |     +8      |     +6      |
-| 10    |       +8       |      +5      |     +8      |     +6      |
+| Level | Accuracy Bonus | Damage Bonus | Defense Bonus | Magic Bonus | Skill Bonus |
+| ----- | :------------: | :----------: | :-----------: | :---------: | :---------: |
+| 1     |       +5       |      +3      |      +3       |     +5      |     +4      |
+| 2     |       +5       |      +3      |      +3       |     +5      |     +4      |
+| 3     |       +6       |      +4      |      +3       |     +6      |     +4      |
+| 4     |       +6       |      +4      |      +3       |     +6      |     +4      |
+| 5     |       +6       |      +4      |      +4       |     +6      |     +5      |
+| 6     |       +6       |      +4      |      +4       |     +6      |     +5      |
+| 7     |       +7       |      +5      |      +4       |     +7      |     +5      |
+| 8     |       +7       |      +5      |      +4       |     +7      |     +5      |
+| 9     |       +8       |      +5      |      +5       |     +8      |     +6      |
+| 10    |       +8       |      +5      |      +5       |     +8      |     +6      |
 
 ## Level 1: Breath Weapon
 
@@ -51,13 +51,13 @@ As a Dragon Knight, you have been trained in the ancient magic of the dragons an
 | Acid        | 30-foot line  | Dexterity    |
 | Poison      | 15-foot cube  | Constitution |
 
-Once per turn, whenever you take the attack action, you may replace one of your attacks with your breath weapon. Each creature in the affected area must make a saving throw with the respective ability, taking 3d6 + your level in damage of the respective type on a failed save or half damage on a successful one.
+Once per turn, whenever you take the attack action, you may replace one of your attacks with your breath weapon. Each creature in the affected area must make a saving throw with the respective ability, taking 3d6 + your Damage Bonus in damage of the respective type on a failed save or half damage on a successful one.
 
-The save DC for your breath weapon is equal to 8 + your Constitution modifier + your proficiency bonus.
+The save DC for your breath weapon is equal to 8 + your Magic Bonus.
 
 ## Level 1: Draconic Resilience
 
-You gain resistance to the damage type associated with your breath weapon. If you already have resistance to that damage type, your breath weapon adds your proficiency bonus to the damage dealt in addition to your level.
+You gain resistance to the damage type associated with your breath weapon.
 
 ## Level 5: Two Attacks
 

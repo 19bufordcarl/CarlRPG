@@ -80,7 +80,7 @@ This section details the different weapon properties.
 
 **Ammo.** This ranged weapon consumes the listed ammo each time you use it to attack. You draw and ready the ammo as part of attacking with it. If you don't have that ammo, you can't attack with that weapon. The prices for these weapons includes 20 pieces of ammo.
 
-**Fast.** When you make an attack with this weapon, you can make two attacks in rapid succession. If you do, roll the damage die with advantage.
+**Fast.** When you attack with this weapon, you can move 5 feet in any direction without provoking an attack of opportunity. You can move either directly before or after you make your attack.
 
 **Finesse.** When you make an attack with this weapon, you can use your Dexterity modifier in place of Strength for attack and damage rolls.
 

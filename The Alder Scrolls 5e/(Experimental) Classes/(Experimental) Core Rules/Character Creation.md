@@ -41,7 +41,7 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 **Nocturnal.** You have Darkvision with a range of 60 feet.
 
-**Claws.** You can use your claws as natural weapons for your Unarmed Strikes. They have the finesse property and you count as being proficient with them when attacking. They deal 1d6 slashing damage on a hit.
+**Claws.** You can use your claws as natural weapons for your Unarmed Strikes and you count as being proficient with them when attacking. They deal 1d6 slashing damage on a hit.
 
 ### Elf
 
@@ -55,7 +55,7 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 ### Human
 
-**Jack of all Trades.** Increase your proficiency bonus by +1.
+**Adaptable.** Increase any two ability scores by +1.
 
 ### Lizardfolk
 
@@ -75,24 +75,24 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 You have decided to embark on a life of adventure. Why grind away at a mundane career when you can risk life and limb in search of treasures hidden in monster infested holes in the ground? You background grants a unique narrative benefit to your character that improves as you gain experience and levels.
 
-| Background | Benefit                                                                                                                                                                                                                                                                                     |
-|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Acolyte    | You are trained in the rites and rituals of a particular faith.                                                                                                                                                                                                                             |
-| Alchemist  | You know how to craft basic potions.                                                                                                                                                                                                                                                        |
-| Blacksmith | You know how to craft basic weapons and armor.                                                                                                                                                                                                                                              |
-| Healer     | You are trained in non-magical healing and herbalism.                                                                                                                                                                                                                                       |
-| Merchant   | You have various contacts for buying and selling goods.                                                                                                                                                                                                                                     |
-| Noble      | You have friends in high places and start with +100 gp.                                                                                                                                                                                                                                     |
-| Peasant    | You know various mundane skills such as carpentry, weaving, farming, etc.                                                                                                                                                                                                                   |
-| Scribe     | You are trained in various languages. Whenever you read or hear a language, you can make a DC 10 Intelligence check. On a success, you understand at least half of the words and meaning of the text or spoken words. If the result was a 20 or higher, you understand at least 90 percent. |
-| Soldier    | You are familiar with military strategy and logistics.                                                                                                                                                                                                                                      |
-| Traveler   | You are familiar with camping and navigation in the wilds.                                                                                                                                                                                                                                  |
+| Background | Benefit                                                                                                                                                                                                                                                                                |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Acolyte    | You are trained in the rites and rituals of a particular faith.                                                                                                                                                                                                                        |
+| Alchemist  | You know how to craft basic potions.                                                                                                                                                                                                                                                   |
+| Blacksmith | You know how to craft basic weapons and armor.                                                                                                                                                                                                                                         |
+| Healer     | You are trained in non-magical healing and herbalism.                                                                                                                                                                                                                                  |
+| Merchant   | You have various contacts for buying and selling goods.                                                                                                                                                                                                                                |
+| Noble      | You have friends in high places and start with +100 gp.                                                                                                                                                                                                                                |
+| Peasant    | You know various mundane skills such as carpentry, weaving, farming, etc.                                                                                                                                                                                                              |
+| Scribe     | You are trained in various languages. Whenever you read or hear a language, you can make a DC 10 History check. On a success, you understand at least half of the words and meaning of the text or spoken words. If the result was a 20 or higher, you understand at least 90 percent. |
+| Soldier    | You are familiar with military strategy and logistics.                                                                                                                                                                                                                                 |
+| Traveler   | You are familiar with camping and navigation in the wilds.                                                                                                                                                                                                                             |
 
 ### Skills
 
 Every background also lets you choose 4 skills that make sense with your background.
 
-**Expertise**. If you ever gain proficiency with skill you are already proficient with, you gain expertise with that skill instead, allowing you to add your proficiency bonus twice. If you would gain proficiency with a skill you already have expertise in, you can choose a different skill to gain proficiency with instead.
+**Expertise**. If you ever gain proficiency with skill you are already proficient with, you gain expertise with that skill instead, allowing you to roll with advantage. If you would gain proficiency with a skill you already have expertise in, you can choose a different skill to gain proficiency with instead.
 
 ### Languages
 

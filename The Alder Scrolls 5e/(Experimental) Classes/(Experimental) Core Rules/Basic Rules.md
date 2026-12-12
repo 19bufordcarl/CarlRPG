@@ -31,7 +31,7 @@ A check looks like this:
 
 ## Modifiers
 
-The check format tells you which modifiers to use. The standard DC in either case is 25. The DM can modify this as needed.
+The check format tells you which modifiers to use. The standard DC in either case is 15. The DM can modify this as needed.
 
 **Ability Score.** If the check lists an ability, the modifier equals the score for that ability.
 
@@ -70,7 +70,7 @@ The saving throw format tells you which modifiers to use.
 
 **Ability Modifier.** Use the ability listed in the save.
 
-**Proficiency.** Add your proficiency to the save if a feature of your class tells you to.
+**Proficiency.** Add your Defense Bonus to the save if a feature of your class tells you to.
 
 ## Target Number: Difficulty Class
 

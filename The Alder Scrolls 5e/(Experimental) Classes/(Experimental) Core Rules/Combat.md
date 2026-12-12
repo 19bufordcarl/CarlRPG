@@ -12,7 +12,7 @@ Initiative determines the order in which everyone acts during an encounter.
 
 ## Rolling Initiative
 
-At the start of combat, you make a Dexterity or Intelligence check to determine your initiative, using whichever stat is **lower**. During the action phase of each round, creatures act in order of initiative. The creature with the highest initiative goes first, then the one with the next highest, until everyone has taken a turn.
+At the start of combat, you make a Perception check to determine your initiative. During the action phase of each round, creatures act in order of initiative. The creature with the highest initiative goes first, then the one with the next highest, until everyone has taken a turn.
 
 ## Surprise
 
@@ -75,11 +75,11 @@ You cannot hold your turn and make an opportunity attack in the same round.
 
 Every creature can walk with ease and can attempt to climb, swim, or jump.
 
-**Climb.** You must make a Strength (Athletics) check to climb. The DM chooses the DC. If you succeed, you climb. If you fail, you cannot climb this turn.
+**Climb.** You must make an Athletics check to climb. The DM chooses the DC. If you succeed, you climb. If you fail, you cannot climb this turn.
 
-**Jump.** Jumping requires a Strength (Athletics) check with a DC determined by the DM.
+**Jump.** Jumping requires an Athletics or Acrobatics check with a DC determined by the DM.
 
-**Swim.** You must make a Strength (Athletics) check to swim. The DM chooses the DC. If you succeed, you swim. If you fail, you cannot swim this turn.
+**Swim.** You must make an Athletics check to swim. The DM chooses the DC. If you succeed, you swim. If you fail, you cannot swim this turn.
 
 ## Sprint
 
@@ -106,7 +106,7 @@ Only creatures with a special ability can use these forms of movement.
 
 **Burrow.** You can burrow through loose soil, sand, and other material, but not solid objects.
 
-**Climb.** This creature can climb without making Strength (Athletics) checks.
+**Climb.** This creature can climb without making Athletics checks.
 
 **Fly.** A flying creature can move vertically and horizontally.
 
@@ -155,19 +155,19 @@ Ranged attacks are made against targets within your attack's range.
 
 You can make an unarmed strike as an attack action. If you have any melee weapon proficiency you count as proficient for this attack. When you make an unarmed strike, pick one of the following.
 
-- **Punch or Kick.** You make a melee attack. If you hit, you inflict 1d2 + your Strength modifier bludgeoning damage.
-- **Shove.** You make an opposed Strength (Athletics) check against the target. If you succeed, you push them back 5 feet.
-- **Grapple.** You make an opposed Strength (Athletics) check against the target. If you succeed, you grapple them. Grapple is a condition explained in the conditions section.
+- **Punch or Kick.** You make a melee attack. If you hit, you inflict 1d2 bludgeoning damage.
+- **Shove.** You make an opposed Athletics check against the target. If you succeed, you push them back 5 feet.
+- **Grapple.** You make an opposed Athletics check against the target. If you succeed, you grapple them. Grapple is a condition explained in the conditions section.
 
 ### Two-Weapon Fighting
 
 If you wield two weapons you are proficient with, you can use an attack action to attack with both. You make one attack roll. Your damage depends on the combination of weapons you wield.
 
-- **Two Light Weapons.** Roll both weapons' damage dice and add your ability modifier to the combined damage roll.
-- **One Light Weapon.** Roll both weapons' damage dice and add your ability modifier to the combined damage roll, then subtract 2 from the damage roll.
-- **No Light Weapons.** You attack with disadvantage. You cannot gain advantage with attacks made with that weapon until your next turn. Roll both weapons' damage dice, but do not add your ability modifier to the combined damage roll.
+- **Two Light Weapons.** Roll both weapons' damage dice and add your Damage Bonus to the combined damage roll.
+- **One Light Weapon.** Roll both weapons' damage dice and add your Damage Bonus minus 2 to the combined damage roll.
+- **No Light Weapons.** You attack with disadvantage. You cannot gain advantage with attacks made with that weapon until your next turn. Roll both weapons' damage dice, but do not add your Damage Bonus to the combined damage roll.
 
-**Extra Attacks.** If a class feature or other benefit grants you additional attacks when you use the attack action, you gain those attacks in addition to attacking with both weapons. You can use either weapon for the bonus attacks and apply your ability modifier to damage with the extra attacks as normal.
+**Extra Attacks.** If a class feature or other benefit grants you additional attacks when you use the attack action, you gain those attacks in addition to attacking with both weapons. You can use either weapon for the bonus attacks and apply your Damage Bonus to damage with the extra attacks as normal.
 
 ## Target
 
@@ -185,17 +185,15 @@ If the target can't see you but you can see it, such as if you are hidden, your 
 
 ## Rolling an Attack
 
-An attack is a d20 roll + an ability modifier + your proficiency bonus.
+An attack is a d20 roll.
 
-The weapon, spell, or feat specifies which ability modifier to add to your roll.
-
-If you are proficient with the weapon used to attack, add your proficiency bonus to the roll. Otherwise, the spell or feature tells you if you add it.
+If you are proficient with the weapon used to attack, add your Accuracy Bonus to the roll. Otherwise, the spell or feature tells you if you should add any other bonus to the roll. Typically magical attacks will add your Magic Bonus.
 
 ## Armor Class
 
 The target's armor class (AC) is the target number for the attack roll. If more than one AC applies to a target, such as if it has cover or you cannot see it, use the highest one unless the target decides otherwise.
 
-**Determining Armor Class.** Your AC is 5 + your Dexterity modifier unless you wear armor or have a feature that alters AC.
+**Determining Armor Class.** Your AC is 5 + your Defense Bonus unless you wear armor or have a feature that alters AC.
 
 **AC Modifiers.** Some elements, such as shields, give a bonus to your AC.
 
@@ -211,7 +209,7 @@ If the result of your attack roll is greater than or equal to the target's AC, t
 
 ## Use a Skill
 
-As an action, you pick an item you hold in your hand and use it. You can also use one of your abilities along with a skill to attempt something. Describe to the DM what you intend to do. They may ask for a check, might rule the action impossible, or may add some limitation to what you want to do.
+As an action, you pick an item you hold in your hand and use it. You can also use one of your skills to attempt something. Describe to the DM what you intend to do. They may ask for a check, might rule the action impossible, or may add some limitation to what you want to do.
 
 The list below provides examples of what you can do. You can always describe what you want to do and the DM can pick a skill and ability to model it.
 
@@ -221,18 +219,18 @@ You can draw a potion and consume it or administer it to a creature in melee ran
 
 ### Insight: Study a Creature
 
-You can study a creature to learn about its attitude or internal state with a Wisdom (Insight) check. You can learn about its nature or capabilities with an Intelligence (Nature) check.
+You can study a creature to learn about its attitude or internal state with an Insight check. You can learn about its nature or capabilities with a Nature check.
 
 ### Investigate: Inspect an Object
 
-You can inspect a single object or wall near you. You make an Intelligence (Investigation) check, with the DC determined by the DM. If you succeed, you learn some additional details about the object or notice anything hidden within it, such as a secret door.
+You can inspect a single object or wall near you. You make an Investigation check, with the DC determined by the DM. If you succeed, you learn some additional details about the object or notice anything hidden within it, such as a secret door.
 
 ### Medicine: Stabilize a Creature
 
-You provide medical assistance to a dying creature in melee range. Make a DC 15 Wisdom (Medicine) check. If you succeed, that creature regains 1 hit point.
+You provide medical assistance to a dying creature in melee range. Make a DC 15 Medicine check. If you succeed, that creature regains 1 hit point.
 
 ### Perception: Scan an Area
 
-You can scan a space that is up to 20 feet on each side. You make a Wisdom (Perception) check. Use the Dexterity (Stealth) check result of hidden creatures as the DC. Hidden objects have a DC determined by the DM.
+You can scan a space that is up to 20 feet on each side. You make a Perception check. Use the Stealth check result of hidden creatures as the DC. Hidden objects have a DC determined by the DM.
 
 If your check is 20 or higher but you still failed, you know there are creatures or objects hidden there but you do not learn their locations. The creatures remain hidden.

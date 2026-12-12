@@ -41,7 +41,7 @@ The weapons table below summarizes the armaments you can purchase. The table fea
 
 **Category.** Every weapon falls into a category: Blade, Blunt, Bow, Mechanical, Polearm, and Shield. Gaining proficiency with bows costs two weapon proficiency "slots".
 
-**Damage.** The table lists the amount of damage a weapon deals as well as the type of that damage. Weapons deal either bludgeoning, slashing, or piercing damage based on their category. Blades can do slashing or piercing damage, blunt does bludgeoning damage, etc.
+**Damage.** The table lists the amount of damage a weapon deals, Weapons deal either bludgeoning, slashing, or piercing damage based on their category. Blades can do slashing or piercing damage, blunt does bludgeoning damage, etc.
 
 **Hands.** Each weapon lists if you can wield it in one or two hands.
 
@@ -49,30 +49,29 @@ The weapons table below summarizes the armaments you can purchase. The table fea
 
 **Price.** The item's cost.
 
-| Weapon         | Category   | Damage | Hands | Properties                    | Price |
-| -------------- | ---------- | ------ | ----- | ----------------------------- | ----- |
-| Club           | Blunt      | 1d4    | One   | Light, Melee                  | 1sp   |
-| Mace           | Blunt      | 1d6    | One   | Melee                         | 5gp   |
-| Warhammer      | Blunt      | 1d8    | One   | Melee                         | 10gp  |
-| Maul           | Blunt      | 1d12   | Two   | Melee, Heavy                  | 15gp  |
-| Staff          | Polearm    | 1d6    | One   | Melee                         | 2 sp  |
-| Spear          | Polearm    | 1d6    | One   | Melee, Thrown                 | 5 gp  |
-| Halberd        | Polearm    | 1d10   | Two   | Melee, Reach                  | 10 gp |
-| Dagger         | Blade      | 1d4    | One   | Finesse, Light, Melee, Thrown | 3 gp  |
-| Handaxe        | Blade      | 1d6    | One   | Light, Melee, Thrown          | 2 gp  |
-| Battleaxe      | Blade      | 1d8    | One   | Melee                         | 10 gp |
-| Sabre          | Blade      | 1d6    | One   | Finesse, Light, Melee         | 10 gp |
-| Longsword      | Blade      | 1d8    | One   | Melee                         | 15 gp |
-| Rapier         | Blade      | 1d8    | One   | Finesse, Melee                | 15 gp |
-| Greataxe       | Blade      | 1d12   | Two   | Melee, Heavy                  | 20 gp |
-| Greatsword     | Blade      | 2d6    | Two   | Melee, Heavy                  | 30 gp |
-| Sling          | Bow        | 1d4    | One   | Ammo, Ranged (120')           | 1 sp  |
-| Shortbow       | Bow        | 1d6    | Two   | Ammo, Ranged (120'), Fast     | 2 gp  |
-| Longbow        | Bow        | 1d8    | Two   | Ammo, Ranged (300')           | 3 gp  |
-| Light Crossbow | Mechanical | 1d6    | One   | Ammo, Ranged (60'), Loading   | 15 gp |
-| Heavy Crossbow | Mechanical | 1d8    | Two   | Ammo, Ranged (60'), Loading   | 25 gp |
-| Small Shield   | Shield     | ——     | One   | Melee                         | 5gp   |
-| Large Shield   | Shield     | 1d4    | One   | Melee                         | 10gp  |
+| Weapon         | Category   | Damage | Hands | Properties                  | Price |
+| -------------- | ---------- | ------ | ----- | --------------------------- | ----- |
+| Club           | Blunt      | 1d4    | One   | Light, Melee                | 1sp   |
+| Mace           | Blunt      | 1d6    | One   | Melee                       | 5gp   |
+| Warhammer      | Blunt      | 1d8    | One   | Melee                       | 10gp  |
+| Maul           | Blunt      | 1d12   | Two   | Melee, Heavy                | 15gp  |
+| Staff          | Polearm    | 1d6    | One   | Melee                       | 2 sp  |
+| Spear          | Polearm    | 1d6    | One   | Melee, Thrown               | 5 gp  |
+| Halberd        | Polearm    | 1d10   | Two   | Melee, Reach                | 10 gp |
+| Dagger         | Blade      | 1d4    | One   | Fast, Light, Melee, Thrown  | 3 gp  |
+| Handaxe        | Blade      | 1d6    | One   | Light, Melee, Thrown        | 2 gp  |
+| Battleaxe      | Blade      | 1d8    | One   | Melee                       | 10 gp |
+| Sabre          | Blade      | 1d6    | One   | Fast, Light, Melee          | 10 gp |
+| Longsword      | Blade      | 1d8    | One   | Melee                       | 15 gp |
+| Greataxe       | Blade      | 1d12   | Two   | Melee, Heavy                | 20 gp |
+| Greatsword     | Blade      | 2d6    | Two   | Melee, Heavy                | 30 gp |
+| Sling          | Bow        | 1d4    | One   | Ammo, Ranged (120')         | 1 sp  |
+| Shortbow       | Bow        | 1d6    | Two   | Ammo, Ranged (120'), Fast   | 2 gp  |
+| Longbow        | Bow        | 1d8    | Two   | Ammo, Ranged (300')         | 3 gp  |
+| Light Crossbow | Mechanical | 1d6    | One   | Ammo, Ranged (60'), Loading | 15 gp |
+| Heavy Crossbow | Mechanical | 1d8    | Two   | Ammo, Ranged (60'), Loading | 25 gp |
+| Small Shield   | Shield     | ——     | One   | Melee                       | 5gp   |
+| Large Shield   | Shield     | 1d4    | One   | Melee                       | 10gp  |
 
 ## Weapon Properties
 
@@ -80,11 +79,9 @@ This section details the different weapon properties.
 
 **Ammo.** This ranged weapon consumes the listed ammo each time you use it to attack. You draw and ready the ammo as part of attacking with it. If you don't have that ammo, you can't attack with that weapon. The prices for these weapons includes 20 pieces of ammo.
 
-**Fast.** When you make an attack with this weapon, you can make two attacks in rapid succession. If you do, roll the damage die with advantage.
+**Fast.** When you attack with this weapon, you can move 5 feet in any direction without provoking an attack of opportunity. You can move either directly before or after you make your attack.
 
-**Finesse.** When you make an attack with this weapon, you can use your Dexterity modifier in place of Strength for attack and damage rolls.
-
-**Heavy.** If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to your Strength modifier. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.
+**Heavy.** If your attack roll with this weapon misses, you can deal damage to that creature equal to your Strength modifier. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.
 
 **Light.** Some features and abilities specify the use of a light weapon, mainly two-weapon fighting.
 
@@ -102,7 +99,7 @@ This section details the different weapon properties.
 
 The armor listings below summarize the protection you can purchase. The description features several components, starting with the armor's name. All armor has a combination of benefits and drawbacks depending on its design. All armor is expected to already included some form of torso protection, hand protection, and head protection. Lighter armors generally include some sort of open-faced helmet, while heavier armors generally include a closed-faced helmet.
 
-**Strength.** How much Strength you must have to wear the armor without becoming tired after 10 minutes of activity in the armor, granting the dazed condition until the armor is taken off and a short rest is taken.
+**Athletics.** In order to wear armor without becoming tired after 10 minutes of activity in the armor, you must have a certain amount of Athletics training.
 
 **Weight.** How much the armor weighs in pounds and thus how tiring it is to wear.
 
@@ -114,14 +111,14 @@ The armor listings below summarize the protection you can purchase. The descript
 
 **Price.** The item's cost.
 
-| Armor         | Strength | Weight |        AC        | Disadvantage                                                  |    Price |
-| ------------- | :------: | :----: | :--------------: | :------------------------------------------------------------ | -------: |
-| Padded Jacket |    ——    |   5    |     8 + Dex      | ——                                                            |    10 gp |
-| Breastplate   |    0     |   10   |     10 + Dex     | Swim                                                          |    50 gp |
-| Scale Mail    |    1     |   20   | 12 + Dex (Max 2) | Swim, Acrobatics                                              |    30 gp |
-| Chain Mail    |    2     |   40   | 13 + Dex (Max 2) | Swim, Acrobatics, <br>Stealth                                 |    50 gp |
-| Half Plate    |    3     |   60   |        15        | Swim, Acrobatics, <br>Stealth, Perception                     |   500 gp |
-| Full Plate    |    4     |   80   |        16        | Swim, Acrobatics, <br>Stealth, Perception, <br>Ranged Attacks | 1,500 gp |
+| Armor         | Athletics  | Weight |        AC        | Disadvantage                                                  |    Price |
+| ------------- | :--------: | :----: | :--------------: | :------------------------------------------------------------ | -------: |
+| Padded Jacket |     ——     |   5    |     8 + Dex      | ——                                                            |    10 gp |
+| Breastplate   | Proficient |   10   |     10 + Dex     | Swim                                                          |    50 gp |
+| Scale Mail    | Proficient |   20   | 12 + Dex (Max 2) | Swim, Acrobatics                                              |    30 gp |
+| Chain Mail    | Proficient |   40   | 13 + Dex (Max 2) | Swim, Acrobatics, <br>Stealth                                 |    50 gp |
+| Half Plate    | Expertise  |   60   |        15        | Swim, Acrobatics, <br>Stealth, Perception                     |   500 gp |
+| Full Plate    | Expertise  |   80   |        16        | Swim, Acrobatics, <br>Stealth, Perception, <br>Ranged Attacks | 1,500 gp |
 
 | Shield        | Strength | Weight | AC Bonus | Price |
 | ------------- | :------: | :----: | :------: | ----: |

@@ -32,7 +32,7 @@ A creature that is goaded has disadvantage on attacks against creatures that are
 
 ## Grappled
 
-A grappled creature cannot move further than 5 feet away from the creature or effect that is grappling it. In place of moving, a creature can make an opposed check using Strength (Athletics) or Dexterity (Acrobatics) to break free.
+A grappled creature cannot move further than 5 feet away from the creature or effect that is grappling it. In place of moving, a creature can make an opposed check using Athletics or Acrobatics to break free.
 
 ## Hidden
 

@@ -4,13 +4,9 @@
 
 Each character class has the following key elements.
 
-### Primary Ability
-
-Each class has a core ability that defines its features. When in doubt, make this your highest ability.
-
 ### Hit Points
 
-Your class determines the die you roll for hit points. You add your Constitution modifier to the roll. At level 1, you start with the maximum hit points you could roll. When you gain a level, roll the hit die to determine how many hit points you gain. If you roll less than half the maximum roll on the die, you gain half the maximum hit points you could roll instead. For example, if your hit die is a d8 and you roll a 3, you gain 4 hit points instead because half of 8 is 4.
+Your class determines the die you roll for hit points. You add your Defense Bonus to the roll. At level 1, you start with the maximum hit points you could roll. When you gain a level, roll the hit die to determine how many hit points you gain. If you roll less than half the maximum roll on the die, you gain half the maximum hit points you could roll instead. For example, if your hit die is a d8 and you roll a 3, you gain 4 hit points instead because half of 8 is 4.
 
 ### Proficiencies
 
@@ -23,10 +19,6 @@ If you choose proficiency in a skill that you are already proficient with, you g
 ### Starting Equipment
 
 The class includes a starting gear bundle. You can swap items as you wish. You can exchange your armor for any cheaper set of armor. You can exchange your weapons for any other nonmagical weapons that are cheaper.
-
-### Quick Start Abilities
-
-Instead of rolling abilities, you can use the array provided by the character class.
 
 ## Class List
 
