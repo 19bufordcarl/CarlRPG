@@ -58,7 +58,7 @@ In an opposed check, everyone involved in the check rolls. The highest result su
 
 ## Saving Throws
 
-A saving throw, often called a save, represents an attempt to evade danger. Some saving throws come up much more than others. Dexterity, Constitution, and Wisdom are considered primary saves, they come up the most. Strength, Intelligence, and Charisma are considered secondary saves, they come up less often.
+A saving throw, often called a save, represents an attempt to evade danger or some other negative consequence.
 
 ## Format
 

@@ -2,10 +2,11 @@
 
 ## Core Dragon Knight Traits
 
-| **Hit Points**                 | 1d8                                             |
+| Minimum Stats                  | 12 Strength, 12 Constitution                    |
 | ------------------------------ | ----------------------------------------------- |
+| **Hit Points**                 | 1d8                                             |
 | **Saving Throw Proficiencies** | Strength, Constitution                          |
-| **Skill Proficiencies**        | Choose 2 skills                                 |
+| **Skill Proficiencies**        | Athletics and 1 other skill                     |
 | **Weapon Proficiencies**       | Choose 4 categories                             |
 | **Starting Equipment**         | Half Plate, Greatsword, Longsword, Large Shield |
 

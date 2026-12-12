@@ -18,7 +18,9 @@ Use the following steps to create a character.
 
 ## Determine Abilities
 
-Roll four d6s and record the total of the highest three dice. Do this five more times, so you have six numbers. Once you've generated six scores, assign them to Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma. Fill in the ability modifiers as well.
+Roll four d6s and record the total of the highest three dice. Do this five more times, so you have six numbers. Once you've generated six scores, assign them to Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma. Fill in the ability modifiers as well. The table below maps the rolled ability score to its modifier.
+
+*Mathematically, the modifier is equal to the score minus 10 divided by 2 rounded down.*
 
 | Score | Modifier |
 | :---: | :------: |
@@ -33,11 +35,11 @@ Roll four d6s and record the total of the highest three dice. Do this five more 
 | 18–19 |    +4    |
 |  20   |    +5    |
 
-If you did not roll at least one 5 or 6 on your six d6 rolls, you may re-roll.
+High ability scores are not critical to an effective character and there will plenty of opportunity to increase them, so don't worry if you have some low rolls!
 
 ## Class
 
-Choose one of the available [Classes](../../Core%20Rules/Classes.md) that fits with your character's abilities.
+Choose one of the available [Classes](../../Core%20Rules/Classes.md) that fits your desired character concept.
 
 ## Ancestry
 
@@ -53,15 +55,15 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 **Elven Background.** Pick one of the following options.
 
-- **Fleet of Foot.** You gain proficiency with Dexterity saves and one related skill. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
+- **Fleet of Foot.** You gain proficiency with Dexterity saves and one skill. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
 - **Resilient Body.** You gain proficiency with Constitution saves and Athletics. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
-- **Wizened Mind.** You gain proficiency with Wisdom saves and one related skill. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
+- **Wizened Mind.** You gain proficiency with Wisdom saves and one skill. If your class grants you proficiency with such saves or skills, you instead gain expertise with them.
 
 **Arcane Soul.** You can detect magic at will.
 
 ### Human
 
-**Adaptable.** Increase any two ability scores by +1.
+**Adaptable.** Increase one ability score by +2 and another by +1.
 
 ### Lizardfolk
 
@@ -96,7 +98,7 @@ You have decided to embark on a life of adventure. Why grind away at a mundane c
 
 ### Skills
 
-Every background also lets you choose 4 skills that make sense with your background.
+Every background also lets you choose 2 skills that make sense with your background.
 
 **Expertise**. If you ever gain proficiency with skill you are already proficient with, you gain expertise with that skill instead, allowing you to roll with advantage. If you would gain proficiency with a skill you already have expertise in, you can choose a different skill to gain proficiency with instead.
 
