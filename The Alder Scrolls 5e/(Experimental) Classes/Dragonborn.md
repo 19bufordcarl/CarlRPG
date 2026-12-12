@@ -15,29 +15,29 @@
 | ----- | ---------------------------------- |
 | 1     | Breath Weapon, Draconic Resilience |
 | 2     | —                                  |
-| 3     | Ability Bonus                      |
+| 3     | —                                  |
 | 4     | —                                  |
 | 5     | Two Attacks                        |
-| 6     | Enhanced Breath Weapon             |
-| 7     | Ability Bonus                      |
+| 6     | —                                  |
+| 7     | Enhanced Breath Weapon             |
 | 8     | —                                  |
 | 9     | Three Attacks                      |
 | 10    | —                                  |
 
 ## Dragon Knight Bonuses
 
-| Level | Combat Bonus | Magic Bonus | Skill Bonus |
-| ----- | :----------: | :---------: | :---------: |
-| 1     |      +5      |     +5      |     +4      |
-| 2     |      +5      |     +5      |     +4      |
-| 3     |      +6      |     +6      |     +4      |
-| 4     |      +6      |     +6      |     +4      |
-| 5     |      +6      |     +6      |     +5      |
-| 6     |      +6      |     +6      |     +5      |
-| 7     |      +7      |     +7      |     +5      |
-| 8     |      +7      |     +7      |     +5      |
-| 9     |      +8      |     +8      |     +6      |
-| 10    |      +8      |     +8      |     +6      |
+| Level | Accuracy Bonus | Damage Bonus | Magic Bonus | Skill Bonus |
+| ----- | :------------: | :----------: | :---------: | :---------: |
+| 1     |       +5       |      +3      |     +5      |     +4      |
+| 2     |       +5       |      +3      |     +5      |     +4      |
+| 3     |       +6       |      +4      |     +6      |     +4      |
+| 4     |       +6       |      +4      |     +6      |     +4      |
+| 5     |       +6       |      +4      |     +6      |     +5      |
+| 6     |       +6       |      +4      |     +6      |     +5      |
+| 7     |       +7       |      +5      |     +7      |     +5      |
+| 8     |       +7       |      +5      |     +7      |     +5      |
+| 9     |       +8       |      +5      |     +8      |     +6      |
+| 10    |       +8       |      +5      |     +8      |     +6      |
 
 ## Level 1: Breath Weapon
 
@@ -59,21 +59,13 @@ The save DC for your breath weapon is equal to 8 + your Constitution modifier + 
 
 You gain resistance to the damage type associated with your breath weapon. If you already have resistance to that damage type, your breath weapon adds your proficiency bonus to the damage dealt in addition to your level.
 
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
 ## Level 5: Two Attacks
 
 When you attack, you can make two weapon attacks. You can replace one of these attacks with your breath weapon.
 
-## Level 6: Enhanced Breath Weapon
+## Level 7: Enhanced Breath Weapon
 
 The damage from your breath weapon ignores an enemy's resistance to that damage type. If an enemy is immune to that damage type, treat them as resistant instead.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 9: Three Attacks
 
