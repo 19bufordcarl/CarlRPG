@@ -2,13 +2,13 @@
 
 ## Core Barbarian Traits
 
-| **Primary Ability**            | Strength                          |
-| ------------------------------ | --------------------------------- |
-| **Hit Points**                 | 1d8                               |
-| **Saving Throw Proficiencies** | Strength, Constitution            |
-| **Skill Proficiencies**        | Choose 2 skills                   |
-| **Weapon Proficiencies**       | Choose 4 categories               |
-| **Starting Equipment**         | Padded Jacket (Hide), 2 Greataxes |
+| **Primary Ability**            | Strength                           |
+| ------------------------------ | ---------------------------------- |
+| **Hit Points**                 | 1d8                                |
+| **Saving Throw Proficiencies** | Strength, Constitution             |
+| **Skill Proficiencies**        | Athletics + 1 skill of your choice |
+| **Weapon Proficiencies**       | Choose 4 categories                |
+| **Starting Equipment**         | Padded Jacket (Hide), 2 Greataxes  |
 
 ## Barbarian Features
 

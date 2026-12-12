@@ -51,8 +51,8 @@ $Classes = [ordered]@{
     }
     "Dragon Knight" = @{
         Title = "Dragon Knight"; Tagline = ""
-        CoverArt = ""; SplashArt = ""; SplashArtCaption = ""
-        EndArt = ""; EndArtCaption = ""
+        CoverArt = "oseDragonborn.png"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "dragonSigil.jpg"; EndArtCaption = ""
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Druid, Sage" = @{

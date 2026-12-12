@@ -1,6 +1,16 @@
 # Proficiency
 
-Where the abilities describe your natural talents, your proficiency reflects your training and experience. Your class grants you different bonuses to activities when you are proficient in them. The bonuses are **Accuracy Bonus, Damage Bonus, Defense Bonus, Magic Bonus, and Skill Bonus**. Different classes will have different values for these to reflect how they have different specializations even among things they are trained at. A Wizard for example, would have a higher Magic Bonus, but a lower Damage Bonus, while a Rogue would have a high Skill Bonus.
+Where the abilities describe your natural talents, your proficiency reflects your training and experience. Your class grants you different bonuses to activities when you are proficient in them.
+
+| Bonus    | Abbreviation | Uses                          |
+| -------- | ------------ | ----------------------------- |
+| Accuracy | ACC          | Weapon attack rolls (d20)     |
+| Damage   | DMG          | Weapon damage rolls (varies)  |
+| Defense  | DEF          | Armor class and saving throws |
+| Magic    | MAG          | Spells and magical abilities  |
+| Skill    | SKL          | Skill checks                  |
+
+Different classes will have different values for these to reflect how they have different specializations even among things they are trained at. A Wizard for example, would have a higher Magic Bonus, but a lower Damage Bonus, while a Rogue would have a high Skill Bonus.
 
 You only add the bonus granted by your class to things you are proficient in. For example, if I have a +4 Skill Bonus from my class, but I am not proficient in Arcana, I would add +0 to my Arcana rolls. If I am proficient in Animal Handling, then I add +4 to those rolls.
 

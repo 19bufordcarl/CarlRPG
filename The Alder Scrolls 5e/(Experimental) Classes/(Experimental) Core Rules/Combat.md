@@ -12,7 +12,7 @@ Initiative determines the order in which everyone acts during an encounter.
 
 ## Rolling Initiative
 
-At the start of combat, you make a Perception check to determine your initiative. During the action phase of each round, creatures act in order of initiative. The creature with the highest initiative goes first, then the one with the next highest, until everyone has taken a turn.
+At the start of combat, you make an Accuracy check to determine your initiative. During the action phase of each round, creatures act in order of initiative. The creature with the highest initiative goes first, then the one with the next highest, until everyone has taken a turn.
 
 ## Surprise
 
@@ -52,14 +52,14 @@ Size also determines reach, the distance at which a creature can make melee atta
 
 You can move once during your turn. You can use your action to move, allowing you to move twice. Characters can move 30 feet by default. Movement speed is modified by Dexterity.
 
-| **Dexterity** | Movement Speed |
-| :-----------: | :------------: |
-|      -1       |    25 feet     |
-|       0       |    30 feet     |
-|       1       |    30 feet     |
-|       2       |    35 feet     |
-|       3       |    35 feet     |
-|      4+       |    40 feet     |
+| **Dexterity Modifier** | Movement Speed |
+| :--------------------: | :------------: |
+|           -1           |    25 feet     |
+|           0            |    30 feet     |
+|           1            |    30 feet     |
+|           2            |    35 feet     |
+|           3            |    35 feet     |
+|           4+           |    40 feet     |
 
 ## Opportunity Attacks
 

@@ -111,14 +111,14 @@ The armor listings below summarize the protection you can purchase. The descript
 
 **Price.** The item's cost.
 
-| Armor         | Athletics  | Weight |        AC        | Disadvantage                                                  |    Price |
-| ------------- | :--------: | :----: | :--------------: | :------------------------------------------------------------ | -------: |
-| Padded Jacket |     ——     |   5    |     8 + Dex      | ——                                                            |    10 gp |
-| Breastplate   | Proficient |   10   |     10 + Dex     | Swim                                                          |    50 gp |
-| Scale Mail    | Proficient |   20   | 12 + Dex (Max 2) | Swim, Acrobatics                                              |    30 gp |
-| Chain Mail    | Proficient |   40   | 13 + Dex (Max 2) | Swim, Acrobatics, <br>Stealth                                 |    50 gp |
-| Half Plate    | Expertise  |   60   |        15        | Swim, Acrobatics, <br>Stealth, Perception                     |   500 gp |
-| Full Plate    | Expertise  |   80   |        16        | Swim, Acrobatics, <br>Stealth, Perception, <br>Ranged Attacks | 1,500 gp |
+| Armor         | Athletics  | Weight |    AC    | Disadvantage                                                  |    Price |
+| ------------- | :--------: | :----: | :------: | :------------------------------------------------------------ | -------: |
+| Padded Jacket |     ——     |   5    | 8 + Def  | ——                                                            |    10 gp |
+| Breastplate   |     ——     |   10   | 10 + Def | Swim                                                          |    50 gp |
+| Scale Mail    | Proficient |   20   | 11 + Def | Swim, Acrobatics                                              |    30 gp |
+| Chain Mail    | Proficient |   40   | 12 + Def | Swim, Acrobatics, <br>Stealth                                 |    50 gp |
+| Half Plate    | Proficient |   60   | 13 + Def | Swim, Acrobatics, <br>Stealth, Perception                     |   500 gp |
+| Full Plate    | Expertise  |   80   | 14 + Def | Swim, Acrobatics, <br>Stealth, Perception, <br>Ranged Attacks | 1,500 gp |
 
 | Shield        | Athletics  | Weight | AC Bonus | Price |
 | ------------- | :--------: | :----: | :------: | ----: |
