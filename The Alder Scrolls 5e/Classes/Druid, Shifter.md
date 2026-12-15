@@ -74,7 +74,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 **Damage.** The feature lists the damage dice an attack uses. You also may add the form's Strength or Dexterity modifier to the roll, whichever is higher.
 
-**Saving Throws.** The saving throw DC of any beast form feature that requires one is 8 + your Wisdom modifier + your proficiency bonus.
+**Saving Throws.** The saving throw DC of your beast form features is 8 + your Magic Bonus.
 
 ---
 

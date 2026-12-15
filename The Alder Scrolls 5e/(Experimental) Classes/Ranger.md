@@ -39,7 +39,7 @@ You have unmatched experienced roaming the wilds and leading expeditions.
 
 **Lead by Example.** When you make a check, you can provide guidance to your allies. Until your next turn, friendly creatures within 30 feet of you can use your result in place of rolling that same check.
 
-**Druidic Novice.** You have picked up druidic magic allowing you to speak with animals. You must perform a ritual that takes 1 minute in order to activate this ability which then lasts for 1 hour.
+**Druidic Novice.** You have picked up druidic magic allowing you to speak with animals. You must perform a ritual that takes 1 minute in order to activate this feature, which then lasts for 1 hour.
 
 ## Level 3: Superior Strike
 

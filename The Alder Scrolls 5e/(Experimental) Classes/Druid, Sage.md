@@ -69,11 +69,11 @@ As a Druid Sage, you know a variety of secret rites and rituals to help mortals 
 
 ## Level 1: Beast Bond
 
-Your druidic magic has taught you how to perform a ritual that will grant you the ability to speak with animals. You must perform a ritual that takes 1 minute in order to activate this ability, which then lasts for 1 hour.
+Your druidic magic has taught you how to perform a ritual that allows you to speak with animals. You must perform a ritual that takes 1 minute in order to activate this feature, which then lasts for 1 hour.
 
 ## Level 3: Defender of Nature
 
-You add your Magic Bonus to the damage you deal with any Druid cantrip.
+You add your Damage Bonus to the damage you deal with any Druid cantrip.
 
 ## Druid Sage Spells
 
@@ -143,9 +143,9 @@ You receive an omen from mystical forces about the results of a course of action
 
 **Range:** Touch
 
-A creature you touch regains 2d8 + your spellcasting bonus hit points.
+A creature you touch regains 2d6 + your Magic Bonus hit points.
 
-The healing increases to 4d8 + your spellcasting bonus if you use a level 2 slot and 6d8 + your spellcasting bonus if you use a level 3 slot.
+The healing increases to 4d6 + your Magic Bonus if you use a level 2 slot and 6d6 + your Magic Bonus if you use a level 3 slot.
 
 ---
 

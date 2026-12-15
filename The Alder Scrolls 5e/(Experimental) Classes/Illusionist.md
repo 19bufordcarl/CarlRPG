@@ -12,22 +12,37 @@
 
 ## Illusionist Features
 
-| Level | Proficiency | Class Features |
-| ----- | ----------- | -------------- |
-| 1     | +2          | Spellcasting   |
-| 2     | +2          | —              |
-| 3     | +2          | Ability Bonus  |
-| 4     | +2          | —              |
-| 5     | +2          | Illusory Copy  |
-| 6     | +2          | —              |
-| 7     | +2          | Ability Bonus  |
-| 8     | +2          | —              |
-| 9     | +3          | —              |
-| 10    | +3          | —              |
+| Level | Class Features |
+| ----- | -------------- |
+| 1     | Spellcasting   |
+| 2     | —              |
+| 3     | —              |
+| 4     | —              |
+| 5     | Illusory Copy  |
+| 6     | —              |
+| 7     | —              |
+| 8     | —              |
+| 9     | —              |
+| 10    | —              |
+
+## Illusionist Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +4    |   +2   |   +2    |  +5   |  +5   |
+| 2     |    +4    |   +2   |   +2    |  +5   |  +5   |
+| 3     |    +4    |   +2   |   +2    |  +6   |  +6   |
+| 4     |    +4    |   +2   |   +2    |  +6   |  +6   |
+| 5     |    +5    |   +3   |   +2    |  +6   |  +6   |
+| 6     |    +5    |   +3   |   +2    |  +6   |  +6   |
+| 7     |    +5    |   +3   |   +3    |  +7   |  +6   |
+| 8     |    +5    |   +3   |   +3    |  +7   |  +6   |
+| 9     |    +6    |   +3   |   +3    |  +8   |  +7   |
+| 10    |    +6    |   +3   |   +3    |  +8   |  +7   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Illusionist spell list. Intelligence is your casting ability. You know two cantrips.
+You can cast spells from the Illusionist spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -35,22 +50,18 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 ## Spell Slots by Level
 
-| Level | 1 | 2 | 3 |
-| ----- | - | - | - |
-| 1     | 1 | – | – |
-| 2     | 2 | – | – |
-| 3     | 2 | – | – |
-| 4     | 3 | – | – |
-| 5     | 4 | 1 | – |
-| 6     | 4 | 2 | – |
-| 7     | 4 | 2 | – |
-| 8     | 4 | 3 | – |
-| 9     | 4 | 3 | 1 |
-| 10    | 4 | 3 | 2 |
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
+| Level | 1   | 2   | 3   |
+| ----- | --- | --- | --- |
+| 1     | 2   | –   | –   |
+| 2     | 2   | –   | –   |
+| 3     | 3   | –   | –   |
+| 4     | 3   | –   | –   |
+| 5     | 4   | 1   | –   |
+| 6     | 4   | 2   | –   |
+| 7     | 4   | 3   | –   |
+| 8     | 4   | 3   | –   |
+| 9     | 4   | 3   | 1   |
+| 10    | 4   | 3   | 2   |
 
 ## Level 5: Illusory Copy
 
@@ -61,10 +72,6 @@ As an action, you can create a perfect visual illusion of yourself at a point yo
 **Distract**. When both you and your illusion are within 5 feet of a creature that can see the illusion, you have advantage on attack rolls against that creature, given how distracting the illusion is to the target.
 
 **Move**. Once per turn, you can move the illusion up to 30 feet to an unoccupied space you can see that is within 120 feet of yourself.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Illusionist Spells
 
@@ -178,7 +185,7 @@ You make yourself, including your belongings, look different. You can seem 1 foo
 
 The changes wrought by this spell fail to hold up to physical inspection.
 
-An observer can notice this is an illusion with a successful Intelligence (Investigation) check against your spell save DC.
+An observer can notice this is an illusion with a successful Investigation check against your spell save DC.
 
 ---
 
@@ -188,7 +195,7 @@ An observer can notice this is an illusion with a successful Intelligence (Inves
 
 **Range:** 120 feet
 
-Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell's level). On a successful check, the spell ends.
+Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make a check using your Magic Bonus (DC 15 plus that spell's level). On a successful check, the spell ends.
 
 ---
 
@@ -266,20 +273,20 @@ You create the illusion of a creature with the stats listed below and an appeara
 
 The force is incapable of moving objects, opening doors, and so on. The damage from its attacks reflects psychic distress.
 
-> **Improved Phantasmal Force**
-> *Level 3 Large Construct, Unaligned*
+>**Improved Phantasmal Force**
+>*Level 3 Large Construct, Unaligned*
 >
-> **AC:** 15
+>**AC:** 15
 >
-> **HP:** 20
+>**HP:** 20
 >
-> **Tests:** +0
+>**Tests:** +0
 >
-> **Spd:** 40
+>**Spd:** 40
 >
-> **XP:** 0
+>**XP:** 0
 >
-> **Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 2d6 psychic damage, and the target is either goaded for 1 round or it is pushed 10 feet.
+>**Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 2d6 psychic damage, and the target is either goaded for 1 round or it is pushed 10 feet.
 
 ---
 
@@ -319,7 +326,7 @@ An object you touch sheds dim light in a 30-foot radius and Dim Light for an add
 
 You create a sound or an image of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again.
 
-A creature can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC.
+A creature can determine that it is an illusion with a successful Investigation check against your spell save DC.
 
 **Sound.** If you create a sound, its volume can range from a whisper to a scream that can last up to the spell's duration.
 
@@ -365,22 +372,22 @@ You create the illusion of a creature with the stats listed below and an appeara
 
 The force is incapable of moving objects, opening doors, and so on. The damage from its attacks reflects psychic distress.
 
-> **Phantasmal Force**
-> *Level 1 Medium Construct, Unaligned*
+>**Phantasmal Force**
+>*Level 1 Medium Construct, Unaligned*
 >
-> **AC:** 14
+>**AC:** 14
 >
-> **HP:** 8
+>**HP:** 8
 >
-> **Tests:** +0
+>**Tests:** +0
 >
-> **Spd:** 30
+>**Spd:** 30
 >
-> **XP:** 0
+>**XP:** 0
 >
-> **Skirmisher.** Can dash without using an action.
+>**Skirmisher.** Can dash without using an action.
 >
-> **Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 1d10 psychic damage.
+>**Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 1d10 psychic damage.
 
 ---
 
@@ -422,20 +429,20 @@ You create the illusion of a creature with the stats listed below and an appeara
 
 The force is incapable of moving objects, opening doors, and so on. The damage from its attacks reflects psychic distress.
 
-> **Spectral Force**
-> *Level 5 Medium Construct, Unaligned*
+>**Spectral Force**
+>*Level 5 Medium Construct, Unaligned*
 >
-> **AC:** 16
+>**AC:** 16
 >
-> **HP:** 30
+>**HP:** 30
 >
-> **Tests:** +2
+>**Tests:** +2
 >
-> **Spd:** 40 ft., fly
+>**Spd:** 40 ft., fly
 >
-> **XP:** 0
+>**XP:** 0
 >
-> **Initiative 20: Phantasmal Strike.** Melee attack, +6 to hit. 2d8 psychic damage, and the target is either goaded or frightened until after its next turn.
+>**Initiative 20: Phantasmal Strike.** Melee attack, +6 to hit. 2d8 psychic damage, and the target is either goaded or frightened until after its next turn.
 
 ---
 
