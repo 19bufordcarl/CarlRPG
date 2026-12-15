@@ -1,37 +1,50 @@
 # Runesmith
 
-## Core Runesmith Traits
-
 | **Primary Ability**            | Strength                                          |
 | ------------------------------ | ------------------------------------------------- |
 | **Hit Points**                 | 1d6                                               |
 | **Saving Throw Proficiencies** | Strength, Intelligence, Wisdom                    |
 | **Skill Proficiencies**        | Choose 2 skills                                   |
 | **Weapon Proficiencies**       | Choose 3 categories                               |
-| **Starting Equipment**         | Battleaxe, Large Shield, Scale Mail, Carver's Kit |
+| **Starting Equipment**         | Battleaxe, Large Shield, Chain Mail, Carver's Kit |
 
 ## Runesmith Features
 
-| Level | Proficiency | Class Features                    |
-| ----- | ----------- | --------------------------------- |
-| 1     | +2          | Rune Magic, Enchanted Weapon      |
-| 2     | +2          | —                                 |
-| 3     | +2          | Ability Bonus                     |
-| 4     | +2          | —                                 |
-| 5     | +2          | Two Attacks                       |
-| 6     | +2          | —                                 |
-| 7     | +2          | Ability Bonus, Mighty Enchantment |
-| 8     | +2          | —                                 |
-| 9     | +3          | —                                 |
-| 10    | +3          | —                                 |
+| Level | Class Features               |
+| ----- | ---------------------------- |
+| 1     | Rune Magic, Enchanted Weapon |
+| 2     | —                            |
+| 3     | —                            |
+| 4     | —                            |
+| 5     | Two Attacks                  |
+| 6     | —                            |
+| 7     | Mighty Enchantment           |
+| 8     | —                            |
+| 9     | —                            |
+| 10    | —                            |
+
+## Runesmith Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +3    |  +5   |  +4   |
+| 2     |    +5    |   +3   |   +3    |  +5   |  +4   |
+| 3     |    +6    |   +4   |   +3    |  +6   |  +4   |
+| 4     |    +6    |   +4   |   +3    |  +6   |  +4   |
+| 5     |    +6    |   +4   |   +4    |  +6   |  +5   |
+| 6     |    +6    |   +4   |   +4    |  +6   |  +5   |
+| 7     |    +7    |   +5   |   +4    |  +7   |  +5   |
+| 8     |    +7    |   +5   |   +4    |  +7   |  +5   |
+| 9     |    +8    |   +5   |   +5    |  +8   |  +6   |
+| 10    |    +8    |   +5   |   +5    |  +8   |  +6   |
 
 ## Level 1: Rune Magic
 
 Runesmiths learn to craft runes of power — secret, carved symbols imbued with magic. At 1st level, a Runesmith has knowledge of two runes of power, detailed at the end of this class description.
 
-**Learning new runes:** Upon gaining an experience level, a Runesmith can learn a single new rune.
+**Learning new runes:** Upon gaining an level, a Runesmith can learn one new rune.
 
-**Carving runes:** A Runesmith must perform a special ritual to carve a rune into an object and imbue it with magic. Carving a rune of power can be done as an action with a DC 10 Intelligence check, or can be done over the course of 1 minute to guarantee a successful carve. Once carved, the rune glows with magical energy. When its power is expended, the rune dims, becoming a mere carved pattern.
+**Carving runes:** A Runesmith must perform a special ritual to carve a rune into an object and imbue it with magic. Carving a rune of power can be done as an action with a DC 12 Magic Bonus check, or can be done over the course of 1 minute to guarantee a successful carve. Once carved, the rune glows with magical energy. When its power is expended, the rune dims, becoming a mere carved pattern.
 
 **Restrictions:** Carving runes requires a simple tool, such as a dagger. An object can only hold 1 active rune at a time, and runes carved onto magic items may cause them to become unstable, as determined by the DM.
 
@@ -41,17 +54,9 @@ Runesmiths learn to craft runes of power — secret, carved symbols imbued with 
 
 When you first choose this class and over a period of extended downtime, you can enchant one weapon with your rune magic. You roll an additional 1d4 when rolling the weapon's damage. You can only have one such weapon enchanted in this way at a time.
 
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
 ## Level 5: Two Attacks
 
 When you attack, you can make two weapon attacks.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 7: Mighty Enchantment
 

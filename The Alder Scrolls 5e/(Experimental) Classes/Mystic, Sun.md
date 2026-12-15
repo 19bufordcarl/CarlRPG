@@ -1,7 +1,5 @@
 # Sun Mystic
 
-## Core Sun Mystic Traits
-
 | **Primary Ability**            | Charisma                                      |
 | ------------------------------ | --------------------------------------------- |
 | **Hit Points**                 | 1d6                                           |
