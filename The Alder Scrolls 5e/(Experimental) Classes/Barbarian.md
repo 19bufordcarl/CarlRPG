@@ -1,14 +1,12 @@
 # Barbarian
 
-## Core Barbarian Traits
-
-| **Primary Ability**            | Strength                           |
-| ------------------------------ | ---------------------------------- |
-| **Hit Points**                 | 1d8                                |
-| **Saving Throw Proficiencies** | Strength, Constitution             |
-| **Skill Proficiencies**        | Athletics + 1 skill of your choice |
-| **Weapon Proficiencies**       | Choose 4 categories                |
-| **Starting Equipment**         | Padded Jacket (Hide), 2 Greataxes  |
+| **Primary Ability**            | Strength                          |
+| ------------------------------ | --------------------------------- |
+| **Hit Points**                 | 1d8                               |
+| **Saving Throw Proficiencies** | Strength, Constitution            |
+| **Skill Proficiencies**        | Athletics, Survival               |
+| **Weapon Proficiencies**       | Choose 4 categories               |
+| **Starting Equipment**         | Padded Jacket (Hide), 2 Greataxes |
 
 ## Barbarian Features
 
@@ -27,18 +25,18 @@
 
 ## Barbarian Bonuses
 
-| Level | Accuracy Bonus | Damage Bonus | Defense Bonus | Magic Bonus | Skill Bonus |
-| ----- | :------------: | :----------: | :-----------: | :---------: | :---------: |
-| 1     |       +5       |      +4      |      +3       |     +1      |     +4      |
-| 2     |       +5       |      +4      |      +3       |     +2      |     +4      |
-| 3     |       +6       |      +4      |      +3       |     +2      |     +4      |
-| 4     |       +6       |      +4      |      +3       |     +2      |     +4      |
-| 5     |       +6       |      +5      |      +4       |     +3      |     +5      |
-| 6     |       +6       |      +5      |      +4       |     +3      |     +5      |
-| 7     |       +7       |      +5      |      +4       |     +3      |     +5      |
-| 8     |       +7       |      +5      |      +4       |     +3      |     +5      |
-| 9     |       +8       |      +6      |      +5       |     +4      |     +6      |
-| 10    |       +8       |      +6      |      +5       |     +4      |     +6      |
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +4   |   +3    |  +1   |  +4   |
+| 2     |    +5    |   +4   |   +3    |  +2   |  +4   |
+| 3     |    +6    |   +4   |   +3    |  +2   |  +4   |
+| 4     |    +6    |   +4   |   +3    |  +2   |  +4   |
+| 5     |    +6    |   +5   |   +4    |  +3   |  +5   |
+| 6     |    +6    |   +5   |   +4    |  +3   |  +5   |
+| 7     |    +7    |   +5   |   +4    |  +3   |  +5   |
+| 8     |    +7    |   +5   |   +4    |  +3   |  +5   |
+| 9     |    +8    |   +6   |   +5    |  +4   |  +6   |
+| 10    |    +8    |   +6   |   +5    |  +4   |  +6   |
 
 ## Level 1: Totem Warrior
 

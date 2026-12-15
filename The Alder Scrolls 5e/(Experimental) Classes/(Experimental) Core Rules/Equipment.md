@@ -103,7 +103,7 @@ The armor listings below summarize the protection you can purchase. The descript
 
 **Weight.** How much the armor weighs in pounds and thus how tiring it is to wear.
 
-**AC.** When you wear the armor, use the listed calculation to determine your AC
+**Base AC.** When you wear the armor, your AC is equal to the base AC listed plus the Defense Bonus granted to you by your class.
 
 **AC Bonus.** Shields give a bonus to AC while you wield them. You can gain the AC bonus from one shield at a time. You must be proficient with the shields weapon category to gain this bonus.
 
@@ -111,14 +111,22 @@ The armor listings below summarize the protection you can purchase. The descript
 
 **Price.** The item's cost.
 
-| Armor         | Athletics  | Weight |    AC    | Disadvantage                                                  |    Price |
-| ------------- | :--------: | :----: | :------: | :------------------------------------------------------------ | -------: |
-| Padded Jacket |     ——     |   5    | 8 + Def  | ——                                                            |    10 gp |
-| Breastplate   |     ——     |   10   | 10 + Def | Swim                                                          |    50 gp |
-| Scale Mail    | Proficient |   20   | 11 + Def | Swim, Acrobatics                                              |    30 gp |
-| Chain Mail    | Proficient |   40   | 12 + Def | Swim, Acrobatics, <br>Stealth                                 |    50 gp |
-| Half Plate    | Proficient |   60   | 13 + Def | Swim, Acrobatics, <br>Stealth, Perception                     |   500 gp |
-| Full Plate    | Expertise  |   80   | 14 + Def | Swim, Acrobatics, <br>Stealth, Perception, <br>Ranged Attacks | 1,500 gp |
+| Armor          | Athletics  | Weight | Base AC | Disadvantage |  Price |
+| -------------- | :--------: | :----: | :-----: | :----------- | -----: |
+| Unarmored      |     ——     |   ——   |    5    | None         |     —— |
+| Padded Jacket  |     ——     |   10   |    8    | Tier 1       |  10 gp |
+| Studded Jacket | Proficient |   20   |    9    | Tier 2       |  30 gp |
+| Chain Mail     | Proficient |   40   |   10    | Tier 3       |  50 gp |
+| Half Plate     | Proficient |   60   |   11    | Tier 4       | 300 gp |
+| Full Plate     | Expertise  |   80   |   12    | Tier 5       | 500 gp |
+
+| Armor          | Disadvantage Category | Affected Skills                       |
+| -------------- | --------------------- | ------------------------------------- |
+| Padded Jacket  | Tier 1                | Swim                                  |
+| Studded Jacket | Tier 2                | Swim, Acrobatics                      |
+| Chain Mail     | Tier 3                | Swim, Acrobatics, Stealth             |
+| Half Plate     | Tier 4                | Swim, Acrobatics, Stealth, Perception |
+| Full Plate     | Tier 5                | All skills at tier 4 + Ranged Attacks |
 
 | Shield        | Athletics  | Weight | AC Bonus | Price |
 | ------------- | :--------: | :----: | :------: | ----: |

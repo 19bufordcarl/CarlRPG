@@ -39,7 +39,7 @@ High ability scores are not critical to an effective character and there will pl
 
 ## Class
 
-Choose one of the available [Classes](../../Core%20Rules/Classes.md) that fits your desired character concept. If your class's primary ability is equal to your highest ability score, you start with 3 luck points.
+Choose one of the available [Classes](../../Core%20Rules/Classes.md) that fits your desired character concept. Your primary ability score(s) for your class must be at least a 13.
 
 ## Ancestry
 

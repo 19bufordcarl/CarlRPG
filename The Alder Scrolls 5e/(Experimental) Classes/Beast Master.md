@@ -6,34 +6,49 @@
 | ------------------------------ | ---------------------------------------------------- |
 | **Hit Points**                 | 1d6                                                  |
 | **Saving Throw Proficiencies** | Dexterity, Wisdom                                    |
-| **Skill Proficiencies**        | Choose 3 skills                                      |
+| **Skill Proficiencies**        | Animal Handling, Nature, Survival                    |
 | **Weapon Proficiencies**       | Choose 3 categories                                  |
 | **Starting Equipment**         | Padded Jacket, Cloak, 2 Handaxes, 2 Daggers, Longbow |
 
 ## Beast Master Features
 
-| Level | Proficiency | Class Features                     |
-| ----- | ----------- | ---------------------------------- |
-| 1     | +2          | Animal Companions, Beast Whisperer |
-| 2     | +2          | —                                  |
-| 3     | +2          | Ability Bonus                      |
-| 4     | +2          | —                                  |
-| 5     | +2          | Two Attacks, Warg                  |
-| 6     | +2          | —                                  |
-| 7     | +2          | Ability Bonus                      |
-| 8     | +2          | —                                  |
-| 9     | +3          | —                                  |
-| 10    | +3          | —                                  |
+| Level | Class Features                     |
+| ----- | ---------------------------------- |
+| 1     | Animal Companions, Beast Whisperer |
+| 2     | —                                  |
+| 3     | —                                  |
+| 4     | —                                  |
+| 5     | Two Attacks, Warg                  |
+| 6     | —                                  |
+| 7     | —                                  |
+| 8     | —                                  |
+| 9     | Hunter's Mark                      |
+| 10    | —                                  |
+
+## Beast Master Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +2    |  +2   |  +4   |
+| 2     |    +5    |   +3   |   +2    |  +3   |  +4   |
+| 3     |    +6    |   +3   |   +3    |  +3   |  +4   |
+| 4     |    +6    |   +3   |   +3    |  +4   |  +4   |
+| 5     |    +6    |   +4   |   +4    |  +4   |  +5   |
+| 6     |    +6    |   +4   |   +4    |  +4   |  +5   |
+| 7     |    +7    |   +4   |   +4    |  +4   |  +5   |
+| 8     |    +7    |   +4   |   +4    |  +5   |  +5   |
+| 9     |    +8    |   +5   |   +5    |  +5   |  +6   |
+| 10    |    +8    |   +5   |   +5    |  +5   |  +6   |
 
 ## Level 1: Animal Companions
 
 A Beast Master may attempt to forge a bond with an encountered animal. If the attempt succeeds, the animal becomes the Beast Master's loyal companion.
 
-**Establishing a connection.** The Beast Master must approach a single animal in a peaceful manner and make a DC 10 Wisdom (Animal Handling) check. On a success, the animal becomes the Beast Master's loyal companion.
+**Establishing a connection.** The Beast Master must approach a single animal in a peaceful manner and make a DC 10 Animal Handling check. On a success, the animal becomes the Beast Master's loyal companion.
 
 **Type of animals.** Both wild and domestic animals may be companions. Giant or magical animals may be companions at the DM's discretion.
 
-**Maximum companions.** A Beast Master may multiple companions, but the sum of the tiers of their companions may not exceed the Beast Master's Wisdom modifier. The Companion Combat Statistics table denotes the basic statistics of companions by tier. For example, a Beast Master
+**Maximum companions.** A Beast Master may have multiple companions, but the sum of the tiers of their companions may not exceed the Beast Master's Magic Bonus. The Companion Combat Statistics table denotes the basic statistics of companions by tier.
 
 ### Companion Combat Statistics
 
@@ -61,10 +76,6 @@ Animals understand the basic meaning of a Beast Master's words.
 
 Communication with animals is always commensurate to their Intelligence.
 
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
 ## Level 5: Two Attacks
 
 When you attack, you can make two weapon attacks.
@@ -73,6 +84,6 @@ When you attack, you can make two weapon attacks.
 
 Through practice of druidic magic, a Beast Master can close their own eyes to see through the eyes as well as the other senses of their animal companions, wherever they may be. This requires deep concentration.
 
-## Level 7: Ability Bonus
+## Level 9: Hunter's Mark
 
-You gain a +1 bonus to two different abilities of your choice.
+Whenever you deal damage to a creature, you can mark it for your beasts. The next time one of your beasts hits that creature with an attack, they may treat that hit as a critical hit. Once you use this feature, you cannot use it again until you finish a short rest.

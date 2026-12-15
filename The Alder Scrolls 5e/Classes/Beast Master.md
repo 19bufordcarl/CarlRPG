@@ -33,7 +33,7 @@ A Beast Master may attempt to forge a bond with an encountered animal. If the at
 
 **Type of animals.** Both wild and domestic animals may be companions. Giant or magical animals may be companions at the DM's discretion.
 
-**Maximum companions.** A Beast Master may multiple companions, but the sum of the tiers of their companions may not exceed the Beast Master's Wisdom modifier. The Companion Combat Statistics table denotes the basic statistics of companions by tier. For example, a Beast Master
+**Maximum companions.** A Beast Master may have multiple companions, but the sum of the tiers of their companions may not exceed the Beast Master's Wisdom modifier. The Companion Combat Statistics table denotes the basic statistics of companions by tier.
 
 ### Companion Combat Statistics
 

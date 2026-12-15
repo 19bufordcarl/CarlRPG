@@ -19,11 +19,11 @@
 | 2     | +2          | 2      | —                                                   |
 | 3     | +2          | 2      | Ability Bonus                                       |
 | 4     | +2          | 3      | —                                                   |
-| 5     | +2          | 3      | —                                                   |
+| 5     | +2          | 3      | Enhanced Charm                                      |
 | 6     | +2          | 4      | —                                                   |
 | 7     | +2          | 4      | Ability Bonus                                       |
 | 8     | +2          | 5      | —                                                   |
-| 9     | +3          | 5      | —                                                   |
+| 9     | +3          | 5      | Masterful Charm                                     |
 | 10    | +3          | 5      | —                                                   |
 
 ## Level 1: Bardic Influence

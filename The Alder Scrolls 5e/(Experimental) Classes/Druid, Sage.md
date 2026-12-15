@@ -12,18 +12,33 @@
 
 ## Druid Sage Features
 
-| Level | Proficiency | Class Features                           |
-| ----- | ----------- | ---------------------------------------- |
-| 1     | +2          | Spellcasting, Sage of Nature, Beast Bond |
-| 2     | +2          | —                                        |
-| 3     | +2          | Ability Bonus, Defender of Nature        |
-| 4     | +2          | —                                        |
-| 5     | +2          | —                                        |
-| 6     | +2          | —                                        |
-| 7     | +2          | Ability Bonus                            |
-| 8     | +2          | —                                        |
-| 9     | +3          | —                                        |
-| 10    | +3          | —                                        |
+| Level | Class Features                           |
+| ----- | ---------------------------------------- |
+| 1     | Spellcasting, Sage of Nature, Beast Bond |
+| 2     | —                                        |
+| 3     | Defender of Nature                       |
+| 4     | —                                        |
+| 5     | —                                        |
+| 6     | —                                        |
+| 7     | —                                        |
+| 8     | —                                        |
+| 9     | —                                        |
+| 10    | —                                        |
+
+## Druid Sage Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +2    |  +5   |  +4   |
+| 2     |    +5    |   +3   |   +2    |  +5   |  +4   |
+| 3     |    +6    |   +3   |   +3    |  +6   |  +4   |
+| 4     |    +6    |   +3   |   +3    |  +6   |  +4   |
+| 5     |    +6    |   +4   |   +3    |  +6   |  +5   |
+| 6     |    +6    |   +4   |   +3    |  +6   |  +5   |
+| 7     |    +7    |   +4   |   +4    |  +7   |  +5   |
+| 8     |    +7    |   +4   |   +4    |  +7   |  +5   |
+| 9     |    +8    |   +5   |   +4    |  +8   |  +6   |
+| 10    |    +8    |   +5   |   +4    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
@@ -58,7 +73,7 @@ Your druidic magic has taught you how to perform a ritual that will grant you th
 
 ## Level 3: Defender of Nature
 
-You add both your Wisdom and your Intelligence modifier to the damage you deal with any Druid cantrip.
+You add your Magic Bonus to the damage you deal with any Druid cantrip.
 
 ## Level 3: Ability Bonus
 

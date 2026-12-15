@@ -4,7 +4,7 @@
 | ------------------------------ | ----------------------------------------------- |
 | **Hit Points**                 | 1d8                                             |
 | **Saving Throw Proficiencies** | Strength, Constitution                          |
-| **Skill Proficiencies**        | Athletics + 1 skill                             |
+| **Skill Proficiencies**        | Athletics + choose 1 skill                      |
 | **Weapon Proficiencies**       | Choose 4 categories                             |
 | **Starting Equipment**         | Half Plate, Greatsword, Longsword, Large Shield |
 
