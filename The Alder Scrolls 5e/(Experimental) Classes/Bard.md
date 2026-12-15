@@ -70,7 +70,7 @@ The number of Bardic Inspiration dice you have is a maximum. When you gain dice 
 
 **Casting Charms.** As an action, you can attempt to cast a charm by making a Magic Bonus check against its DC.
 
-**Learning Charms.** You start with 2 charms known. You gain new charms as gain class levels as denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
+**Learning Charms.** You start with 2 charms known. You gain new charms at the Bard levels denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
 
 **Magical Mishaps.** If you ever roll a critical failure on your check to cast a charm, it backfires. The DM decides the nature of the backfire, but the standard backfire is that if the charm targets a foe, it targets an ally instead and vice versa.
 

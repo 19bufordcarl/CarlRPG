@@ -141,7 +141,7 @@ A cacophony of distracting sounds erupts from a point in range. Each creature in
 
 You send a bolt of scintillating, chromatic energy at a foe. Make a ranged attack against the target. On a hit, the target takes 1d8 radiant damage and you are invisible to it for 1d3 rounds.
 
-The damage increases to 2d8 radiant damage at class level 5 and 3d8 radiant damage at class level 9.
+The damage increases to 2d8 radiant damage at Illusionist level 5 and 3d8 radiant damage at Illusionist level 9.
 
 ---
 

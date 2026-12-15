@@ -1,7 +1,5 @@
 # Sorcerer
 
-## Core Sorcerer Traits
-
 | **Primary Ability**            | Wisdom                                 |
 | ------------------------------ | -------------------------------------- |
 | **Hit Points**                 | 1d6                                    |
@@ -20,8 +18,8 @@
 | 4     | 5    | —                            |
 | 5     | 6    | Empowered Element            |
 | 6     | 7    | —                            |
-| 7     | 8    |                              |
-| 8     | 9    | Elemental Resistance         |
+| 7     | 8    | Elemental Resistance         |
+| 8     | 9    | —                            |
 | 9     | 10   | —                            |
 | 10    | 12   | —                            |
 
@@ -33,12 +31,12 @@
 | 2     |    +3    |   +2   |   +2    |  +5   |  +4   |
 | 3     |    +3    |   +3   |   +2    |  +6   |  +4   |
 | 4     |    +3    |   +3   |   +2    |  +6   |  +4   |
-| 5     |    +4    |   +3   |   +3    |  +6   |  +5   |
-| 6     |    +4    |   +3   |   +3    |  +6   |  +5   |
+| 5     |    +4    |   +3   |   +2    |  +6   |  +5   |
+| 6     |    +4    |   +3   |   +2    |  +6   |  +5   |
 | 7     |    +4    |   +4   |   +3    |  +7   |  +5   |
 | 8     |    +4    |   +4   |   +3    |  +7   |  +5   |
-| 9     |    +5    |   +4   |   +4    |  +8   |  +6   |
-| 10    |    +5    |   +4   |   +4    |  +8   |  +6   |
+| 9     |    +5    |   +4   |   +3    |  +8   |  +6   |
+| 10    |    +5    |   +4   |   +3    |  +8   |  +6   |
 
 ## Level 1: Sorcery
 
@@ -90,7 +88,7 @@ You can choose to douse your hand on your turn without using an action.
 
 ### Level 1: Gout of Flame
 
-As an action, you can make a ranged attack against up to three targets within 30 feet. On a hit, this attack does 1d6 + your spellcasting modifier fire damage. The damage increases to 2d6 at level 9.
+As an action, you can make a ranged attack against up to three targets within 30 feet. On a hit, this attack does 1d6 + your Damage Bonus fire damage. The damage increases to 2d6 at level 9.
 
 You can expend mana points to increase the attacks' damage by 2d6 per point spent, and a target takes half damage on a miss. Spend these points before rolling your attacks.
 
@@ -100,7 +98,7 @@ Choose one of the features listed below.
 
 #### Level 5: Flaming Weapon (Choice 1)
 
-As an action, you can expend a mana point to cause a weapon you are wielding to become wreathed in flames. For the next 10 minutes, whenever you attack with the weapon it deals an additional 2d6 + your spellcasting modifier fire damage. The damage increases to 3d6 at level 9. On the turn that you take this action, you may also attack with the weapon once without using an action.
+As an action, you can expend a mana point to cause a weapon you are wielding to become wreathed in flames. For the next 10 minutes, whenever you attack with the weapon it deals an additional 2d6 + your Damage Bonus fire damage. The damage increases to 3d6 at level 9. On the turn that you take this action, you may also attack with the weapon once without using an action.
 
 #### Level 5: Cinder Cloud (Choice 2)
 
@@ -138,11 +136,11 @@ Whenever you deal cold damage to a creature, you can spend a mana point to force
 
 ### Level 1: Icy Touch
 
-As an action, you can touch a body of water and freeze a 5-foot cube of it. You can also touch a non-magical object, such as a door, and freeze it solid. Opening the door requires a Strength (Athletics) check as an action. The DC equals your spell save DC. You can unfreeze the target at any time without using an action.
+As an action, you can touch a body of water and freeze a 5-foot cube of it. You can also touch a non-magical object, such as a door, and freeze it solid. Opening the door requires a Strength check as an action. The DC equals your spell save DC. You can unfreeze the target at any time without using an action.
 
 ### Level 1: Ice Shard
 
-As an action, you can make a ranged attack against a target within 60 feet. On a hit, this attack does 1d8 + your spellcasting modifier cold damage and all other creatures within 5 feet of the target must make a Constitution saving throw, taking 1d8 cold damage on a failure. Both of these damage rolls increase to 2d8 at level 9.
+As an action, you can make a ranged attack against a target within 60 feet. On a hit, this attack does 1d8 + your Damage Bonus cold damage and all other creatures within 5 feet of the target must make a Constitution saving throw, taking 1d8 cold damage on a failure. Both of these damage rolls increase to 2d8 at level 9.
 
 You can expend mana points to increase both of the attacks' damage rolls by 1d8 per point spent, and a targets takes half damage on a miss or successful save. Spend these points before rolling your attacks.
 
@@ -200,13 +198,13 @@ When the effect ends, the target floats gently to the ground if it is still alof
 
 ### Level 1: Chain Lightning
 
-As an action, you can make a ranged attack against up to three targets within 60 feet. On a hit, this attack does 1d6 + your spellcasting modifier lightning damage. The damage increases to 2d6 at level 9.
+As an action, you can make a ranged attack against up to three targets within 60 feet. On a hit, this attack does 1d6 + your Damage Bonus lightning damage. The damage increases to 2d6 at level 9.
 
 You can expend mana points to increase the attacks' damage by 2d6 per point spent, and a target takes half damage on a miss. Spend these points before rolling your attacks.
 
 ### Level 5: Lightning Whip
 
-As an action, you can expend a mana point to make a melee attack against a creature within 30 feet using a conjured whip made of pure lightning. On a hit, this attack does 2d6 + your spellcasting modifier lightning damage and you can move the target 10 feet in any direction if they are size Medium or smaller.
+As an action, you can expend a mana point to make a melee attack against a creature within 30 feet using a conjured whip made of pure lightning. On a hit, this attack does 2d6 + your Damage Bonus lightning damage and you can move the target 10 feet in any direction if they are size Medium or smaller.
 
 At level 9, the damage increases to 4d6 and the whip can move Large targets.
 

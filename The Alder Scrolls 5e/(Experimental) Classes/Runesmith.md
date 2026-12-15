@@ -42,7 +42,7 @@
 
 Runesmiths learn to craft runes of power — secret, carved symbols imbued with magic. At 1st level, a Runesmith has knowledge of two runes of power, detailed at the end of this class description.
 
-**Learning new runes:** Upon gaining an level, a Runesmith can learn one new rune.
+**Learning new runes:** You learn a new rune each time you gain a level.
 
 **Carving runes:** A Runesmith must perform a special ritual to carve a rune into an object and imbue it with magic. Carving a rune of power can be done as an action with a DC 12 Magic Bonus check, or can be done over the course of 1 minute to guarantee a successful carve. Once carved, the rune glows with magical energy. When its power is expended, the rune dims, becoming a mere carved pattern.
 

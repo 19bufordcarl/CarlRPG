@@ -1,7 +1,5 @@
 # Witch
 
-## Core Witch Traits
-
 | **Primary Ability**            | Intelligence                          |
 | ------------------------------ | ------------------------------------- |
 | **Hit Points**                 | 1d4                                   |
@@ -12,34 +10,45 @@
 
 ## Witch Features
 
-| Level | Proficiency | Class Features |
-| ----- | ----------- | -------------- |
-| 1     | +2          | Witch Magic    |
-| 2     | +2          | —              |
-| 3     | +2          | Ability Bonus  |
-| 4     | +2          | —              |
-| 5     | +2          | —              |
-| 6     | +2          | —              |
-| 7     | +2          | Ability Bonus  |
-| 8     | +2          | —              |
-| 9     | +3          | Bestow Curse   |
-| 10    | +3          | —              |
+| Level | Rites | Class Features |
+| ----- | ----- | -------------- |
+| 1     | 3     | Witch Rites    |
+| 2     | 3     | —              |
+| 3     | 4     | —              |
+| 4     | 4     | —              |
+| 5     | 4     | —              |
+| 6     | 4     | —              |
+| 7     | 5     | —              |
+| 8     | 5     | —              |
+| 9     | 5     | Bestow Curse   |
+| 10    | 5     | —              |
 
-## Level 1: Witch Magic
+## Witch Bonuses
 
-As a witch, you can learn different types of ancient and eldritch magic called rites. These are a specific type of spell that do not have levels. Intelligence is your casting ability for your rites. You can cast a rite as an action unless it specifies a longer casting time.
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +4    |   +2   |   +2    |  +5   |  +4   |
+| 2     |    +4    |   +2   |   +2    |  +5   |  +4   |
+| 3     |    +4    |   +2   |   +2    |  +6   |  +4   |
+| 4     |    +4    |   +2   |   +2    |  +6   |  +4   |
+| 5     |    +5    |   +3   |   +2    |  +6   |  +5   |
+| 6     |    +5    |   +3   |   +2    |  +6   |  +5   |
+| 7     |    +5    |   +3   |   +3    |  +7   |  +5   |
+| 8     |    +5    |   +3   |   +3    |  +7   |  +5   |
+| 9     |    +6    |   +3   |   +3    |  +8   |  +6   |
+| 10    |    +6    |   +3   |   +3    |  +8   |  +6   |
+
+## Level 1: Witch Rites
+
+**Rites.** As a Witch, you can learn different types of ancient and eldritch magic called rites. These are a specific type of spell that do not use slots or levels.
+
+**Saving Throws.** The saving throw DC of your Witch features is 8 + your Magic Bonus.
+
+**Casting Rites.** As an action, you can cast a rite unless it specifies a longer casting time.
+
+**Learning Rites.** You start with 3 rites known. You gain new rites at the Witch levels denoted in the Witch Features table. You can change the rites you know with different rites whenever you finish a period of extended downtime.
 
 **Hexes** are bound to a creature's soul. **Enchantments** are bound to an object. **Runes** are bound to a location. **Divinations** are unbound, derived from the stars and the realms beyond.
-
-You can learn a number of rites equal to your Intelligence. You can change the rites you know with different rites whenever you finish a period of extended downtime.
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 9: Bestow Curse
 
@@ -57,7 +66,7 @@ You receive an omen from mystical forces about the results of a course of action
 
 **Rite: Enchantment**
 
-You touch a bottle of water, blessing it with purifying magic. When a creature drinks the water, they regain 2d8 + your spellcasting bonus hit points. At level 7 this becomes 3d8 hit points.
+You touch a bottle of water, blessing it with purifying magic. When a creature drinks the water, they regain 2d6 + your Magic Bonus hit points. At level 7 this becomes 3d6 hit points.
 
 If a creature drinks water blessed in this way multiple times within 8 hours, they take one death saving throw failure for each use after the first.
 
@@ -103,11 +112,19 @@ Choose a creature you can see within 60 feet. They must make a Wisdom saving thr
 
 A creature can repeat the saving throw if they see you unconscious. If they are not a humanoid, they may repeat the saving throw at the end of their turn.
 
+## Inflict Wounds
+
+**Rite: Hex**
+
+A creature you touch makes a Constitution saving throw, taking 2d8 Necrotic damage on a failed save or half damage on a successful one.
+
+The damage increases to 3d8 Necrotic damage at Witch level 5 and 4d8 Necrotic damage at Witch level 9.
+
 ## Spirit Circle
 
 **Rite: Rune**
 
-You can take 1 minute to prepare a 10-foot-radius circle on the ground of eldritch magic. Within this circle, only creatures that you designate when you cast this spell may enter it. If another creature wishes to enter, you may deal 2d12 necrotic damage per witch level to them at will. You can choose to deal this damage once per turn (not just your turn).
+You can take 1 minute to prepare a 10-foot-radius circle on the ground of eldritch magic. Within this circle, only creatures that you designate when you cast this spell may enter it. If another creature wishes to enter, you may deal 2d12 necrotic damage per Witch level to them at will. You can choose to deal this damage once per turn (not just your turn).
 
 While within this circle, you cannot be charmed, frightened, or possessed by creatures outside the circle.
 

@@ -12,22 +12,37 @@
 
 ## Wizard Features
 
-| Level | Proficiency | Class Features |
-| ----- | ----------- | -------------- |
-| 1     | +2          | Spellcasting   |
-| 2     | +2          | —              |
-| 3     | +2          | Ability Bonus  |
-| 4     | +2          | —              |
-| 5     | +2          | —              |
-| 6     | +2          | —              |
-| 7     | +2          | Ability Bonus  |
-| 8     | +2          | —              |
-| 9     | +3          | —              |
-| 10    | +3          | —              |
+| Level | Class Features |
+| ----- | -------------- |
+| 1     | Spellcasting   |
+| 2     | —              |
+| 3     | —              |
+| 4     | —              |
+| 5     | —              |
+| 6     | —              |
+| 7     | —              |
+| 8     | —              |
+| 9     | —              |
+| 10    | —              |
+
+## Wizard Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +3    |   +2   |   +2    |  +5   |  +4   |
+| 2     |    +3    |   +2   |   +2    |  +5   |  +4   |
+| 3     |    +3    |   +2   |   +2    |  +6   |  +4   |
+| 4     |    +3    |   +2   |   +2    |  +6   |  +4   |
+| 5     |    +4    |   +2   |   +2    |  +6   |  +5   |
+| 6     |    +4    |   +2   |   +2    |  +6   |  +5   |
+| 7     |    +4    |   +3   |   +3    |  +7   |  +5   |
+| 8     |    +4    |   +3   |   +3    |  +7   |  +5   |
+| 9     |    +5    |   +3   |   +3    |  +8   |  +6   |
+| 10    |    +5    |   +3   |   +3    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Wizard spell list. Intelligence is your casting ability. You know two cantrips.
+You can cast spells from the Wizard spell list using your Magic Bonus. You know two cantrips.
 
 You have a spellbook that contains all your known spells. You start with three level 1 spells. You add another spell to your book each time you gain a level.
 
@@ -47,14 +62,6 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 | 8     | 4   | 3   | –   |
 | 9     | 4   | 3   | 2   |
 | 10    | 4   | 3   | 2   |
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Wizard Spells
 
@@ -214,7 +221,7 @@ You make yourself, including your belongings, look different. You can seem 1 foo
 
 The changes wrought by this spell fail to hold up to physical inspection.
 
-An observer can notice this is an illusion with a successful Intelligence (Investigation) check against your spell save DC.
+An observer can notice this is an illusion with a successful Investigation check against your spell save DC.
 
 ---
 
@@ -224,7 +231,7 @@ An observer can notice this is an illusion with a successful Intelligence (Inves
 
 **Range:** 120 feet
 
-Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell's level). On a successful check, the spell ends.
+Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make a check using your Magic Bonus (DC 15 plus that spell's level). On a successful check, the spell ends.
 
 ---
 
@@ -272,7 +279,7 @@ A bright streak flashes from you to a point you choose within range and then blo
 
 You hurl a mote of fire at a target within range. Make a ranged attack against the target. On a hit, the target takes 1d10 fire damage.
 
-The damage increases to 2d10 fire damage at level 5 and 3d10 fire damage at level 9.
+The damage increases to 2d10 fire damage at Wizard level 5 and 3d10 fire damage at Wizard level 9.
 
 ---
 
@@ -376,7 +383,9 @@ You can make ranged spell attacks against up to three targets. The damage is 6d1
 
 **Duration:** 8 hours
 
-You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Wisdom modifier. The spell ends if you cast it again.
+You touch a creature. Until the spell ends, the target has an AC of 13 if its AC is lower than that. The spell ends if you cast it again.
+
+If you cast this spell with a level 2 slot, the AC is 14, and with a level 3 slot the AC is 15.
 
 ---
 
@@ -420,7 +429,7 @@ The damage increases to 2d4 + 2 force damage if you use a level 2 slot and 3d4 +
 
 You create a sound or an image of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again.
 
-A creature can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC.
+A creature can determine that it is an illusion with a successful Investigation check against your spell save DC.
 
 **Sound.** If you create a sound, its volume can range from a whisper to a scream that can last up to the spell's duration.
 
@@ -474,7 +483,7 @@ You create a minor magical effect within range. You can light a torch, create a 
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 20 feet until after its next turn.
 
-The damage increases to 2d8 cold damage at level 5 and 3d8 cold damage at level 9.
+The damage increases to 2d8 cold damage at Wizard level 5 and 3d8 cold damage at Wizard level 9.
 
 ---
 

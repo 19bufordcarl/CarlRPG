@@ -145,7 +145,7 @@ You bless up to three creatures within range. A blessed creature adds 1d4 to the
 
 You send a bolt of scintillating, chromatic energy at a foe. Make a ranged attack against the target. On a hit, the target takes 1d8 radiant damage and you are invisible to it for 1d3 rounds.
 
-The damage increases to 2d8 radiant damage at class level 5 and 3d8 radiant damage at class level 9.
+The damage increases to 2d8 radiant damage at Mystic level 5 and 3d8 radiant damage at Mystic level 9.
 
 ---
 
@@ -251,7 +251,7 @@ You touch a creature. If that creature died within the last minute, it returns t
 
 Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage.
 
-The damage increases to 2d8 radiant damage at class level 5 and 3d8 radiant damage at class level 9.
+The damage increases to 2d8 radiant damage at Mystic level 5 and 3d8 radiant damage at Mystic level 9.
 
 ---
 
@@ -327,4 +327,4 @@ You manifest a minor wonder within range. You can create minor illusions, alter 
 
 Guided by a flash of magical insight, you make one attack with a weapon. If the attack deals damage, it can be Radiant damage or the weapon's normal damage type, your choice.
 
-You deal an additional 1d6 radiant damage with this attack at class level 5 and 2d6 radiant damage at class level 9.
+You deal an additional 1d6 radiant damage with this attack at Mystic level 5 and 2d6 radiant damage at Mystic level 9.

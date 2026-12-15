@@ -227,7 +227,7 @@ Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied 
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 20 feet until after its next turn.
 
-The damage increases to 2d8 cold damage at class level 5 and 3d8 cold damage at class level 9.
+The damage increases to 2d8 cold damage at Mystic level 5 and 3d8 cold damage at Mystic level 9.
 
 ---
 
@@ -263,7 +263,7 @@ No sound can be created within or pass through a 20-foot-radius sphere centered 
 
 You send a bolt of scintillating lightning energy at a foe. Make a ranged attack against the target. On a hit, the target takes 1d6 lightning damage and falls prone.
 
-The damage increases to 2d6 lightning damage at class level 5 and 3d6 lightning damage at class level 9.
+The damage increases to 2d6 lightning damage at Mystic level 5 and 3d6 lightning damage at Mystic level 9.
 
 ---
 

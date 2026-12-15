@@ -419,7 +419,7 @@ You create a minor magical effect within range. You can light a torch, create a 
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 20 feet until after its next turn.
 
-The damage increases to 2d8 cold damage at class level 5 and 3d8 cold damage at class level 9.
+The damage increases to 2d8 cold damage at Mystic level 5 and 3d8 cold damage at Mystic level 9.
 
 ---
 
@@ -451,7 +451,7 @@ You touch a creature. If that creature died within the last minute, it returns t
 
 Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage.
 
-The damage increases to 2d8 radiant damage at class level 5 and 3d8 radiant damage at class level 9.
+The damage increases to 2d8 radiant damage at Mystic level 5 and 3d8 radiant damage at Mystic level 9.
 
 ---
 
