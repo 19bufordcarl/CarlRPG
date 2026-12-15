@@ -15,16 +15,15 @@ Some goods and services are rare, and the player characters cannot expect to fin
 
 ## Armor
 
-| Armor         | Supply   |    Price |
-| ------------- | -------- | -------: |
-| Padded Jacket | Common   |    10 gp |
-| Breastplate   | Uncommon |    50 gp |
-| Scale Mail    | Uncommon |    30 gp |
-| Chain Mail    | Uncommon |    50 gp |
-| Half Plate    | Rare     |   500 gp |
-| Full Plate    | Rare     | 1,500 gp |
-| Shield, Small | Common   |     5 gp |
-| Shield, Large | Common   |    10 gp |
+| Armor          | Supply   |  Price |
+| -------------- | -------- | -----: |
+| Padded Jacket  | Common   |  10 gp |
+| Studded Jacket | Uncommon |  30 gp |
+| Chain Mail     | Uncommon |  50 gp |
+| Half Plate     | Rare     | 100 gp |
+| Full Plate     | Rare     | 200 gp |
+| Shield, Small  | Common   |   5 gp |
+| Shield, Large  | Common   |  10 gp |
 
 ## Weapons
 
@@ -214,14 +213,14 @@ Some goods and services are rare, and the player characters cannot expect to fin
 
 ## Animals
 
-| Animal                | Supply   | Cost     |
-| --------------------- | -------- | -------- |
-| Chicken               | Common   | 4 sp     |
-| Combat Trained Horse  | Rare     | 400 gp   |
-| Cow                   | Uncommon | 10 gp    |
-| Donkey                | Common   | 12 gp    |
-| Guard Dog             | Common   | 15 gp    |
-| Homing Pigeon in Cage | Uncommon | 2 gp     |
-| Pig                   | Common   | 2 gp     |
-| Riding Horse          | Uncommon | 60 gp    |
-| Sheep                 | Common   | 3 gp     |
+| Animal                | Supply   | Cost   |
+| --------------------- | -------- | ------ |
+| Chicken               | Common   | 4 sp   |
+| Combat Trained Horse  | Rare     | 100 gp |
+| Cow                   | Uncommon | 10 gp  |
+| Donkey                | Common   | 12 gp  |
+| Guard Dog             | Common   | 15 gp  |
+| Homing Pigeon in Cage | Uncommon | 2 gp   |
+| Pig                   | Common   | 2 gp   |
+| Riding Horse          | Uncommon | 60 gp  |
+| Sheep                 | Common   | 3 gp   |

@@ -114,14 +114,22 @@ The armor listings below summarize the protection you can purchase. The descript
 
 **Price.** The item's cost.
 
-| Armor         | Strength | Weight |        AC        | Disadvantage                                                  |    Price |
-| ------------- | :------: | :----: | :--------------: | :------------------------------------------------------------ | -------: |
-| Padded Jacket |    ——    |   5    |     8 + Dex      | ——                                                            |    10 gp |
-| Breastplate   |    0     |   10   |     10 + Dex     | Swim                                                          |    50 gp |
-| Scale Mail    |    1     |   20   | 12 + Dex (Max 2) | Swim, Acrobatics                                              |    30 gp |
-| Chain Mail    |    2     |   40   | 13 + Dex (Max 2) | Swim, Acrobatics, <br>Stealth                                 |    50 gp |
-| Half Plate    |    3     |   60   |        15        | Swim, Acrobatics, <br>Stealth, Perception                     |   500 gp |
-| Full Plate    |    4     |   80   |        16        | Swim, Acrobatics, <br>Stealth, Perception, <br>Ranged Attacks | 1,500 gp |
+| Armor          | Strength | Weight |        AC        | Disadvantage |  Price |
+| -------------- | :------: | :----: | :--------------: | :----------- | -----: |
+| Unarmored      |    ——    |   ——   |     5 + Dex      | None         |     —— |
+| Padded Jacket  |    ——    |   10   |     8 + Dex      | Tier 1       |  10 gp |
+| Studded Jacket |    0     |   20   | 11 + Dex (Max 2) | Tier 2       |  30 gp |
+| Chain Mail     |    1     |   40   | 12 + Dex (Max 2) | Tier 3       |  50 gp |
+| Half Plate     |    2     |   60   |        14        | Tier 4       | 100 gp |
+| Full Plate     |    3     |   80   |        15        | Tier 5       | 200 gp |
+
+| Armor          | Disadvantage Category | Affected Skills                       |
+| -------------- | --------------------- | ------------------------------------- |
+| Padded Jacket  | Tier 1                | Swim                                  |
+| Studded Jacket | Tier 2                | Swim, Acrobatics                      |
+| Chain Mail     | Tier 3                | Swim, Acrobatics, Stealth             |
+| Half Plate     | Tier 4                | Swim, Acrobatics, Stealth, Perception |
+| Full Plate     | Tier 5                | All skills at tier 4 + Ranged Attacks |
 
 | Shield        | Strength | Weight | AC Bonus | Price |
 | ------------- | :------: | :----: | :------: | ----: |

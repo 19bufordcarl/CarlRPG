@@ -6,7 +6,7 @@
 | ------------------------------ | ------------------------------------------ |
 | **Hit Points**                 | 1d4                                        |
 | **Saving Throw Proficiencies** | Intelligence, Wisdom                       |
-| **Skill Proficiencies**        | Choose 2 skills                            |
+| **Skill Proficiencies**        | Animal Handling, Medicine, Nature          |
 | **Weapon Proficiencies**       | Choose 1 category                          |
 | **Starting Equipment**         | Padded Jacket, Robe, Staff, Thorny Circlet |
 
@@ -29,20 +29,20 @@
 
 | Level | Accuracy | Damage | Defense | Magic | Skill |
 | ----- | :------: | :----: | :-----: | :---: | :---: |
-| 1     |    +5    |   +3   |   +2    |  +5   |  +4   |
-| 2     |    +5    |   +3   |   +2    |  +5   |  +4   |
-| 3     |    +6    |   +3   |   +3    |  +6   |  +4   |
-| 4     |    +6    |   +3   |   +3    |  +6   |  +4   |
-| 5     |    +6    |   +4   |   +3    |  +6   |  +5   |
-| 6     |    +6    |   +4   |   +3    |  +6   |  +5   |
-| 7     |    +7    |   +4   |   +4    |  +7   |  +5   |
-| 8     |    +7    |   +4   |   +4    |  +7   |  +5   |
-| 9     |    +8    |   +5   |   +4    |  +8   |  +6   |
-| 10    |    +8    |   +5   |   +4    |  +8   |  +6   |
+| 1     |    +3    |   +1   |   +1    |  +5   |  +4   |
+| 2     |    +3    |   +1   |   +1    |  +5   |  +4   |
+| 3     |    +3    |   +1   |   +2    |  +6   |  +4   |
+| 4     |    +3    |   +1   |   +2    |  +6   |  +4   |
+| 5     |    +4    |   +2   |   +2    |  +6   |  +5   |
+| 6     |    +4    |   +2   |   +2    |  +6   |  +5   |
+| 7     |    +4    |   +2   |   +3    |  +7   |  +5   |
+| 8     |    +4    |   +2   |   +3    |  +7   |  +5   |
+| 9     |    +5    |   +3   |   +3    |  +8   |  +6   |
+| 10    |    +5    |   +3   |   +3    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Druid Sage spell list. Intelligence is your casting ability. You know two cantrips.
+You can cast spells from the Druid Sage spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -65,7 +65,7 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 ## Level 1: Sage of Nature
 
-As a Druid Sage, you know a variety of secret rites and rituals to help mortals coexist with the natural world. You gain proficiency with the nature skill, you gain expertise if you are already proficient with that skill. You also gain the druidcraft cantrip.
+As a Druid Sage, you know a variety of secret rites and rituals to help mortals coexist with the natural world. You gain the druidcraft cantrip.
 
 ## Level 1: Beast Bond
 
@@ -74,14 +74,6 @@ Your druidic magic has taught you how to perform a ritual that will grant you th
 ## Level 3: Defender of Nature
 
 You add your Magic Bonus to the damage you deal with any Druid cantrip.
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Druid Sage Spells
 
@@ -331,7 +323,7 @@ Choose a living creature within range that has 0 hit points. It regains 1 hit po
 
 The ground in a 20-foot radius centered on a point within range twists and sprouts hard spikes and thorns. The area becomes difficult terrain for the duration. When a creature moves into or within the area, it takes 2d4 piercing damage for every 5 feet it travels.
 
-The transformation of the ground is camouflaged to look natural. Any creature that can't see the area at the time the spell is cast must make a Wisdom (Perception) check against your spell save DC to recognize the terrain as hazardous before entering it.
+The transformation of the ground is camouflaged to look natural. Any creature that can't see the area at the time the spell is cast must make a Perception check against your spell save DC to recognize the terrain as hazardous before entering it.
 
 ---
 

@@ -12,22 +12,37 @@
 
 ## Druid Shifter Features
 
-| Level | Proficiency | Class Features         |
-| ----- | ----------- | ---------------------- |
-| 1     | +2          | Wild Shape, Beast Bond |
-| 2     | +2          | —                      |
-| 3     | +2          | Ability Bonus          |
-| 4     | +2          | —                      |
-| 5     | +2          | —                      |
-| 6     | +2          | —                      |
-| 7     | +2          | Ability Bonus          |
-| 8     | +2          | —                      |
-| 9     | +3          | —                      |
-| 10    | +3          | —                      |
+| Level | Class Features                       |
+| ----- | ------------------------------------ |
+| 1     | Spellcasting, Wild Shape, Beast Bond |
+| 2     | —                                    |
+| 3     | —                                    |
+| 4     | —                                    |
+| 5     | —                                    |
+| 6     | —                                    |
+| 7     | —                                    |
+| 8     | —                                    |
+| 9     | —                                    |
+| 10    | —                                    |
+
+## Druid Shifter Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +3    |   +1   |   +1    |  +5   |  +4   |
+| 2     |    +3    |   +1   |   +1    |  +5   |  +4   |
+| 3     |    +3    |   +1   |   +2    |  +6   |  +4   |
+| 4     |    +3    |   +1   |   +2    |  +6   |  +4   |
+| 5     |    +4    |   +2   |   +2    |  +6   |  +5   |
+| 6     |    +4    |   +2   |   +2    |  +6   |  +5   |
+| 7     |    +4    |   +2   |   +3    |  +7   |  +5   |
+| 8     |    +4    |   +2   |   +3    |  +7   |  +5   |
+| 9     |    +5    |   +3   |   +3    |  +8   |  +6   |
+| 10    |    +5    |   +3   |   +3    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Druid Shifter spell list. Wisdom is your casting ability. You know two cantrips.
+You can cast spells from the Druid Shifter spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -50,23 +65,15 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 ## Level 1: Wild Shape
 
-As an action, you can transform into a beast you have seen. While transformed, you use the beast's AC, hit points, and Speed, but retain your Intelligence, Wisdom, and Charisma, and your spellcasting ability. If you are reduced to 0 HP while in your beast form, you return to your human form with your prior HP, taking any excess damage. You also take a death saving throw failure. You can't cast spells while transformed.
+As an action, you can transform into a beast you have seen. While transformed, you use the beast's listed statistics. For any statistics not listed, you retain your normal stat. If you are reduced to 0 hit points while in your beast form, you return to your human form with the number of hit points you had prior to transforming. You then take any excess damage dealt by the attack that reduced you to 0 hit points. You can't cast spells while transformed.
 
-You can remain transformed for up to 1 hour, and you can transform back as an action. Once you use this feature, you can't use it again until you finish a short rest.
+You can remain transformed as long as you desire, and you can transform back as an action. Once you use this feature, you can't use it again until you finish a short rest.
 
 Several beast forms are detailed at the bottom of the class description. A form requires the Druid Shifter be a certain level to transform into them. When you transform, any non-metal items you are wearing or carrying can meld into your new form, while metallic items drop to the ground.
 
 ## Level 1: Beast Bond
 
 Your druidic magic has taught you how to perform a ritual that will grant you the ability to speak with animals. You must perform a ritual that takes 1 minute in order to activate this ability, which then lasts for 1 hour.
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Wild Shape Forms
 
@@ -80,29 +87,29 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Wolf
 
-> ***Level 1 Form***
+>***Level 1 Form***
 
-|     Stat     | Value  |
-| :----------: | :----: |
-|      HP      |   11   |
-|      AC      |   12   |
-|    Speed     | 40 ft. |
-|     Size     | Medium |
-|   Strength   |   +2   |
-|  Dexterity   |   +2   |
-| Constitution |   +1   |
+|     Stat     |  Value  |
+| :----------: | :-----: |
+|      HP      |   11    |
+|      AC      |   12    |
+|    Speed     | 40 ft.  |
+|     Size     | Medium  |
+|   Strength   | 14 (+2) |
+|  Dexterity   | 14 (+2) |
+| Constitution | 12 (+1) |
 
 **Prowling Hunter.** You have advantage on Perception and Stealth checks.
 
 **Perfect Senses.** As an action on your turn, you can hone your senses. For the next minute, you can see invisible objects and creatures and detect hidden creatures that are within 30 feet of you. This benefit applies only while in this form.
 
-**Bite.** Your bite does 1d8 piercing damage.
+**Bite.** Your bite does 1d8 + 2 piercing damage.
 
 ---
 
 ### Rat
 
-> ***Level 1 Form***
+>***Level 1 Form***
 
 |     Stat     |        Value         |
 | :----------: | :------------------: |
@@ -122,7 +129,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Fish
 
-> ***Level 2 Form***
+>***Level 2 Form***
 
 |     Stat     |       Value        |
 | :----------: | :----------------: |
@@ -142,7 +149,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Bird
 
-> ***Level 4 Form***
+>***Level 4 Form***
 
 |     Stat     |       Value        |
 | :----------: | :----------------: |
@@ -160,7 +167,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Bear
 
-> ***Level 8 Form***
+>***Level 8 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
@@ -184,7 +191,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Sabre Tooth Tiger
 
-> ***Level 10 Form***
+>***Level 10 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |

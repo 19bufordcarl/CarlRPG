@@ -117,8 +117,8 @@ The armor listings below summarize the protection you can purchase. The descript
 | Padded Jacket  |     ——     |   10   |    8    | Tier 1       |  10 gp |
 | Studded Jacket | Proficient |   20   |    9    | Tier 2       |  30 gp |
 | Chain Mail     | Proficient |   40   |   10    | Tier 3       |  50 gp |
-| Half Plate     | Proficient |   60   |   11    | Tier 4       | 300 gp |
-| Full Plate     | Expertise  |   80   |   12    | Tier 5       | 500 gp |
+| Half Plate     | Proficient |   60   |   11    | Tier 4       | 100 gp |
+| Full Plate     | Expertise  |   80   |   12    | Tier 5       | 200 gp |
 
 | Armor          | Disadvantage Category | Affected Skills                       |
 | -------------- | --------------------- | ------------------------------------- |

@@ -50,7 +50,7 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 ## Level 1: Wild Shape
 
-As an action, you can transform into a beast you have seen. While transformed, you use the beast's AC, hit points, and Speed, but retain your Intelligence, Wisdom, and Charisma, and your spellcasting ability. If you are reduced to 0 HP while in your beast form, you return to your human form with your prior HP, taking any excess damage. You also take a death saving throw failure. You can't cast spells while transformed.
+As an action, you can transform into a beast you have seen. While transformed, you use the beast's listed statistics. For any statistics not listed, you retain your normal stat. If you are reduced to 0 hit points while in your beast form, you return to your human form with the number of hit points you had prior to transforming. You then take any excess damage dealt by the attack that reduced you to 0 hit points. You can't cast spells while transformed.
 
 You can remain transformed for up to 1 hour, and you can transform back as an action. Once you use this feature, you can't use it again until you finish a short rest.
 
@@ -80,7 +80,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Wolf
 
-> ***Level 1 Form***
+>***Level 1 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
@@ -102,7 +102,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Rat
 
-> ***Level 1 Form***
+>***Level 1 Form***
 
 |     Stat     |        Value         |
 | :----------: | :------------------: |
@@ -122,7 +122,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Fish
 
-> ***Level 2 Form***
+>***Level 2 Form***
 
 |     Stat     |       Value        |
 | :----------: | :----------------: |
@@ -142,7 +142,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Bird
 
-> ***Level 4 Form***
+>***Level 4 Form***
 
 |     Stat     |       Value        |
 | :----------: | :----------------: |
@@ -160,7 +160,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Bear
 
-> ***Level 8 Form***
+>***Level 8 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
@@ -184,7 +184,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Sabre Tooth Tiger
 
-> ***Level 10 Form***
+>***Level 10 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
