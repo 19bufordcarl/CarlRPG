@@ -64,13 +64,13 @@ The number of Bardic Inspiration dice you have is a maximum. When you gain dice 
 
 ## Level 1: Bardic Charms
 
-**Charms.** You pick up a strange mix of magic from your travels and studies called charms. These are a specific type of spell that do not have levels.
+**Charms.** You pick up a strange mix of magic from your travels and studies called charms. These are a specific type of spell that do not use slots or levels.
 
 **Saving Throws.** The saving throw DC of your Bard features is 8 + your Magic Bonus.
 
 **Casting Charms.** As an action, you can attempt to cast a charm by making a Magic Bonus check against its DC.
 
-**Learning Charms.** You start with 2 charms known. You gain new charms as you level up as denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
+**Learning Charms.** You start with 2 charms known. You gain new charms as gain class levels as denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
 
 **Magical Mishaps.** If you ever roll a critical failure on your check to cast a charm, it backfires. The DM decides the nature of the backfire, but the standard backfire is that if the charm targets a foe, it targets an ally instead and vice versa.
 

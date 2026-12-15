@@ -1,12 +1,10 @@
 # Druid Shifter
 
-## Core Druid Shifter Traits
-
 | **Primary Ability**            | Wisdom                                     |
 | ------------------------------ | ------------------------------------------ |
 | **Hit Points**                 | 1d6                                        |
 | **Saving Throw Proficiencies** | Intelligence, Wisdom                       |
-| **Skill Proficiencies**        | Choose 2 skills                            |
+| **Skill Proficiencies**        | Animal Handling, Nature, Survival          |
 | **Weapon Proficiencies**       | Choose 1 category                          |
 | **Starting Equipment**         | Padded Jacket, Robe, Staff, Thorny Circlet |
 
@@ -105,7 +103,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 **Bite.** Your bite does 1d8 + your Damage Bonus piercing damage.
 
-**Multiattack.** At level 5, you can attack with your bite twice.
+**Multiattack.** At class level 5, you can attack with your bite twice.
 
 ---
 
@@ -187,7 +185,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 **Claws.** Your claws do 1d8 + your Damage Bonus slashing damage.
 
-**Multiattack.** As an attack action, you can attack with your bite and your claws. At level 9, you can bite once and attack with your claws twice.
+**Multiattack.** As an attack action, you can attack with your bite and your claws. At class level 9, you can bite once and attack with your claws twice.
 
 ---
 
@@ -374,7 +372,7 @@ This spell repairs a single break or tear in an object you touch. If the break o
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 20 feet until after its next turn.
 
-The damage increases to 2d8 cold damage at level 5 and 3d8 cold damage at level 9.
+The damage increases to 2d8 cold damage at class level 5 and 3d8 cold damage at class level 9.
 
 ---
 
@@ -430,7 +428,7 @@ The transformation of the ground is camouflaged to look natural. Any creature th
 
 A vine or whip you are holding becomes covered in magical vines and thorns and grows to 30 feet in length. Make a melee spell attack against a target within range. If the attack hits, the creature takes 1d6 piercing damage, and if the creature is Large or smaller, you pull the creature up to 10 feet closer to you.
 
-The damage increases to 2d6 at level 5 and 3d6 at level 9.
+The damage increases to 2d6 at class level 5 and 3d6 at class level 9.
 
 ---
 

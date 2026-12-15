@@ -12,26 +12,41 @@
 
 ## Necromancer Features
 
-| Level | Proficiency | Rituals | Tools | Class Features                        |
-| ----- | ----------- | ------- | ----- | ------------------------------------- |
-| 1     | +2          | 1       | 2     | Apprentice of Undeath, Tools of Death |
-| 2     | +2          | 1       | 2     | —                                     |
-| 3     | +2          | 1       | 2     | Ability Bonus                         |
-| 4     | +2          | 2       | 2     | —                                     |
-| 5     | +2          | 2       | 3     | Death's Harvest                       |
-| 6     | +2          | 2       | 3     | —                                     |
-| 7     | +2          | 3       | 3     | Ability Bonus                         |
-| 8     | +2          | 3       | 3     | —                                     |
-| 9     | +3          | 3       | 3     | —                                     |
-| 10    | +3          | 3       | 3     | Endless Undeath                       |
+| Level | Rituals | Tools | Class Features                        |
+| ----- | ------- | ----- | ------------------------------------- |
+| 1     | 1       | 2     | Apprentice of Undeath, Tools of Death |
+| 2     | 1       | 2     | —                                     |
+| 3     | 1       | 2     | —                                     |
+| 4     | 2       | 2     | —                                     |
+| 5     | 2       | 3     | Death's Harvest                       |
+| 6     | 2       | 3     | —                                     |
+| 7     | 3       | 3     | —                                     |
+| 8     | 3       | 3     | —                                     |
+| 9     | 3       | 3     | —                                     |
+| 10    | 3       | 3     | Endless Undeath                       |
+
+## Necromancer Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +2    |  +5   |  +4   |
+| 2     |    +5    |   +3   |   +2    |  +5   |  +4   |
+| 3     |    +5    |   +3   |   +3    |  +6   |  +4   |
+| 4     |    +6    |   +4   |   +3    |  +6   |  +4   |
+| 5     |    +6    |   +4   |   +3    |  +6   |  +5   |
+| 6     |    +6    |   +4   |   +3    |  +6   |  +5   |
+| 7     |    +6    |   +4   |   +4    |  +7   |  +5   |
+| 8     |    +7    |   +5   |   +4    |  +7   |  +5   |
+| 9     |    +8    |   +5   |   +4    |  +8   |  +6   |
+| 10    |    +8    |   +5   |   +4    |  +8   |  +6   |
 
 ## Level 1: Apprentice of Undeath
 
 You have learned to breach the barrier between life and death, commanding the dead to serve you. You gain one ritual of your choice from the list at the end of this class.
 
-**Saving Throws.** The saving throw DC of your necromancer features is 8 + your Intelligence modifier + your proficiency bonus.
+**Saving Throws.** The saving throw DC of your necromancer features is 8 + your Magic Bonus.
 
-**Rituals.** You master blasphemous rituals that animate the dead or call forth spirits. Each ritual has a level and your level must be greater than or equal to its level to take it. When you gain a level, you can replace one ritual you know with another. You learn new rituals as you level up as denoted in the Necromancer Features table.
+**Rituals.** You master blasphemous rituals that animate the dead or call forth spirits. Each ritual has a level and your Necromancer level must be greater than or equal to its level to take it. When you gain a level, you can replace one ritual you know with another. You learn new rituals as you gain levels as denoted in the Necromancer Features table.
 
 **Controlling the Dead.** Each summoned undead has a stat block, including the initiative it acts on (undead do not roll initiative). When you summon an undead, it appears within 30 feet of you and obeys a general command you issue. Undead can perform any task you can describe, but lack specialized knowledge or creativity. They cannot craft new things or work autonomously.
 
@@ -80,6 +95,16 @@ Rituals that require your soul focus note that in their duration entry.
 You call forth spirits of the dead to animate nearby corpses up to size Medium. If you invoke this ritual and already have zombies animated with it, you animate additional ones until you reach your limit. You animate one zombie at level 1, two at level 5, and three at level 9.
 
 **AC** 12 — **HP** 12 — **Tests** +0 (Str, Con +2) — 30 feet
+
+|     Stat     |  Value  |
+| :----------: | :-----: |
+|      HP      |   12    |
+|      AC      |   12    |
+|    Speed     | 30 ft.  |
+|     Size     | Medium  |
+|   Strength   | 14 (+2) |
+|  Dexterity   | 14 (+2) |
+| Constitution | 12 (+1) |
 
 **Death Proof (15+).** When reduced to 0 hit points by damage other than radiant, roll a d20. On 15+ it is instead reduced to 1 hit point.
 

@@ -1,7 +1,5 @@
 # Beast Master
 
-## Core Beast Master Traits
-
 | **Primary Ability**            | Wisdom                                               |
 | ------------------------------ | ---------------------------------------------------- |
 | **Hit Points**                 | 1d6                                                  |

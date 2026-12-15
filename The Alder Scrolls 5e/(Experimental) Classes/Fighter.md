@@ -1,12 +1,10 @@
 # Fighter
 
-## Core Fighter Traits
-
 | **Primary Ability**            | Strength                                    |
 | ------------------------------ | ------------------------------------------- |
 | **Hit Points**                 | 1d8                                         |
 | **Saving Throw Proficiencies** | Strength, Dexterity, Constitution           |
-| **Skill Proficiencies**        | Choose 2 skills                             |
+| **Skill Proficiencies**        | Athletics + choose 1 skill                  |
 | **Weapon Proficiencies**       | Choose 4 categories                         |
 | **Starting Equipment**         | Chain Mail, Greatsword, Sabre, Large Shield |
 
