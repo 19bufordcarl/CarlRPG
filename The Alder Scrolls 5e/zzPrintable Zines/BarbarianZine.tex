@@ -42,12 +42,11 @@
 
 
 
+
 \clearpage
 \twocolumn
 
 \section{Barbarian}\label{barbarian}
-
-\subsection{Core Barbarian Traits}\label{core-barbarian-traits}
 
 \needspace{11\baselineskip}
 
@@ -66,7 +65,7 @@ Strength
 \midrule\noalign{}
 \textbf{Hit Points} & 1d8 \\
 \textbf{Saving Throw Proficiencies} & Strength, Constitution \\
-\textbf{Skill Proficiencies} & Choose 2 skills \\
+\textbf{Skill Proficiencies} & Athletics, Survival \\
 \textbf{Weapon Proficiencies} & Choose 4 categories \\
 \textbf{Starting Equipment} & Padded Jacket (Hide), 2 Greataxes \\
 \bottomrule\noalign{}
@@ -82,28 +81,69 @@ Strength
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1190}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2619}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6190}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1613}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8387}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & Totem Warrior, Distrustful \\
-2 & +2 & --- \\
-3 & +2 & Ability Bonus \\
-4 & +2 & --- \\
-5 & +2 & Two Attacks \\
-6 & +2 & --- \\
-7 & +2 & Ability Bonus \\
-8 & +2 & --- \\
-9 & +3 & Primal Strength \\
-10 & +3 & --- \\
+1 & Totem Warrior, Distrustful \\
+2 & --- \\
+3 & --- \\
+4 & --- \\
+5 & Two Attacks \\
+6 & --- \\
+7 & --- \\
+8 & --- \\
+9 & Primal Strength \\
+10 & --- \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Barbarian Bonuses}\label{barbarian-bonuses}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +5 & +4 & +3 & +1 & +3 \\
+2 & +5 & +4 & +3 & +2 & +3 \\
+3 & +6 & +4 & +3 & +2 & +3 \\
+4 & +6 & +4 & +3 & +2 & +3 \\
+5 & +6 & +5 & +4 & +3 & +4 \\
+6 & +6 & +5 & +4 & +3 & +4 \\
+7 & +7 & +5 & +4 & +3 & +4 \\
+8 & +7 & +5 & +4 & +3 & +4 \\
+9 & +8 & +6 & +5 & +4 & +5 \\
+10 & +8 & +6 & +5 & +4 & +5 \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -119,8 +159,8 @@ effects which are listed below.
 \textbf{Duration.} This form lasts for 1 minute after which you enter an
 exhausted state, falling unconscious for 1 minute.
 
-\textbf{Activations.} You can activate your totem a number of times per
-long rest equal to your Constitution modifier.
+\textbf{Activations.} You can activate your totem a number of times
+equal to your Magic Bonus per long rest.
 
 \textbf{Two-Handed Weapons.} You can wield two-handed weapons using only
 one hand. You can dual wield two-handed weapons as if they were light
@@ -146,17 +186,9 @@ should decide on how this distrust will manifest in an interesting way.
 The classic form of distrust is that Barbarians do not trust tricksy
 wizards and their profane magic.
 
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
-
 \subsection{Level 5: Two Attacks}\label{level-5-two-attacks}
 
 When you attack, you can make two weapon attacks.
-
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
 
 \subsection{Level 9: Primal Strength}\label{level-9-primal-strength}
 

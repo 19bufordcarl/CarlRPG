@@ -11,30 +11,43 @@ endart-caption: The primal force of the wilds flows through its warriors.
 
 # Barbarian
 
-## Core Barbarian Traits
-
 | **Primary Ability**            | Strength                          |
 | ------------------------------ | --------------------------------- |
 | **Hit Points**                 | 1d8                               |
 | **Saving Throw Proficiencies** | Strength, Constitution            |
-| **Skill Proficiencies**        | Choose 2 skills                   |
+| **Skill Proficiencies**        | Athletics, Survival               |
 | **Weapon Proficiencies**       | Choose 4 categories               |
 | **Starting Equipment**         | Padded Jacket (Hide), 2 Greataxes |
 
 ## Barbarian Features
 
-| Level | Proficiency | Class Features             |
-| ----- | ----------- | -------------------------- |
-| 1     | +2          | Totem Warrior, Distrustful |
-| 2     | +2          | —                          |
-| 3     | +2          | Ability Bonus              |
-| 4     | +2          | —                          |
-| 5     | +2          | Two Attacks                |
-| 6     | +2          | —                          |
-| 7     | +2          | Ability Bonus              |
-| 8     | +2          | —                          |
-| 9     | +3          | Primal Strength            |
-| 10    | +3          | —                          |
+| Level | Class Features             |
+| ----- | -------------------------- |
+| 1     | Totem Warrior, Distrustful |
+| 2     | —                          |
+| 3     | —                          |
+| 4     | —                          |
+| 5     | Two Attacks                |
+| 6     | —                          |
+| 7     | —                          |
+| 8     | —                          |
+| 9     | Primal Strength            |
+| 10    | —                          |
+
+## Barbarian Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +4   |   +3    |  +1   |  +3   |
+| 2     |    +5    |   +4   |   +3    |  +2   |  +3   |
+| 3     |    +6    |   +4   |   +3    |  +2   |  +3   |
+| 4     |    +6    |   +4   |   +3    |  +2   |  +3   |
+| 5     |    +6    |   +5   |   +4    |  +3   |  +4   |
+| 6     |    +6    |   +5   |   +4    |  +3   |  +4   |
+| 7     |    +7    |   +5   |   +4    |  +3   |  +4   |
+| 8     |    +7    |   +5   |   +4    |  +3   |  +4   |
+| 9     |    +8    |   +6   |   +5    |  +4   |  +5   |
+| 10    |    +8    |   +6   |   +5    |  +4   |  +5   |
 
 ## Level 1: Totem Warrior
 
@@ -42,7 +55,7 @@ As a Barbarian, you have been given a totem charm by your clan that is imbued wi
 
 **Duration.** This form lasts for 1 minute after which you enter an exhausted state, falling unconscious for 1 minute.
 
-**Activations.** You can activate your totem a number of times per long rest equal to your Constitution modifier.
+**Activations.** You can activate your totem a number of times equal to your Magic Bonus per long rest.
 
 **Two-Handed Weapons.** You can wield two-handed weapons using only one hand. You can dual wield two-handed weapons as if they were light weapons. This means you roll both weapons' damage dice and add your ability modifier to the combined damage roll.
 
@@ -56,17 +69,9 @@ As a Barbarian, you have been given a totem charm by your clan that is imbued wi
 
 As a Barbarian, you have been raised outside of standard civilization and thus are distrustful of many of its institutions. Narratively, you should decide on how this distrust will manifest in an interesting way. The classic form of distrust is that Barbarians do not trust tricksy wizards and their profane magic.
 
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
 ## Level 5: Two Attacks
 
 When you attack, you can make two weapon attacks.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 9: Primal Strength
 

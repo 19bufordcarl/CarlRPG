@@ -1,20 +1,30 @@
 # Proficiency
 
-Where the abilities describe your natural talents, your proficiency reflects your training and experience. Your proficiency is a modifier that usually ranges from +2 to +6. The rules specify when to apply it during the game.
+Where the abilities describe your natural talents, your proficiency reflects your training and experience. Your class grants you different bonuses to activities when you are proficient in them.
+
+| Bonus    | Abbreviation | Uses                          |
+| -------- | ------------ | ----------------------------- |
+| Accuracy | ACC          | Weapon attack rolls (d20)     |
+| Damage   | DMG          | Weapon damage rolls (varies)  |
+| Defense  | DEF          | Armor class and saving throws |
+| Magic    | MAG          | Spells and magical abilities  |
+| Skill    | SKL          | Skill checks                  |
+
+Different classes will have different values for these to reflect how they have different specializations even among things they are trained at. A Wizard for example, would have a higher Magic Bonus, but a lower Damage Bonus, while a Rogue would have a high Skill Bonus.
+
+You only add the bonus granted by your class to things you are proficient in. For example, if I have a +4 Skill Bonus from my class, but I am not proficient in Arcana, I would add +0 to my Arcana rolls. If I am proficient in Animal Handling, then I add +4 to those rolls.
 
 ## Expertise
 
-You might acquire expertise in a proficiency. If you do so, add your proficiency bonus twice when it applies to a roll and you have expertise.
-
-***Why Not Double Proficiency?** Throughout these rules, you'll notice that we avoid doubling any values. Instead, you are told to add something twice. This approach means you never have to worry about the order in which you apply bonuses or penalties.*
+You might acquire expertise in a skill or saving throw proficiency. If you do so, you make your d20 rolls with advantage.
 
 ## Skill Proficiencies
 
 Most checks involve using a skill. A check specifies which skill applies to it.
 
-If you are proficient in a skill, you apply your proficiency bonus to checks involving it.
+If you are proficient in a skill, you apply your skill bonus to checks involving it.
 
-Note that skills are not tied to specific abilities. You might make a Strength (Athletics) check to push a boulder off a path, then a Dexterity (Athletics) check to walk across a narrow, swaying bridge.
+Note that skills are not tied to specific abilities.
 
 **Acrobatics.** This skill covers speed, agility, balance, and grace.
 
@@ -54,7 +64,7 @@ Note that skills are not tied to specific abilities. You might make a Strength (
 
 ## Weapon Proficiencies
 
-Weapon proficiency represents training with a type of weapon. When you attack with a weapon, you add your proficiency bonus to the d20 roll if you are proficient with the weapon.
+Weapon proficiency represents training with a type of weapon. If you are proficient with a given type of weapon, you add your Accuracy Bonus to your d20 attack rolls and your Damage Bonus to your damage die rolls.
 
 **Specific Weapons.** Sometimes you gain proficiency with a specific weapon. Your proficiency bonus applies to attacks made with that weapon.
 

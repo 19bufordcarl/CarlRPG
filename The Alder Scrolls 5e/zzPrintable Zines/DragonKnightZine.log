@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 22:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 18:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1198,22 +1198,24 @@ Package caption Info: float package is loaded.
 Package caption Info: End \AtBeginDocument code.
 Package babel Info: Main language set to 'english'.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <20.74> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 41.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 42.
+<oseDragonborn.png, id=4, 382.42876pt x 522.45187pt>
+File: oseDragonborn.png Graphic file (type png)
+<use oseDragonborn.png>
+Package pdftex.def Info: oseDragonborn.png  used on input line 42.
+(pdftex.def)             Requested size: 283.39548pt x 387.1584pt.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 41.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 42.
 [1
 
 
 
 {C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/carl
-d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./oseDragonborn.p
+ng>]
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 48.
-LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 48.
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
 (Font)              Font shape `T1/pbk/l/n' tried instead on input line 50.
-LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
+LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
 (Font)              Font shape `T1/pbk/l/sc' tried instead on input line 50.
 
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
@@ -1244,43 +1246,71 @@ LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <6> not available
 (Font)              Font shape `TS1/pbk/l/n' tried instead on input line 59.
 LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
 (Font)              Font shape `T1/pbk/db/n' tried instead on input line 62.
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 78.
+LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 78.
 
-Overfull \hbox (7.22601pt too wide) in paragraph at lines 91--92
+Overfull \hbox (3.7855pt too wide) in paragraph at lines 126--127
 []\T1/pbk/l/n/12 (-20) Level  
  []
 
 
-Overfull \hbox (14.35455pt too wide) in paragraph at lines 93--94
-[]\T1/pbk/l/n/12 (-20) Proficiency  
+Overfull \hbox (11.72966pt too wide) in paragraph at lines 128--129
+ []\T1/pbk/l/n/12 (-20) Accuracy 
+ []
+
+
+Overfull \hbox (16.39262pt too wide) in paragraph at lines 130--131
+ []\T1/pbk/l/n/12 (-20) Damage 
+ []
+
+
+Overfull \hbox (10.2034pt too wide) in paragraph at lines 132--133
+ []\T1/pbk/l/n/12 (-20) Defense 
+ []
+
+
+Overfull \hbox (8.4894pt too wide) in paragraph at lines 134--135
+ []\T1/pbk/l/n/12 (-20) Magic 
  []
 
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 180.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 203.
 [2
 
 
 ] [3
 
-] (DragonKnightZine.aux)
+]
+<dragonSigil.jpg, id=19, 108.405pt x 108.405pt>
+File: dragonSigil.jpg Graphic file (type jpg)
+<use dragonSigil.jpg>
+Package pdftex.def Info: dragonSigil.jpg  used on input line 226.
+(pdftex.def)             Requested size: 354.12144pt x 354.21759pt.
+ [4
+
+
+ <./dragonSigil.jpg>] (DragonKnightZine.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26671 strings out of 467392
- 569032 string characters out of 5405638
- 1039142 words of memory out of 5000000
- 55405 multiletter control sequences out of 15000+600000
- 651904 words of font info for 125 fonts, out of 8000000 for 9000
+ 26677 strings out of 467392
+ 569245 string characters out of 5405638
+ 1051068 words of memory out of 5000000
+ 55417 multiletter control sequences out of 15000+600000
+ 651518 words of font info for 121 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  136i,17n,156p,1015b,861s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb>
-Output written on DragonKnightZine.pdf (3 pages, 37573 bytes).
+Output written on DragonKnightZine.pdf (4 pages, 944193 bytes).
 PDF statistics:
- 26 PDF objects out of 1000 (max. 8388607)
+ 33 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 44557 words of extra memory for PDF output out of 51595 (max. 10000000)
+ 44567 words of extra memory for PDF output out of 51595 (max. 10000000)
 

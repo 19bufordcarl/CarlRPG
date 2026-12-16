@@ -40,6 +40,7 @@
 \date{}
 \maketitle
 
+
 \clearpage
 \thispagestyle{empty}
 \null\vfill
@@ -61,8 +62,6 @@ gaming.}\end{center}
 \twocolumn
 
 \section{Witch}\label{witch}
-
-\subsection{Core Witch Traits}\label{core-witch-traits}
 
 \needspace{11\baselineskip}
 
@@ -97,56 +96,98 @@ Intelligence
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1667}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3667}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4667}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2083}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2083}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5833}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
+Rites
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & Witch Magic \\
-2 & +2 & --- \\
-3 & +2 & Ability Bonus \\
-4 & +2 & --- \\
-5 & +2 & --- \\
-6 & +2 & --- \\
-7 & +2 & Ability Bonus \\
-8 & +2 & --- \\
-9 & +3 & Bestow Curse \\
-10 & +3 & --- \\
+1 & 3 & Witch Rites \\
+2 & 3 & --- \\
+3 & 4 & --- \\
+4 & 4 & --- \\
+5 & 4 & --- \\
+6 & 4 & --- \\
+7 & 5 & --- \\
+8 & 5 & --- \\
+9 & 5 & Bestow Curse \\
+10 & 5 & --- \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
 }
 
-\subsection{Level 1: Witch Magic}\label{level-1-witch-magic}
+\subsection{Witch Bonuses}\label{witch-bonuses}
 
-As a witch, you can learn different types of ancient and eldritch magic
-called rites. These are a specific type of spell that do not have
-levels. Intelligence is your casting ability for your rites. You can
-cast a rite as an action unless it specifies a longer casting time.
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +4 & +2 & +2 & +5 & +4 \\
+2 & +4 & +2 & +2 & +5 & +4 \\
+3 & +4 & +2 & +2 & +6 & +4 \\
+4 & +4 & +2 & +2 & +6 & +4 \\
+5 & +5 & +3 & +2 & +6 & +5 \\
+6 & +5 & +3 & +2 & +6 & +5 \\
+7 & +5 & +3 & +3 & +7 & +5 \\
+8 & +5 & +3 & +3 & +7 & +5 \\
+9 & +6 & +3 & +3 & +8 & +6 \\
+10 & +6 & +3 & +3 & +8 & +6 \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Level 1: Witch Rites}\label{level-1-witch-rites}
+
+\textbf{Rites.} As a Witch, you can learn different types of ancient and
+eldritch magic called rites. These are a specific type of spell that do
+not use slots or levels.
+
+\textbf{Saving Throws.} The saving throw DC of your Witch features is 8
++ your Magic Bonus.
+
+\textbf{Casting Rites.} As an action, you can cast a rite unless it
+specifies a longer casting time.
+
+\textbf{Learning Rites.} You start with 3 rites known. You gain new
+rites at the Witch levels denoted in the Witch Features table. You can
+change the rites you know with different rites whenever you finish a
+period of extended downtime.
 
 \textbf{Hexes} are bound to a creature's soul. \textbf{Enchantments} are
 bound to an object. \textbf{Runes} are bound to a location.
 \textbf{Divinations} are unbound, derived from the stars and the realms
 beyond.
-
-You can learn a number of rites equal to your Intelligence. You can
-change the rites you know with different rites whenever you finish a
-period of extended downtime.
-
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
-
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
 
 \subsection{Level 9: Bestow Curse}\label{level-9-bestow-curse}
 
@@ -173,8 +214,8 @@ the most likely outcome of the action.
 \textbf{Rite: Enchantment}
 
 You touch a bottle of water, blessing it with purifying magic. When a
-creature drinks the water, they regain 2d8 + your spellcasting bonus hit
-points. At level 7 this becomes 3d8 hit points.
+creature drinks the water, they regain 2d6 + your Magic Bonus hit
+points. At level 7 this becomes 3d6 hit points.
 
 If a creature drinks water blessed in this way multiple times within 8
 hours, they take one death saving throw failure for each use after the
@@ -239,6 +280,16 @@ A creature can repeat the saving throw if they see you unconscious. If
 they are not a humanoid, they may repeat the saving throw at the end of
 their turn.
 
+\subsection{Inflict Wounds}\label{inflict-wounds}
+
+\textbf{Rite: Hex}
+
+A creature you touch makes a Constitution saving throw, taking 2d8
+Necrotic damage on a failed save or half damage on a successful one.
+
+The damage increases to 3d8 Necrotic damage at Witch level 5 and 4d8
+Necrotic damage at Witch level 9.
+
 \subsection{Spirit Circle}\label{spirit-circle}
 
 \textbf{Rite: Rune}
@@ -246,7 +297,7 @@ their turn.
 You can take 1 minute to prepare a 10-foot-radius circle on the ground
 of eldritch magic. Within this circle, only creatures that you designate
 when you cast this spell may enter it. If another creature wishes to
-enter, you may deal 2d12 necrotic damage per witch level to them at
+enter, you may deal 2d12 necrotic damage per Witch level to them at
 will. You can choose to deal this damage once per turn (not just your
 turn).
 

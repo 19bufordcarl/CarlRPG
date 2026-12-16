@@ -20,28 +20,28 @@ Advantage reflects an edge that gives you a better chance of success, while disa
 
 ## Ability Checks
 
-You make an ability check when you attempt a risky action.
+You make an ability check when you attempt a risky action. Usually an appropriate skill should be chosen rather than an ability score unless no skill could apply.
 
 ## Format
 
 A check looks like this:
 
-- Make a Strength (Athletics) check.
+- Make a Athletics check.
 - Make a Constitution check.
 
 ## Modifiers
 
-The check format tells you which modifiers to use.
+The check format tells you which modifiers to use. The standard DC in either case is 15. The DM can modify this as needed.
 
-**Ability Modifier.** Use the modifier for the ability listed in the check.
+**Ability Score.** If the check lists an ability, the modifier equals the score for that ability.
 
-**Proficiency.** If the check lists a skill, you add your proficiency to the check if you are proficient with it.
+**Skill Bonus.** If the check lists a skill, the modifier equals the bonus for that skill.
 
 ## Target Number: Difficulty Class
 
 The target number for a skill is a difficulty class, abbreviated DC. The rules often include the DC in the check description, like this:
 
-- Make a DC 15 Strength (Athletics) check.
+- Make a DC 15 Athletics check.
 - Make a DC 10 Constitution check.
 
 ## Resolution
@@ -58,7 +58,7 @@ In an opposed check, everyone involved in the check rolls. The highest result su
 
 ## Saving Throws
 
-A saving throw, often called a save, represents an attempt to evade danger. Some saving throws come up much more than others. Dexterity, Constitution, and Wisdom are considered primary saves, they come up the most. Strength, Intelligence, and Charisma are considered secondary saves, they come up less often.
+A saving throw, often called a save, represents an attempt to evade danger or some other negative consequence.
 
 ## Format
 
@@ -70,7 +70,7 @@ The saving throw format tells you which modifiers to use.
 
 **Ability Modifier.** Use the ability listed in the save.
 
-**Proficiency.** Add your proficiency to the save if a feature of your class tells you to.
+**Proficiency.** Add your Defense Bonus to the save if a feature of your class tells you to.
 
 ## Target Number: Difficulty Class
 

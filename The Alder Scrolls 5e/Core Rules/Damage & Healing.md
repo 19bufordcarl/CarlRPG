@@ -14,7 +14,7 @@ Hit points are easy to restore, as they represent only minor, surface injuries.
 
 Each weapon, spell, and damaging monster ability specifies the damage it deals. You roll the damage dice, add any modifiers, and deal the damage to your target. If there's a penalty to the damage, it's possible to deal 0 damage but not negative damage.
 
-**Weapon Damage Rolls.** When attacking with a weapon, you add the same ability modifier used for the attack roll to the damage roll.
+**Weapon Damage Rolls.** When attacking with a weapon you are proficient with, you can add your Damage Bonus from your class to your damage roll.
 
 **Spells and Other Damage Rolls.** A spell or other effect tells you which dice to roll for damage and whether to add any modifiers.
 

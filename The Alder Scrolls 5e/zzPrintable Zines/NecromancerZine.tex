@@ -41,6 +41,7 @@
 \maketitle
 
 
+
 \clearpage
 \thispagestyle{empty}
 \begin{center}
@@ -56,8 +57,6 @@ lichdom.}\par
 \twocolumn
 
 \section{Necromancer}\label{necromancer}
-
-\subsection{Core Necromancer Traits}\label{core-necromancer-traits}
 
 \needspace{11\baselineskip}
 
@@ -92,16 +91,13 @@ Intelligence
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0769}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1692}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1077}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0769}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.5692}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0926}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1296}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0926}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.6852}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Rituals
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
@@ -110,16 +106,60 @@ Tools
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & 1 & 2 & Apprentice of Undeath, Tools of Death \\
-2 & +2 & 1 & 2 & --- \\
-3 & +2 & 1 & 2 & Ability Bonus \\
-4 & +2 & 2 & 2 & --- \\
-5 & +2 & 2 & 3 & Death's Harvest \\
-6 & +2 & 2 & 3 & --- \\
-7 & +2 & 3 & 3 & Ability Bonus \\
-8 & +2 & 3 & 3 & --- \\
-9 & +3 & 3 & 3 & --- \\
-10 & +3 & 3 & 3 & Endless Undeath \\
+1 & 1 & 2 & Apprentice of Undeath, Tools of Death \\
+2 & 1 & 2 & --- \\
+3 & 1 & 2 & --- \\
+4 & 2 & 2 & --- \\
+5 & 2 & 3 & Death's Harvest \\
+6 & 2 & 3 & --- \\
+7 & 3 & 3 & --- \\
+8 & 3 & 3 & --- \\
+9 & 3 & 3 & --- \\
+10 & 3 & 3 & Endless Undeath \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Necromancer Bonuses}\label{necromancer-bonuses}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +5 & +3 & +2 & +5 & +4 \\
+2 & +5 & +3 & +2 & +5 & +4 \\
+3 & +5 & +4 & +3 & +6 & +4 \\
+4 & +5 & +4 & +3 & +6 & +4 \\
+5 & +6 & +4 & +3 & +6 & +5 \\
+6 & +6 & +4 & +3 & +6 & +5 \\
+7 & +6 & +5 & +4 & +7 & +5 \\
+8 & +6 & +5 & +4 & +7 & +5 \\
+9 & +7 & +5 & +4 & +8 & +6 \\
+10 & +7 & +5 & +4 & +8 & +6 \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -132,14 +172,15 @@ You have learned to breach the barrier between life and death,
 commanding the dead to serve you. You gain one ritual of your choice
 from the list at the end of this class.
 
-\textbf{Saving Throws.} The saving throw DC of your necromancer features
-is 8 + your Intelligence modifier + your proficiency bonus.
+\textbf{Saving Throws.} The saving throw DC of your Necromancer features
+is 8 + your Magic Bonus.
 
 \textbf{Rituals.} You master blasphemous rituals that animate the dead
-or call forth spirits. Each ritual has a level and your level must be
-greater than or equal to its level to take it. When you gain a level,
-you can replace one ritual you know with another. You learn new rituals
-as you level up as denoted in the Necromancer Features table.
+or call forth spirits. Each ritual has a level and your Necromancer
+level must be greater than or equal to its level to take it. When you
+gain a level, you can replace one ritual you know with another. You
+learn new rituals as you gain levels as denoted in the Necromancer
+Features table.
 
 \textbf{Controlling the Dead.} Each summoned undead has a stat block,
 including the initiative it acts on (undead do not roll initiative).
@@ -167,18 +208,10 @@ Necromancer Features table.
 \textbf{Dark Arts.} If you use your action to use a ritual, you can also
 use a tool of death that turn without using an additional action.
 
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two abilities of your choice.
-
 \subsection{Level 5: Death's Harvest}\label{level-5-deaths-harvest}
 
 Once per turn when a creature within 30 feet of you dies, you regain hit
-points equal to your Intelligence modifier.
-
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
-
-You gain a +1 bonus to two abilities of your choice.
+points equal to your Defense Bonus.
 
 \subsection{Level 10: Endless Undeath}\label{level-10-endless-undeath}
 
@@ -205,15 +238,15 @@ Medium. If you invoke this ritual and already have zombies animated with
 it, you animate additional ones until you reach your limit. You animate
 one zombie at level 1, two at level 5, and three at level 9.
 
-\textbf{AC} 12 --- \textbf{HP} 12 --- \textbf{Tests} +0 (Str, Con +2)
---- 30 feet
+\textbf{AC} 12 - \textbf{HP} 12 - \textbf{MOVE} 30 feet - \textbf{STR}
+14 - \textbf{DEX} 8 - \textbf{CON} 14 - \textbf{INT} 6 - \textbf{WIS} 8
+- \textbf{CHA} 4
 
 \textbf{Death Proof (15+).} When reduced to 0 hit points by damage other
 than radiant, roll a d20. On 15+ it is instead reduced to 1 hit point.
 
-\textbf{Initiative 5: Rend and Tear.} Melee attack with attack bonus of
-your proficiency + Intelligence modifier. \textbf{Hit:} 1d8 bludgeoning
-damage.
+\textbf{Initiative 5: Rend and Tear.} Melee attack with attack bonus
+equal to your Magic Bonus. \textbf{Hit:} 1d8 bludgeoning damage.
 
 \subsection{Animate Skeletons}\label{animate-skeletons}
 
@@ -231,15 +264,15 @@ animated with it, you animate additional ones until you reach your
 limit. You animate one skeleton at level 3, two at level 6, and three at
 level 10.
 
-\textbf{AC} 16 --- \textbf{HP} 8 --- \textbf{Tests} +0 (Dex +2) --- 30
-feet
+\textbf{AC} 16 - \textbf{HP} 8 - \textbf{MOVE} 30 feet - \textbf{STR} 10
+- \textbf{DEX} 14 - \textbf{CON} 10 - \textbf{INT} 6 - \textbf{WIS} 8 -
+\textbf{CHA} 4
 
 \textbf{Death Splinters.} If killed by a melee attack, the creature that
 destroyed it takes 1d8 piercing damage.
 
 \textbf{Initiative 20: Slashing Claws.} Melee attack with attack bonus
-of your proficiency + Intelligence modifier. \textbf{Hit:} 1d6 slashing
-damage.
+equal to your Magic Bonus. \textbf{Hit:} 1d6 slashing damage.
 
 \subsection{Call Wrathful Ghost}\label{call-wrathful-ghost}
 
@@ -254,8 +287,9 @@ damage.
 You draw the ghost of someone who died a painful death. The spirit
 manifests using the stats below.
 
-\textbf{AC} 13 --- \textbf{HP} 25 --- \textbf{Tests} +1 (Cha +4) --- 40
-feet (Fly)
+\textbf{AC} 13 - \textbf{HP} 25 - \textbf{MOVE} 40 feet (fly) -
+\textbf{STR} 4 - \textbf{DEX} 10 - \textbf{CON} 10 - \textbf{INT} 10 -
+\textbf{WIS} 18 - \textbf{CHA} 12
 
 \textbf{Incorporeal.} Can move through but cannot end a turn inside a
 solid object.
@@ -264,8 +298,8 @@ solid object.
 on a turn, roll a d20. On 16+ it takes no damage that turn.
 
 \textbf{Initiative 10: Frightening Howl.} Hostile creatures in melee
-range must make a Wisdom save using necromancer's save DC.
-\textbf{Failure:} 1d4 psychic damage per 2 necromancer levels, and
+range must make a Wisdom save using Necromancer's save DC.
+\textbf{Failure:} 1d4 psychic damage per 2 Necromancer levels, and
 frightened of the ghost for 1 round. \textbf{Success:} Half damage
 
 \subsection{Curse of Death's Doorstep}\label{curse-of-deaths-doorstep}
@@ -328,15 +362,14 @@ point you collected. You then lose all blood points.
 You weave a ghoulish mask from skin taken from an embalmed corpse. When
 you wear the mask you gain the following benefits.
 
-When making Charisma checks to influence undead creatures, add your
-Intelligence modifier as a bonus to the roll.
+When making checks to influence undead creatures, you gain advantage.
 
 As a magic attack action, you can stare at a creature within 120 feet
 and fill it with dread. It must make a Wisdom save. On a failed save, it
 is frightened of you for one round and takes psychic damage based on
 your level.
 
-The damage is 1d4 at level 1, 2d4 at level 5, and 3d4 at level 10.
+The damage is 1d4 at level 1, 2d4 at level 5, and 3d4 at level 9.
 
 \subsection{Death-Eyed Skull}\label{death-eyed-skull}
 
@@ -344,12 +377,12 @@ You collect a skull and scribe it with blasphemous runes of death and
 annihilation. You can present the skull and channel power through it,
 causing a sickly beam of crimson energy to emit from it as a magic
 attack action. This is an attack against one target with a range of 120
-feet that uses your Intelligence modifier on its attack and damage
-rolls. On a hit, the target comes under a death curse and suffers
-psychic damage based on your level. While cursed, undead creatures have
-advantage on attacks against it for one round.
+feet that uses your Magic Bonus on its attack rolls and your Damage
+Bonus on its damage rolls. On a hit, the target comes under a death
+curse and suffers psychic damage based on your level. While cursed,
+undead creatures have advantage on attacks against it for one round.
 
-The damage is 1d4 at level 1, 2d4 at level 5, and 3d4 at level 10.
+The damage is 1d4 at level 1, 2d4 at level 5, and 3d4 at level 9.
 
 \subsection{Emissary Skull}\label{emissary-skull}
 
@@ -369,12 +402,12 @@ It becomes a cutting tool that you can use to reap life energy from your
 enemies. The scythe is a two-handed, reach melee weapon that does 1d6
 slashing damage.
 
-In your hands, the weapon uses your Intelligence modifier for its attack
-and damage bonus.
+In your hands, the weapon uses your Magic Bonus instead of your Accuracy
+Bonus for attack rolls.
 
 At higher levels, you gain reaper dice as the scythe's cuts open the
 gate between life and death. Your reaper dice are 1d6 at level 5, 2d6 at
-level 7, and 3d6 at level 10.
+level 7, and 3d6 at level 9.
 
 When you hit a hostile creature with the scythe, you can roll the reaper
 dice and apply the total as necrotic damage to the target of your attack
@@ -385,9 +418,9 @@ or as healing to a creature within melee range of you.
 You have acquired the severed hands of a dead thief and, with your
 magic, have imbued the thief's cunning into them.
 
-The hands are two Tiny objects with AC 15, 2 hit points each, and a test
-bonus equal to your Intelligence modifier + your proficiency bonus. They
-have advantage on all Stealth checks. They have a climb speed.
+The hands are two Tiny objects with AC 15, 2 hit points each, and a
+Skill Bonus equal to your Magic Bonus. They have advantage on all
+Stealth checks. They have a climb speed.
 
 As an action, you can direct them to open doors, search through treasure
 piles, and take other actions as you direct. As a search action, you can

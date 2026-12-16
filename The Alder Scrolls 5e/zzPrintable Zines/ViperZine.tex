@@ -41,6 +41,7 @@
 \maketitle
 
 
+
 \clearpage
 \thispagestyle{empty}
 \begin{center}
@@ -56,16 +57,14 @@
 
 \section{Viper}\label{viper}
 
-\subsection{Core Viper Traits}\label{core-viper-traits}
-
 \needspace{11\baselineskip}
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.3467}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6533}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.3421}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6579}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 \textbf{Primary Ability}
@@ -75,9 +74,9 @@ Dexterity
 \midrule\noalign{}
 \textbf{Hit Points} & 1d4 \\
 \textbf{Saving Throw Proficiencies} & Dexterity, Intelligence \\
-\textbf{Skill Proficiencies} & Choose 4 skills \\
+\textbf{Skill Proficiencies} & Medicine, Stealth + choose 2 skills \\
 \textbf{Weapon Proficiencies} & Choose 3 categories \\
-\textbf{Starting Equipment} & Padded Jacket, 2 Daggers, Sabre,
+\textbf{Starting Equipment} & Studded Jacket, 2 Daggers, Sabre,
 Poisoner's Kit \\
 \bottomrule\noalign{}
 \end{tabular}
@@ -92,28 +91,69 @@ Poisoner's Kit \\
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1282}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2821}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5897}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8000}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & Poisoner, Smoke Bomb \\
-2 & +2 & --- \\
-3 & +2 & Ability Bonus, Ambusher \\
-4 & +2 & --- \\
-5 & +2 & Exotic Venoms \\
-6 & +2 & --- \\
-7 & +2 & Ability Bonus \\
-8 & +2 & --- \\
-9 & +3 & Deadly Venom \\
-10 & +3 & --- \\
+1 & Poisoner, Smoke Bomb \\
+2 & --- \\
+3 & Ambusher \\
+4 & --- \\
+5 & Exotic Venoms \\
+6 & --- \\
+7 & --- \\
+8 & --- \\
+9 & Deadly Venom \\
+10 & --- \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Viper Bonuses}\label{viper-bonuses}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +5 & +3 & +3 & +3 & +5 \\
+2 & +5 & +3 & +3 & +3 & +5 \\
+3 & +6 & +4 & +3 & +3 & +6 \\
+4 & +6 & +4 & +3 & +3 & +6 \\
+5 & +6 & +4 & +4 & +4 & +6 \\
+6 & +6 & +4 & +4 & +4 & +6 \\
+7 & +7 & +5 & +4 & +4 & +7 \\
+8 & +7 & +5 & +4 & +4 & +7 \\
+9 & +8 & +5 & +5 & +5 & +8 \\
+10 & +8 & +5 & +5 & +5 & +8 \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -127,7 +167,7 @@ remains poisoned for 10 minutes. The weapon remains poisoned for 2
 rounds.
 
 If the poison is ingested or the weapon hits a creature, the target must
-make a Constitution save opposed by your Intelligence check. On a failed
+make a Constitution save opposed by your Medicine check. On a failed
 save, the target takes damage based on your level. On a success, they
 take half damage.
 
@@ -168,10 +208,6 @@ As an action, you can throw a smoke bomb up to 60 feet, causing it to
 detonate and create a thick, billowing 20-foot radius sphere of fog that
 blocks sight.
 
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
-
 \subsection{Level 3: Ambusher}\label{level-3-ambusher}
 
 You have advantage on initiative rolls. If you surprise your enemies,
@@ -181,10 +217,6 @@ you can take an extra action on your turn.
 
 You have studied exotic creatures and know their weaknesses. Your
 poisons ignore resistance and immunity.
-
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
 
 \subsection{Level 9: Deadly Venom}\label{level-9-deadly-venom}
 

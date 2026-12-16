@@ -42,12 +42,11 @@
 
 
 
+
 \clearpage
 \twocolumn
 
 \section{Beast Master}\label{beast-master}
-
-\subsection{Core Beast Master Traits}\label{core-beast-master-traits}
 
 \needspace{11\baselineskip}
 
@@ -66,7 +65,7 @@ Wisdom
 \midrule\noalign{}
 \textbf{Hit Points} & 1d6 \\
 \textbf{Saving Throw Proficiencies} & Dexterity, Wisdom \\
-\textbf{Skill Proficiencies} & Choose 3 skills \\
+\textbf{Skill Proficiencies} & Animal Handling, Nature, Survival \\
 \textbf{Weapon Proficiencies} & Choose 3 categories \\
 \textbf{Starting Equipment} & Padded Jacket, Cloak, 2 Handaxes, 2
 Daggers, Longbow \\
@@ -83,28 +82,69 @@ Daggers, Longbow \\
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2200}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6800}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1282}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8718}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & Animal Companions, Beast Whisperer \\
-2 & +2 & --- \\
-3 & +2 & Ability Bonus \\
-4 & +2 & --- \\
-5 & +2 & Two Attacks, Warg \\
-6 & +2 & --- \\
-7 & +2 & Ability Bonus \\
-8 & +2 & --- \\
-9 & +3 & --- \\
-10 & +3 & --- \\
+1 & Animal Companions, Beast Whisperer \\
+2 & --- \\
+3 & --- \\
+4 & --- \\
+5 & Two Attacks, Warg \\
+6 & --- \\
+7 & --- \\
+8 & --- \\
+9 & Hunter's Mark \\
+10 & --- \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Beast Master Bonuses}\label{beast-master-bonuses}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +5 & +3 & +2 & +2 & +4 \\
+2 & +5 & +3 & +2 & +3 & +4 \\
+3 & +6 & +3 & +3 & +3 & +4 \\
+4 & +6 & +3 & +3 & +4 & +4 \\
+5 & +6 & +4 & +4 & +4 & +5 \\
+6 & +6 & +4 & +4 & +4 & +5 \\
+7 & +7 & +4 & +4 & +4 & +5 \\
+8 & +7 & +4 & +4 & +5 & +5 \\
+9 & +8 & +5 & +5 & +5 & +6 \\
+10 & +8 & +5 & +5 & +5 & +6 \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -117,18 +157,18 @@ If the attempt succeeds, the animal becomes the Beast Master's loyal
 companion.
 
 \textbf{Establishing a connection.} The Beast Master must approach a
-single animal in a peaceful manner and make a DC 10 Wisdom (Animal
-Handling) check. On a success, the animal becomes the Beast Master's
-loyal companion.
+single animal in a peaceful manner and make a DC 10 Animal Handling
+check. On a success, the animal becomes the Beast Master's loyal
+companion.
 
 \textbf{Type of animals.} Both wild and domestic animals may be
 companions. Giant or magical animals may be companions at the DM's
 discretion.
 
-\textbf{Maximum companions.} A Beast Master may multiple companions, but
-the sum of the tiers of their companions may not exceed the Beast
-Master's Wisdom modifier. The Companion Combat Statistics table denotes
-the basic statistics of companions by tier. For example, a Beast Master
+\textbf{Maximum companions.} A Beast Master may have multiple
+companions, but the sum of the tiers of their companions may not exceed
+the Beast Master's Magic Bonus. The Companion Combat Statistics table
+denotes the basic statistics of companions by tier.
 
 \subsubsection{Companion Combat
 Statistics}\label{companion-combat-statistics}
@@ -198,10 +238,6 @@ with animals within sight, without the need for words.
 
 Communication with animals is always commensurate to their Intelligence.
 
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
-
 \subsection{Level 5: Two Attacks}\label{level-5-two-attacks}
 
 When you attack, you can make two weapon attacks.
@@ -212,9 +248,12 @@ Through practice of druidic magic, a Beast Master can close their own
 eyes to see through the eyes as well as the other senses of their animal
 companions, wherever they may be. This requires deep concentration.
 
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
+\subsection{Level 9: Hunter's Mark}\label{level-9-hunters-mark}
 
-You gain a +1 bonus to two different abilities of your choice.
+Whenever you deal damage to a creature, you can mark it for your beasts.
+The next time one of your beasts hits that creature with an attack, they
+may treat that hit as a critical hit. Once you use this feature, you
+cannot use it again until you finish a short rest.
 
 \onecolumn
 

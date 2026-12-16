@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  8 DEC 2026 22:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 18:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1208,42 +1208,43 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
 {C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/carl
 d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 48.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 49.
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 48.
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 50.
-LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 50.
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 49.
 
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 59.
+(Font)              <12> on input line 58.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 59.
+(Font)              <8> on input line 58.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 59.
+(Font)              <6> on input line 58.
 LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 5
-9.
+8.
 
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
 File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
 )
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <12> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 59.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 58.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `pbk' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <8> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 59.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 58.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <6> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 59.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 58.
 LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
-(Font)              Font shape `T1/pbk/db/n' tried instead on input line 62.
+(Font)              Font shape `T1/pbk/db/n' tried instead on input line 61.
+
+Overfull \hbox (2.5865pt too wide) in paragraph at lines 67--67
+\T1/pbk/db/n/12 (-20) Pro-fi-cien-cies|  
+ []
+
 
 Overfull \hbox (2.5865pt too wide) in paragraph at lines 68--68
 \T1/pbk/db/n/12 (-20) Pro-fi-cien-cies|  
@@ -1254,128 +1255,140 @@ Overfull \hbox (2.5865pt too wide) in paragraph at lines 69--69
 \T1/pbk/db/n/12 (-20) Pro-fi-cien-cies|  
  []
 
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 77.
+LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 77.
 
-Overfull \hbox (2.5865pt too wide) in paragraph at lines 70--70
-\T1/pbk/db/n/12 (-20) Pro-fi-cien-cies|  
- []
-
-
-Overfull \hbox (7.22601pt too wide) in paragraph at lines 91--92
+Overfull \hbox (3.7855pt too wide) in paragraph at lines 125--126
 []\T1/pbk/l/n/12 (-20) Level  
  []
 
 
-Overfull \hbox (14.35455pt too wide) in paragraph at lines 93--94
-[]\T1/pbk/l/n/12 (-20) Proficiency  
+Overfull \hbox (11.72966pt too wide) in paragraph at lines 127--128
+ []\T1/pbk/l/n/12 (-20) Accuracy 
+ []
+
+
+Overfull \hbox (16.39262pt too wide) in paragraph at lines 129--130
+ []\T1/pbk/l/n/12 (-20) Damage 
+ []
+
+
+Overfull \hbox (10.2034pt too wide) in paragraph at lines 131--132
+ []\T1/pbk/l/n/12 (-20) Defense 
+ []
+
+
+Overfull \hbox (8.4894pt too wide) in paragraph at lines 133--134
+ []\T1/pbk/l/n/12 (-20) Magic 
  []
 
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <14.4> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 134.
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 174.
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 176.
+[2
 
-Overfull \hbox (3.8733pt too wide) in paragraph at lines 150--151
+
+]
+Overfull \hbox (3.8733pt too wide) in paragraph at lines 190--191
 []\T1/pbk/l/n/12 (-20) Tier  
  []
 
 
-Overfull \hbox (2.71503pt too wide) in paragraph at lines 152--153
+Overfull \hbox (2.71503pt too wide) in paragraph at lines 192--193
 []\T1/pbk/l/n/12 (-20) AC  
  []
 
 
-Overfull \hbox (3.12315pt too wide) in paragraph at lines 154--155
+Overfull \hbox (3.12315pt too wide) in paragraph at lines 194--195
 []\T1/pbk/l/n/12 (-20) HP  
  []
 
 
-Overfull \hbox (11.86055pt too wide) in paragraph at lines 156--157
+Overfull \hbox (11.86055pt too wide) in paragraph at lines 196--197
 []\T1/pbk/l/n/12 (-20) No. At-tacks  
  []
 
 
-Overfull \hbox (19.41718pt too wide) in paragraph at lines 160--161
+Overfull \hbox (19.41718pt too wide) in paragraph at lines 200--201
 []\T1/pbk/l/n/12 (-20) Damage  
  []
 
 
-Overfull \hbox (1.0063pt too wide) in paragraph at lines 163--163
+Overfull \hbox (1.0063pt too wide) in paragraph at lines 203--203
 []|\T1/pbk/l/n/12 (-20) 10|  
  []
 
 
-Overfull \hbox (1.0063pt too wide) in paragraph at lines 164--164
+Overfull \hbox (1.0063pt too wide) in paragraph at lines 204--204
 []|\T1/pbk/l/n/12 (-20) 11|  
  []
 
 
-Overfull \hbox (1.0063pt too wide) in paragraph at lines 165--165
+Overfull \hbox (1.0063pt too wide) in paragraph at lines 205--205
 []|\T1/pbk/l/n/12 (-20) 12|  
  []
 
 
-Overfull \hbox (1.0063pt too wide) in paragraph at lines 165--165
+Overfull \hbox (1.0063pt too wide) in paragraph at lines 205--205
 []|\T1/pbk/l/n/12 (-20) 10|  
  []
 
 
-Overfull \hbox (9.0686pt too wide) in paragraph at lines 165--166
+Overfull \hbox (9.0686pt too wide) in paragraph at lines 205--206
 []|\T1/pbk/l/n/12 (-20) 1d6+3|  
  []
 
 
-Overfull \hbox (1.0063pt too wide) in paragraph at lines 166--166
+Overfull \hbox (1.0063pt too wide) in paragraph at lines 206--206
 []|\T1/pbk/l/n/12 (-20) 14|  
  []
 
 
-Overfull \hbox (1.0063pt too wide) in paragraph at lines 166--166
+Overfull \hbox (1.0063pt too wide) in paragraph at lines 206--206
 []|\T1/pbk/l/n/12 (-20) 20|  
  []
 
 
-Overfull \hbox (9.0686pt too wide) in paragraph at lines 166--167
+Overfull \hbox (9.0686pt too wide) in paragraph at lines 206--207
 []|\T1/pbk/l/n/12 (-20) 1d6+4|  
  []
 
 
-Overfull \hbox (1.0063pt too wide) in paragraph at lines 167--167
+Overfull \hbox (1.0063pt too wide) in paragraph at lines 207--207
 []|\T1/pbk/l/n/12 (-20) 15|  
  []
 
 
-Overfull \hbox (1.0063pt too wide) in paragraph at lines 167--167
+Overfull \hbox (1.0063pt too wide) in paragraph at lines 207--207
 []|\T1/pbk/l/n/12 (-20) 40|  
  []
 
 
-Overfull \hbox (9.0686pt too wide) in paragraph at lines 167--168
+Overfull \hbox (9.0686pt too wide) in paragraph at lines 207--208
 []|\T1/pbk/l/n/12 (-20) 1d6+3|  
  []
 
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 188.
-[2
-
-
-] [3
-
-] (BeastMasterZine.aux)
+[3] (BeastMasterZine.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26709 strings out of 467392
- 569408 string characters out of 5405638
- 1043123 words of memory out of 5000000
- 55414 multiletter control sequences out of 15000+600000
- 655700 words of font info for 145 fonts, out of 8000000 for 9000
+ 26714 strings out of 467392
+ 569428 string characters out of 5405638
+ 1046084 words of memory out of 5000000
+ 55413 multiletter control sequences out of 15000+600000
+ 656086 words of font info for 149 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  136i,17n,156p,1014b,861s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb>
-Output written on BeastMasterZine.pdf (3 pages, 40609 bytes).
+Output written on BeastMasterZine.pdf (3 pages, 41137 bytes).
 PDF statistics:
  26 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)

@@ -40,6 +40,7 @@
 \date{}
 \maketitle
 
+
 \clearpage
 \thispagestyle{empty}
 \null\vfill
@@ -63,8 +64,6 @@ sword.}\par
 
 \section{Runesmith}\label{runesmith}
 
-\subsection{Core Runesmith Traits}\label{core-runesmith-traits}
-
 \needspace{11\baselineskip}
 
 {\def\LTcaptype{none} % do not increment counter
@@ -84,7 +83,7 @@ Strength
 \textbf{Saving Throw Proficiencies} & Strength, Intelligence, Wisdom \\
 \textbf{Skill Proficiencies} & Choose 2 skills \\
 \textbf{Weapon Proficiencies} & Choose 3 categories \\
-\textbf{Starting Equipment} & Battleaxe, Large Shield, Scale Mail,
+\textbf{Starting Equipment} & Battleaxe, Large Shield, Chain Mail,
 Carver's Kit \\
 \bottomrule\noalign{}
 \end{tabular}
@@ -99,28 +98,69 @@ Carver's Kit \\
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1020}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2245}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6735}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1515}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8485}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & Rune Magic, Enchanted Weapon \\
-2 & +2 & --- \\
-3 & +2 & Ability Bonus \\
-4 & +2 & --- \\
-5 & +2 & Two Attacks \\
-6 & +2 & --- \\
-7 & +2 & Ability Bonus, Mighty Enchantment \\
-8 & +2 & --- \\
-9 & +3 & --- \\
-10 & +3 & --- \\
+1 & Rune Magic, Enchanted Weapon \\
+2 & --- \\
+3 & --- \\
+4 & --- \\
+5 & Two Attacks \\
+6 & --- \\
+7 & Mighty Enchantment \\
+8 & --- \\
+9 & --- \\
+10 & --- \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Runesmith Bonuses}\label{runesmith-bonuses}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +5 & +3 & +3 & +5 & +4 \\
+2 & +5 & +3 & +3 & +5 & +4 \\
+3 & +6 & +4 & +3 & +6 & +4 \\
+4 & +6 & +4 & +3 & +6 & +4 \\
+5 & +6 & +4 & +4 & +6 & +5 \\
+6 & +6 & +4 & +4 & +6 & +5 \\
+7 & +7 & +5 & +4 & +7 & +5 \\
+8 & +7 & +5 & +4 & +7 & +5 \\
+9 & +8 & +5 & +5 & +8 & +6 \\
+10 & +8 & +5 & +5 & +8 & +6 \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -132,15 +172,15 @@ Runesmiths learn to craft runes of power --- secret, carved symbols
 imbued with magic. At 1st level, a Runesmith has knowledge of two runes
 of power, detailed at the end of this class description.
 
-\textbf{Learning new runes:} Upon gaining an experience level, a
-Runesmith can learn a single new rune.
+\textbf{Learning new runes:} You learn a new rune each time you gain a
+level.
 
 \textbf{Carving runes:} A Runesmith must perform a special ritual to
 carve a rune into an object and imbue it with magic. Carving a rune of
-power can be done as an action with a DC 10 Intelligence check, or can
-be done over the course of 1 minute to guarantee a successful carve.
-Once carved, the rune glows with magical energy. When its power is
-expended, the rune dims, becoming a mere carved pattern.
+power can be done as an action with a DC 12 Magic Bonus check, or can be
+done over the course of 1 minute to guarantee a successful carve. Once
+carved, the rune glows with magical energy. When its power is expended,
+the rune dims, becoming a mere carved pattern.
 
 \textbf{Restrictions:} Carving runes requires a simple tool, such as a
 dagger. An object can only hold 1 active rune at a time, and runes
@@ -161,17 +201,9 @@ you can enchant one weapon with your rune magic. You roll an additional
 1d4 when rolling the weapon's damage. You can only have one such weapon
 enchanted in this way at a time.
 
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
-
 \subsection{Level 5: Two Attacks}\label{level-5-two-attacks}
 
 When you attack, you can make two weapon attacks.
-
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
 
 \subsection{Level 7: Mighty
 Enchantment}\label{level-7-mighty-enchantment}

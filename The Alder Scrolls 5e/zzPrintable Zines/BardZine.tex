@@ -60,9 +60,9 @@
 \clearpage
 \twocolumn
 
-\section{Bard}\label{bard}
+\onecolumn
 
-\subsection{Core Bard Traits}\label{core-bard-traits}
+\section{Bard}\label{bard}
 
 \needspace{13\baselineskip}
 
@@ -91,7 +91,7 @@ Instruments \\
 \end{table}
 }
 
-\subsection{Bard Features}\label{bard-features}
+\subsubsection{Bard Features}\label{bard-features}
 
 \needspace{20\baselineskip}
 
@@ -99,35 +99,78 @@ Instruments \\
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0685}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1507}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0822}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.6986}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.0806}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.0968}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.8226}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Charms
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & 2 & Bardic Influence, Bardic Inspiration, Bardic Charms \\
-2 & +2 & 2 & --- \\
-3 & +2 & 2 & Ability Bonus \\
-4 & +2 & 3 & --- \\
-5 & +2 & 3 & --- \\
-6 & +2 & 4 & --- \\
-7 & +2 & 4 & Ability Bonus \\
-8 & +2 & 5 & --- \\
-9 & +3 & 5 & --- \\
-10 & +3 & 5 & --- \\
+1 & 2 & Bardic Influence, Bardic Inspiration, Bardic Charms \\
+2 & 2 & --- \\
+3 & 2 & --- \\
+4 & 3 & --- \\
+5 & 3 & Enhanced Charm \\
+6 & 4 & --- \\
+7 & 4 & --- \\
+8 & 5 & --- \\
+9 & 5 & Masterful Charm \\
+10 & 5 & --- \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
 }
+
+\subsubsection{Bard Bonuses}\label{bard-bonuses}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +4 & +3 & +2 & +5 & +5 \\
+2 & +4 & +3 & +2 & +5 & +5 \\
+3 & +5 & +3 & +2 & +6 & +6 \\
+4 & +5 & +3 & +2 & +6 & +6 \\
+5 & +5 & +4 & +2 & +6 & +6 \\
+6 & +5 & +4 & +2 & +6 & +6 \\
+7 & +6 & +4 & +2 & +7 & +7 \\
+8 & +6 & +4 & +2 & +7 & +7 \\
+9 & +7 & +4 & +3 & +8 & +8 \\
+10 & +7 & +4 & +3 & +8 & +8 \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\twocolumn
 
 \subsection{Level 1: Bardic Influence}\label{level-1-bardic-influence}
 
@@ -147,8 +190,11 @@ creatures that can hear you. A creature can roll a Bardic Inspiration
 die and add the result as a bonus to an attack roll, a damage roll, or a
 saving throw. Dice must be spent before rolling the d20 or damage.
 
-All dice you gained on your last turn are lost at the start of your next
-turn when you regain your dice.
+The number of Bardic Inspiration dice you have is a maximum. When you
+gain dice at the start of your turn, you only gain dice up to your
+maximum. For example, if you are a level 5 Bard, you would have 3 dice.
+If you only gave 2 to other creatures on your last turn, on this turn
+you would only gain 2 dice, back to your maximum of 3.
 
 \needspace{20\baselineskip}
 
@@ -184,38 +230,27 @@ Bardic Inspiration Dice
 
 \textbf{Charms.} You pick up a strange mix of magic from your travels
 and studies called charms. These are a specific type of spell that do
-not have levels.
+not use slots or levels.
 
 \textbf{Saving Throws.} The saving throw DC of your Bard features is 8 +
-your Charisma modifier + your proficiency bonus.
+your Magic Bonus.
 
 \textbf{Casting Charms.} As an action, you can attempt to cast a charm
-by making a Charisma check against its DC. If the charm calls for a
-saving throw, your spell save DC is 8 + your Charisma modifier + your
-proficiency bonus.
+by making a Magic Bonus check against its DC.
 
 \textbf{Learning Charms.} You start with 2 charms known. You gain new
-charms as you level up as denoted in the Bard Features table. You can
+charms at the Bard levels denoted in the Bard Features table. You can
 change the charms you know with different charms whenever you finish a
 period of extended downtime.
 
 \textbf{Magical Mishaps.} If you ever roll a critical failure on your
-Charisma check to cast a charm, it backfires. The DM decides the nature
-of the backfire, but the standard backfire is that if the charm targets
-a foe, it targets an ally instead and vice versa.
-
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
+check to cast a charm, it backfires. The DM decides the nature of the
+backfire, but the standard backfire is that if the charm targets a foe,
+it targets an ally instead and vice versa.
 
 \subsection{Level 5: Enhanced Charm}\label{level-5-enhanced-charm}
 
-Choose one charm. You gain advantage on Charisma checks to cast that
-charm.
-
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
+Choose one charm. You gain advantage on checks to cast that charm.
 
 \subsection{Level 9: Masterful Charm}\label{level-9-masterful-charm}
 
@@ -257,7 +292,7 @@ You touch a creature and end one condition on it: blinded, paralyzed, or
 poisoned. If the creature has no such conditions, it heals 1d6 hit
 points per Bard level you have.
 
-On a failed Charisma check, the creature takes 1d6 necrotic damage
+On a failed casting check, the creature takes 1d6 necrotic damage
 instead and you cannot heal that creature until you finish a long rest.
 
 \subsection{Rally}\label{rally}

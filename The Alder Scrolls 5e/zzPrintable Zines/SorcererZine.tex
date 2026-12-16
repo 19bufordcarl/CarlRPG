@@ -40,6 +40,7 @@
 \date{}
 \maketitle
 
+
 \clearpage
 \thispagestyle{empty}
 \null\vfill
@@ -63,8 +64,6 @@ sorcery.}\par
 
 \section{Sorcerer}\label{sorcerer}
 
-\subsection{Core Sorcerer Traits}\label{core-sorcerer-traits}
-
 \needspace{11\baselineskip}
 
 {\def\LTcaptype{none} % do not increment counter
@@ -77,7 +76,7 @@ sorcery.}\par
 \begin{minipage}[b]{\linewidth}\raggedright
 \textbf{Primary Ability}
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Varies
+Wisdom
 \end{minipage} \\
 \midrule\noalign{}
 \textbf{Hit Points} & 1d6 \\
@@ -98,31 +97,72 @@ Varies
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1020}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2245}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0816}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5918}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1351}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1081}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.7568}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Mana
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & 2 & Sorcery, Sorcerous Specialty \\
-2 & +2 & 3 & --- \\
-3 & +2 & 4 & Ability Bonus, Elemental Rune \\
-4 & +2 & 5 & --- \\
-5 & +2 & 6 & Elemental Resistance \\
-6 & +2 & 7 & --- \\
-7 & +2 & 8 & Ability Bonus \\
-8 & +2 & 9 & --- \\
-9 & +3 & 10 & --- \\
-10 & +3 & 12 & --- \\
+1 & 2 & Sorcery, Sorcerous Specialty \\
+2 & 3 & --- \\
+3 & 4 & Elemental Rune \\
+4 & 5 & --- \\
+5 & 6 & Empowered Element \\
+6 & 7 & --- \\
+7 & 8 & Elemental Resistance \\
+8 & 9 & --- \\
+9 & 10 & --- \\
+10 & 12 & --- \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Sorcerer Bonuses}\label{sorcerer-bonuses}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +3 & +2 & +2 & +5 & +4 \\
+2 & +3 & +2 & +2 & +5 & +4 \\
+3 & +3 & +3 & +2 & +6 & +4 \\
+4 & +3 & +3 & +2 & +6 & +4 \\
+5 & +4 & +3 & +2 & +6 & +5 \\
+6 & +4 & +3 & +2 & +6 & +5 \\
+7 & +4 & +4 & +3 & +7 & +5 \\
+8 & +4 & +4 & +3 & +7 & +5 \\
+9 & +5 & +4 & +3 & +8 & +6 \\
+10 & +5 & +4 & +3 & +8 & +6 \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -130,28 +170,25 @@ Class Features
 
 \subsection{Level 1: Sorcery}\label{level-1-sorcery}
 
-You channel raw elemental power. Choose one of Intelligence, Wisdom, or
-Charisma to be your spellcasting ability for sorcerer features. Your
-spell attack bonus is your spellcasting ability modifier + proficiency
-bonus. Your spell save DC is 8 + your spellcasting ability modifier +
-your proficiency bonus.
+You channel raw elemental power. Your spell attack bonus is your Magic
+Bonus. Your spell save DC is 8 + your Magic Bonus.
 
 \textbf{Mana Points.} Your magic is powered by mana, as shown in the
-Sorcerer Features table. You can spend a number of mana points equal to
-your proficiency bonus on any single turn. You regain up to 3 mana
-points when you finish a short rest, and all expended mana points when
-you finish a long rest.
+Sorcerer Features table. You can spend up to 2 mana points on any single
+turn and at level 9, this increases to 3 mana points per turn. You
+regain up to 3 mana points when you finish a short rest, and you regain
+all expended mana points when you finish a long rest.
 
 \textbf{Arcane Bolt.} As an action, make a ranged attack against a
-target within 120 feet. On a hit, the target takes 1d10 + your
-spellcasting modifier damage. The damage type is fire, cold, or
-lightning, matching your Sorcerous Specialty.
+target within 120 feet. On a hit, the target takes 1d12 + your Damage
+Bonus. The damage type is fire, cold, or lightning, matching your
+Sorcerous Specialty.
 
 Before rolling the attack, you can spend 1 or more mana points to
-increase the damage by 1d10 per point spent. If you spend at least 1
+increase the damage by 1d12 per point spent. If you spend at least 1
 mana point, the target takes half damage on a miss.
 
-At 9th level, the base damage increases to 2d10.
+At 9th level, the base damage increases to 2d12.
 
 \subsection{Level 1: Sorcerous
 Specialty}\label{level-1-sorcerous-specialty}
@@ -159,10 +196,6 @@ Specialty}\label{level-1-sorcerous-specialty}
 Choose Pyromancy, Cryomancy, or Electromancy. You gain abilities based
 on this choice, detailed at the end of this class description. You gain
 more abilities from your specialty as you gain levels.
-
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two abilities of your choice.
 
 \subsection{Level 3: Elemental Rune}\label{level-3-elemental-rune}
 
@@ -176,15 +209,17 @@ on this effect.
 The damage type is determined by your specialty, either fire, cold,
 lightning.
 
-\subsection{Level 5: Elemental
-Resistance}\label{level-5-elemental-resistance}
+\subsection{Level 5: Empowered Element}\label{level-5-empowered-element}
+
+The damage from your sorcery ignores an enemy's resistance to the
+associated damage type. If an enemy is immune to that damage type, treat
+them as resistant instead.
+
+\subsection{Level 7: Elemental
+Resistance}\label{level-7-elemental-resistance}
 
 You gain resistance to fire, cold, or lightning damage in accordance
 with your sorcerous specialty.
-
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
-
-You gain a +1 bonus to two abilities of your choice.
 
 \section{Sorcerous Specialty}\label{sorcerous-specialty}
 
@@ -212,8 +247,8 @@ You can choose to douse your hand on your turn without using an action.
 \subsubsection{Level 1: Gout of Flame}\label{level-1-gout-of-flame}
 
 As an action, you can make a ranged attack against up to three targets
-within 30 feet. On a hit, this attack does 1d6 + your spellcasting
-modifier fire damage. The damage increases to 2d6 at level 9.
+within 30 feet. On a hit, this attack does 1d6 + your Damage Bonus fire
+damage. The damage increases to 2d6 at level 9.
 
 You can expend mana points to increase the attacks' damage by 2d6 per
 point spent, and a target takes half damage on a miss. Spend these
@@ -229,10 +264,10 @@ Choose one of the features listed below.
 
 As an action, you can expend a mana point to cause a weapon you are
 wielding to become wreathed in flames. For the next 10 minutes, whenever
-you attack with the weapon it deals an additional 2d6 + your
-spellcasting modifier fire damage. The damage increases to 3d6 at level
-9. On the turn that you take this action, you may also attack with the
-weapon once without using an action.
+you attack with the weapon it deals an additional 2d6 + your Damage
+Bonus fire damage. The damage increases to 3d6 at level 9. On the turn
+that you take this action, you may also attack with the weapon once
+without using an action.
 
 \paragraph{Level 5: Cinder Cloud (Choice
 2)}\label{level-5-cinder-cloud-choice-2}
@@ -289,17 +324,17 @@ is reduced by 30 feet until the end of its next turn.
 
 As an action, you can touch a body of water and freeze a 5-foot cube of
 it. You can also touch a non-magical object, such as a door, and freeze
-it solid. Opening the door requires a Strength (Athletics) check as an
-action. The DC equals your spell save DC. You can unfreeze the target at
-any time without using an action.
+it solid. Opening the door requires a Strength check as an action. The
+DC equals your spell save DC. You can unfreeze the target at any time
+without using an action.
 
 \subsubsection{Level 1: Ice Shard}\label{level-1-ice-shard}
 
 As an action, you can make a ranged attack against a target within 60
-feet. On a hit, this attack does 1d8 + your spellcasting modifier cold
-damage and all other creatures within 5 feet of the target must make a
-Constitution saving throw, taking 1d8 cold damage on a failure. Both of
-these damage rolls increase to 2d8 at level 9.
+feet. On a hit, this attack does 1d8 + your Damage Bonus cold damage and
+all other creatures within 5 feet of the target must make a Constitution
+saving throw, taking 1d8 cold damage on a failure. Both of these damage
+rolls increase to 2d8 at level 9.
 
 You can expend mana points to increase both of the attacks' damage rolls
 by 1d8 per point spent, and a targets takes half damage on a miss or
@@ -395,8 +430,8 @@ still aloft.
 \subsubsection{Level 1: Chain Lightning}\label{level-1-chain-lightning}
 
 As an action, you can make a ranged attack against up to three targets
-within 60 feet. On a hit, this attack does 1d6 + your spellcasting
-modifier lightning damage. The damage increases to 2d6 at level 9.
+within 60 feet. On a hit, this attack does 1d6 + your Damage Bonus
+lightning damage. The damage increases to 2d6 at level 9.
 
 You can expend mana points to increase the attacks' damage by 2d6 per
 point spent, and a target takes half damage on a miss. Spend these
@@ -406,9 +441,9 @@ points before rolling your attacks.
 
 As an action, you can expend a mana point to make a melee attack against
 a creature within 30 feet using a conjured whip made of pure lightning.
-On a hit, this attack does 2d6 + your spellcasting modifier lightning
-damage and you can move the target 10 feet in any direction if they are
-size Medium or smaller.
+On a hit, this attack does 2d6 + your Damage Bonus lightning damage and
+you can move the target 10 feet in any direction if they are size Medium
+or smaller.
 
 At level 9, the damage increases to 4d6 and the whip can move Large
 targets.

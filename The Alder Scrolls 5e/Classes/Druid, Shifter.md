@@ -1,33 +1,46 @@
 # Druid Shifter
 
-## Core Druid Shifter Traits
-
 | **Primary Ability**            | Wisdom                                     |
 | ------------------------------ | ------------------------------------------ |
 | **Hit Points**                 | 1d6                                        |
 | **Saving Throw Proficiencies** | Intelligence, Wisdom                       |
-| **Skill Proficiencies**        | Choose 2 skills                            |
+| **Skill Proficiencies**        | Animal Handling, Nature, Survival          |
 | **Weapon Proficiencies**       | Choose 1 category                          |
 | **Starting Equipment**         | Padded Jacket, Robe, Staff, Thorny Circlet |
 
 ## Druid Shifter Features
 
-| Level | Proficiency | Class Features         |
-| ----- | ----------- | ---------------------- |
-| 1     | +2          | Wild Shape, Beast Bond |
-| 2     | +2          | —                      |
-| 3     | +2          | Ability Bonus          |
-| 4     | +2          | —                      |
-| 5     | +2          | —                      |
-| 6     | +2          | —                      |
-| 7     | +2          | Ability Bonus          |
-| 8     | +2          | —                      |
-| 9     | +3          | —                      |
-| 10    | +3          | —                      |
+| Level | Class Features                       |
+| ----- | ------------------------------------ |
+| 1     | Spellcasting, Wild Shape, Beast Bond |
+| 2     | —                                    |
+| 3     | —                                    |
+| 4     | —                                    |
+| 5     | —                                    |
+| 6     | —                                    |
+| 7     | —                                    |
+| 8     | —                                    |
+| 9     | —                                    |
+| 10    | —                                    |
+
+## Druid Shifter Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +2    |  +4   |  +4   |
+| 2     |    +5    |   +3   |   +2    |  +4   |  +4   |
+| 3     |    +5    |   +3   |   +3    |  +5   |  +4   |
+| 4     |    +6    |   +3   |   +3    |  +5   |  +4   |
+| 5     |    +7    |   +4   |   +3    |  +5   |  +5   |
+| 6     |    +7    |   +4   |   +3    |  +5   |  +5   |
+| 7     |    +7    |   +4   |   +4    |  +6   |  +5   |
+| 8     |    +7    |   +4   |   +4    |  +6   |  +5   |
+| 9     |    +8    |   +5   |   +5    |  +7   |  +6   |
+| 10    |    +8    |   +5   |   +5    |  +7   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Druid Shifter spell list. Wisdom is your casting ability. You know two cantrips.
+You can cast spells from the Druid Shifter spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -37,14 +50,14 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 | Level | 1   | 2   | 3   |
 | ----- | --- | --- | --- |
-| 1     | 2   | –   | –   |
-| 2     | 2   | –   | –   |
+| 1     | 1   | –   | –   |
+| 2     | 1   | –   | –   |
 | 3     | 2   | –   | –   |
 | 4     | 2   | –   | –   |
 | 5     | 3   | –   | –   |
 | 6     | 3   | –   | –   |
-| 7     | 3   | –   | –   |
-| 8     | 3   | –   | –   |
+| 7     | 4   | –   | –   |
+| 8     | 4   | –   | –   |
 | 9     | 4   | 2   | –   |
 | 10    | 4   | 2   | –   |
 
@@ -52,27 +65,19 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 As an action, you can transform into a beast you have seen. While transformed, you use the beast's listed statistics. For any statistics not listed, you retain your normal stat. If you are reduced to 0 hit points while in your beast form, you return to your human form with the number of hit points you had prior to transforming. You then take any excess damage dealt by the attack that reduced you to 0 hit points. You can't cast spells while transformed.
 
-You can remain transformed for up to 1 hour, and you can transform back as an action. Once you use this feature, you can't use it again until you finish a short rest.
+You can remain transformed as long as you desire, and you can transform back as an action. Once you use this feature, you can't use it again until you finish a short rest.
 
 Several beast forms are detailed at the bottom of the class description. A form requires the Druid Shifter be a certain level to transform into them. When you transform, any non-metal items you are wearing or carrying can meld into your new form, while metallic items drop to the ground.
 
 ## Level 1: Beast Bond
 
-Your druidic magic has taught you how to perform a ritual that will grant you the ability to speak with animals. You must perform a ritual that takes 1 minute in order to activate this ability, which then lasts for 1 hour.
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
+Your druidic magic has taught you how to perform a ritual that allows you to speak with animals. You must perform a ritual that takes 1 minute in order to activate this feature, which then lasts for 1 hour.
 
 ## Wild Shape Forms
 
 Each form lists a level. You can only transform into a form whose level is less than or equal to your Druid Shifter level.
 
-**Damage.** The feature lists the damage dice an attack uses. You also may add the form's Strength or Dexterity modifier to the roll, whichever is higher.
+**Damage.** The feature lists the damage dice and bonus that an attack uses. You retain your normal accuracy bonus for attack rolls.
 
 **Saving Throws.** The saving throw DC of your beast form features is 8 + your Magic Bonus.
 
@@ -82,21 +87,23 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 >***Level 1 Form***
 
-|     Stat     | Value  |
-| :----------: | :----: |
-|      HP      |   11   |
-|      AC      |   12   |
-|    Speed     | 40 ft. |
-|     Size     | Medium |
-|   Strength   |   +2   |
-|  Dexterity   |   +2   |
-| Constitution |   +1   |
+|      Stat      |  Value  |
+| :------------: | :-----: |
+|       HP       |   11    |
+|       AC       |   12    |
+|     Speed      | 40 ft.  |
+|      Size      | Medium  |
+|    Strength    | 14 (+2) |
+|   Dexterity    | 14 (+2) |
+|  Constitution  | 12 (+1) |
 
 **Prowling Hunter.** You have advantage on Perception and Stealth checks.
 
 **Perfect Senses.** As an action on your turn, you can hone your senses. For the next minute, you can see invisible objects and creatures and detect hidden creatures that are within 30 feet of you. This benefit applies only while in this form.
 
-**Bite.** Your bite does 1d8 piercing damage.
+**Bite.** Your bite does 1d8 + your Damage Bonus piercing damage.
+
+**Multiattack.** At Druid level 5, you can attack with your bite twice.
 
 ---
 
@@ -110,13 +117,13 @@ Each form lists a level. You can only transform into a form whose level is less 
 |      AC      |          13          |
 |    Speed     | 20 ft., climb 20 ft. |
 |     Size     |         Tiny         |
-|   Strength   |          -3          |
-|  Dexterity   |          +3          |
-| Constitution |          0           |
+|   Strength   |        4 (-3)        |
+|  Dexterity   |       16 (+3)        |
+| Constitution |       10 (+0)        |
 
 **Sewer Sneak.** You have advantage on Stealth checks and have expertise with them.
 
-**Bite.** Your bite does 1d4 piercing damage.
+**Bite.** Your bite does 1d4 + half your Damage Bonus piercing damage.
 
 ---
 
@@ -130,13 +137,13 @@ Each form lists a level. You can only transform into a form whose level is less 
 |      AC      |         15         |
 |    Speed     | 5 ft., swim 40 ft. |
 |     Size     |        Tiny        |
-|   Strength   |         -3         |
-|  Dexterity   |         +4         |
-| Constitution |         0          |
+|   Strength   |       4 (-3)       |
+|  Dexterity   |      18 (+4)       |
+| Constitution |      10 (+0)       |
 
 **Aquatic.** You can breathe water.
 
-**Bite.** Your bite does 1 piercing damage.
+**Bite.** Your bite does piercing damage equal to your Damage Bonus.
 
 ---
 
@@ -150,11 +157,11 @@ Each form lists a level. You can only transform into a form whose level is less 
 |      AC      |         15         |
 |    Speed     | 10 ft., fly 60 ft. |
 |     Size     |        Tiny        |
-|   Strength   |         -3         |
-|  Dexterity   |         +4         |
-| Constitution |         0          |
+|   Strength   |       4 (-3)       |
+|  Dexterity   |      18 (+4)       |
+| Constitution |      10 (+0)       |
 
-**Talons.** Your talons do 1d4 slashing damage.
+**Talons.** Your talons do 1d4 + your Damage Bonus slashing damage.
 
 ---
 
@@ -172,13 +179,13 @@ Each form lists a level. You can only transform into a form whose level is less 
 |  Dexterity   |   +1   |
 | Constitution |   +2   |
 
-**Roaring Guardian.** Once per short rest, you can use an action to regain 2d6 + your spellcasting modifier hit points and goad hostile creatures within 15 feet of you for 1 round.
+**Roaring Guardian.** Once per short rest, you can use an action to regain 2d6 + your Magic Bonus hit points and goad hostile creatures within 15 feet of you for 1 round.
 
-**Bite.** Your bite does 2d6 piercing damage.
+**Bite.** Your bite does 2d6 + your Damage Bonus piercing damage.
 
-**Claws.** Your claws do 1d8 slashing damage.
+**Claws.** Your claws do 1d8 + your Damage Bonus slashing damage.
 
-**Multiattack.** As an attack action, you can attack with your bite and your claws. At level 9, you can bite once and attack with your claws twice.
+**Multiattack.** As an attack action, you can attack with your bite and your claws. At Druid level 9, you can bite once and attack with your claws twice.
 
 ---
 
@@ -198,9 +205,9 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 **Relentless Hunter.** Once per short rest, you can move up to twice your speed without provoking opportunity attacks, and attacks against you have disadvantage until the start of your next turn.
 
-**Bite.** Your bite does 4d6 piercing damage.
+**Bite.** Your bite does 4d6 + your Damage Bonus piercing damage.
 
-**Claws.** Your claws do 1d10 slashing damage.
+**Claws.** Your claws do 1d10 + your Damage Bonus slashing damage.
 
 **Multiattack.** As an attack action, you can attack with your bite and your claws.
 
@@ -263,9 +270,9 @@ You receive an omen from mystical forces about the results of a course of action
 
 **Range:** Touch
 
-A creature you touch regains 2d8 + your spellcasting bonus hit points.
+A creature you touch regains 2d6 + your Magic Bonus hit points.
 
-The healing increases to 4d8 + your spellcasting bonus if you use a level 2 slot and 6d8 + your spellcasting bonus if you use a level 3 slot.
+The healing increases to 4d6 + your Magic Bonus if you use a level 2 slot and 6d6 + your Magic Bonus if you use a level 3 slot.
 
 ---
 
@@ -365,7 +372,7 @@ This spell repairs a single break or tear in an object you touch. If the break o
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 20 feet until after its next turn.
 
-The damage increases to 2d8 cold damage at level 5 and 3d8 cold damage at level 9.
+The damage increases to 2d8 cold damage at Druid level 5 and 3d8 cold damage at Druid level 9.
 
 ---
 
@@ -409,7 +416,7 @@ Choose a living creature within range that has 0 hit points. It regains 1 hit po
 
 The ground in a 20-foot radius centered on a point within range twists and sprouts hard spikes and thorns. The area becomes difficult terrain for the duration. When a creature moves into or within the area, it takes 2d4 piercing damage for every 5 feet it travels.
 
-The transformation of the ground is camouflaged to look natural. Any creature that can't see the area at the time the spell is cast must make a Wisdom (Perception) check against your spell save DC to recognize the terrain as hazardous before entering it.
+The transformation of the ground is camouflaged to look natural. Any creature that can't see the area at the time the spell is cast must make a Perception check against your spell save DC to recognize the terrain as hazardous before entering it.
 
 ---
 
@@ -421,7 +428,7 @@ The transformation of the ground is camouflaged to look natural. Any creature th
 
 A vine or whip you are holding becomes covered in magical vines and thorns and grows to 30 feet in length. Make a melee spell attack against a target within range. If the attack hits, the creature takes 1d6 piercing damage, and if the creature is Large or smaller, you pull the creature up to 10 feet closer to you.
 
-The damage increases to 2d6 at level 5 and 3d6 at level 9.
+The damage increases to 2d6 at Druid level 5 and 3d6 at Druid level 9.
 
 ---
 

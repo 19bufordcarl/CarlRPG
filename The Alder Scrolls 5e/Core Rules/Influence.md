@@ -4,7 +4,7 @@ You urge a creature to do something. Describe or roleplay how you're communicati
 
 ## Skills
 
-Influence usually uses Charisma and one of the following skills:
+Influence usually uses one of the following skills:
 
 - **Animal Handling** allows you to sway a beast or a creature of similar intelligence.
 - **Deception** allows you to trick a creature.
@@ -12,7 +12,7 @@ Influence usually uses Charisma and one of the following skills:
 - **Performance** is useful for manipulating crowds or creating distractions.
 - **Persuasion** uses reason and logic to sway a creature.
 
-The DM determines the appropriate ability and skill based on the situation.
+The DM determines the appropriate skill based on the situation.
 
 ## Traits
 

@@ -1,7 +1,5 @@
 # Wizard
 
-## Core Wizard Traits
-
 | **Primary Ability**            | Intelligence                          |
 | ------------------------------ | ------------------------------------- |
 | **Hit Points**                 | 1d4                                   |

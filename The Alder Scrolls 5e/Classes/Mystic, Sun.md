@@ -1,7 +1,5 @@
 # Sun Mystic
 
-## Core Sun Mystic Traits
-
 | **Primary Ability**            | Charisma                                      |
 | ------------------------------ | --------------------------------------------- |
 | **Hit Points**                 | 1d6                                           |
@@ -12,22 +10,37 @@
 
 ## Sun Mystic Features
 
-| Level | Proficiency | Class Features             |
-| ----- | ----------- | -------------------------- |
-| 1     | +2          | Spellcasting, Radiant Aura |
-| 2     | +2          | —                          |
-| 3     | +2          | Ability Bonus              |
-| 4     | +2          | —                          |
-| 5     | +2          | —                          |
-| 6     | +2          | —                          |
-| 7     | +2          | Ability Bonus              |
-| 8     | +2          | —                          |
-| 9     | +3          | —                          |
-| 10    | +3          | —                          |
+| Level | Class Features             |
+| ----- | -------------------------- |
+| 1     | Spellcasting, Radiant Aura |
+| 2     | —                          |
+| 3     | —                          |
+| 4     | —                          |
+| 5     | —                          |
+| 6     | —                          |
+| 7     | —                          |
+| 8     | —                          |
+| 9     | —                          |
+| 10    | —                          |
+
+## Sun Mystic Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +2    |  +5   |  +4   |
+| 2     |    +5    |   +3   |   +2    |  +5   |  +4   |
+| 3     |    +5    |   +3   |   +3    |  +6   |  +4   |
+| 4     |    +6    |   +4   |   +3    |  +6   |  +4   |
+| 5     |    +6    |   +4   |   +3    |  +6   |  +5   |
+| 6     |    +6    |   +4   |   +3    |  +6   |  +5   |
+| 7     |    +6    |   +4   |   +4    |  +7   |  +5   |
+| 8     |    +7    |   +5   |   +4    |  +7   |  +5   |
+| 9     |    +8    |   +5   |   +4    |  +8   |  +6   |
+| 10    |    +8    |   +5   |   +4    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Sun Mystic spell list. Charisma is your casting ability. You know two cantrips.
+You can cast spells from the Sun Mystic spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -52,15 +65,7 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 You gain the Light cantrip.
 
-When you cast the cantrip, it sheds bright sunlight rather than dim light. On your turn, you add your Charisma bonus to weapon damage rolls against targets in the spell's area. If the target is undead, that bonus increases to your Charisma modifier + your level.
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
+When you cast the cantrip, it sheds bright sunlight rather than dim light. On your turn, you add your Damage Bonus twice to weapon damage rolls against targets in the spell's area. If the target is undead, you also add your experience level to these rolls.
 
 ## Sun Mystic Spells
 
@@ -140,7 +145,7 @@ You bless up to three creatures within range. A blessed creature adds 1d4 to the
 
 You send a bolt of scintillating, chromatic energy at a foe. Make a ranged attack against the target. On a hit, the target takes 1d8 radiant damage and you are invisible to it for 1d3 rounds.
 
-The damage increases to 2d8 radiant damage at level 5 and 3d8 radiant damage at level 9.
+The damage increases to 2d8 radiant damage at Mystic level 5 and 3d8 radiant damage at Mystic level 9.
 
 ---
 
@@ -162,9 +167,9 @@ If a creature fails the save, it is blinded for 1 round.
 
 **Range:** Touch
 
-A creature you touch regains 2d8 + your spellcasting bonus hit points.
+A creature you touch regains 2d6 + your Magic Bonus hit points.
 
-The healing increases to 4d8 + your spellcasting bonus if you use a level 2 slot and 6d8 + your spellcasting bonus if you use a level 3 slot.
+The healing increases to 4d6 + your Magic Bonus if you use a level 2 slot and 6d6 + your Magic Bonus if you use a level 3 slot.
 
 ---
 
@@ -174,7 +179,7 @@ The healing increases to 4d8 + your spellcasting bonus if you use a level 2 slot
 
 **Range:** 120 feet
 
-Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell's level). On a successful check, the spell ends.
+Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make a check using your Magic Bonus (DC 15 plus that spell's level). On a successful check, the spell ends.
 
 ---
 
@@ -246,7 +251,7 @@ You touch a creature. If that creature died within the last minute, it returns t
 
 Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage.
 
-The damage increases to 2d8 radiant damage at level 5 and 3d8 radiant damage at level 9.
+The damage increases to 2d8 radiant damage at Mystic level 5 and 3d8 radiant damage at Mystic level 9.
 
 ---
 
@@ -320,8 +325,6 @@ You manifest a minor wonder within range. You can create minor illusions, alter 
 
 **Range:** Self
 
-Guided by a flash of magical insight, you make one attack with a weapon.
+Guided by a flash of magical insight, you make one attack with a weapon. If the attack deals damage, it can be Radiant damage or the weapon's normal damage type, your choice.
 
-The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity.
-
-You deal an additional 1d6 radiant damage with this attack at level 5 and 2d6 radiant damage at level 9.
+You deal an additional 1d6 radiant damage with this attack at Mystic level 5 and 2d6 radiant damage at Mystic level 9.

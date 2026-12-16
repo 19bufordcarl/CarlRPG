@@ -1,33 +1,46 @@
 # Druid Sage
 
-## Core Druid Sage Traits
-
 | **Primary Ability**            | Intelligence                               |
 | ------------------------------ | ------------------------------------------ |
 | **Hit Points**                 | 1d4                                        |
 | **Saving Throw Proficiencies** | Intelligence, Wisdom                       |
-| **Skill Proficiencies**        | Choose 2 skills                            |
+| **Skill Proficiencies**        | Animal Handling, Medicine, Nature          |
 | **Weapon Proficiencies**       | Choose 1 category                          |
 | **Starting Equipment**         | Padded Jacket, Robe, Staff, Thorny Circlet |
 
 ## Druid Sage Features
 
-| Level | Proficiency | Class Features                           |
-| ----- | ----------- | ---------------------------------------- |
-| 1     | +2          | Spellcasting, Sage of Nature, Beast Bond |
-| 2     | +2          | —                                        |
-| 3     | +2          | Ability Bonus, Defender of Nature        |
-| 4     | +2          | —                                        |
-| 5     | +2          | —                                        |
-| 6     | +2          | —                                        |
-| 7     | +2          | Ability Bonus                            |
-| 8     | +2          | —                                        |
-| 9     | +3          | —                                        |
-| 10    | +3          | —                                        |
+| Level | Class Features                           |
+| ----- | ---------------------------------------- |
+| 1     | Spellcasting, Sage of Nature, Beast Bond |
+| 2     | —                                        |
+| 3     | Defender of Nature                       |
+| 4     | —                                        |
+| 5     | —                                        |
+| 6     | —                                        |
+| 7     | —                                        |
+| 8     | —                                        |
+| 9     | —                                        |
+| 10    | —                                        |
+
+## Druid Sage Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +3    |   +1   |   +1    |  +5   |  +4   |
+| 2     |    +3    |   +1   |   +1    |  +5   |  +4   |
+| 3     |    +3    |   +1   |   +2    |  +6   |  +4   |
+| 4     |    +3    |   +1   |   +2    |  +6   |  +4   |
+| 5     |    +4    |   +2   |   +2    |  +6   |  +5   |
+| 6     |    +4    |   +2   |   +2    |  +6   |  +5   |
+| 7     |    +4    |   +2   |   +3    |  +7   |  +5   |
+| 8     |    +4    |   +2   |   +3    |  +7   |  +5   |
+| 9     |    +5    |   +3   |   +3    |  +8   |  +6   |
+| 10    |    +5    |   +3   |   +3    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Druid Sage spell list. Intelligence is your casting ability. You know two cantrips.
+You can cast spells from the Druid Sage spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -50,23 +63,15 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 ## Level 1: Sage of Nature
 
-As a Druid Sage, you know a variety of secret rites and rituals to help mortals coexist with the natural world. You gain proficiency with the nature skill, you gain expertise if you are already proficient with that skill. You also gain the druidcraft cantrip.
+As a Druid Sage, you know a variety of secret rites and rituals to help mortals coexist with the natural world. You gain the druidcraft cantrip.
 
 ## Level 1: Beast Bond
 
-Your druidic magic has taught you how to perform a ritual that will grant you the ability to speak with animals. You must perform a ritual that takes 1 minute in order to activate this ability, which then lasts for 1 hour.
+Your druidic magic has taught you how to perform a ritual that allows you to speak with animals. You must perform a ritual that takes 1 minute in order to activate this feature, which then lasts for 1 hour.
 
 ## Level 3: Defender of Nature
 
-You add both your Wisdom and your Intelligence modifier to the damage you deal with any Druid cantrip.
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
+You add your Damage Bonus to the damage you deal with any Druid cantrip.
 
 ## Druid Sage Spells
 
@@ -136,9 +141,9 @@ You receive an omen from mystical forces about the results of a course of action
 
 **Range:** Touch
 
-A creature you touch regains 2d8 + your spellcasting bonus hit points.
+A creature you touch regains 2d6 + your Magic Bonus hit points.
 
-The healing increases to 4d8 + your spellcasting bonus if you use a level 2 slot and 6d8 + your spellcasting bonus if you use a level 3 slot.
+The healing increases to 4d6 + your Magic Bonus if you use a level 2 slot and 6d6 + your Magic Bonus if you use a level 3 slot.
 
 ---
 
@@ -262,7 +267,7 @@ This spell repairs a single break or tear in an object you touch. If the break o
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 20 feet until after its next turn.
 
-The damage increases to 2d8 cold damage at level 5 and 3d8 cold damage at level 9.
+The damage increases to 2d8 cold damage at Druid level 5 and 3d8 cold damage at Druid level 9.
 
 ---
 
@@ -316,7 +321,7 @@ Choose a living creature within range that has 0 hit points. It regains 1 hit po
 
 The ground in a 20-foot radius centered on a point within range twists and sprouts hard spikes and thorns. The area becomes difficult terrain for the duration. When a creature moves into or within the area, it takes 2d4 piercing damage for every 5 feet it travels.
 
-The transformation of the ground is camouflaged to look natural. Any creature that can't see the area at the time the spell is cast must make a Wisdom (Perception) check against your spell save DC to recognize the terrain as hazardous before entering it.
+The transformation of the ground is camouflaged to look natural. Any creature that can't see the area at the time the spell is cast must make a Perception check against your spell save DC to recognize the terrain as hazardous before entering it.
 
 ---
 
@@ -328,7 +333,7 @@ The transformation of the ground is camouflaged to look natural. Any creature th
 
 A vine or whip you are holding becomes covered in magical vines and thorns and grows to 30 feet in length. Make a melee spell attack against a target within range. If the attack hits, the creature takes 1d6 piercing damage, and if the creature is Large or smaller, you pull the creature up to 10 feet closer to you.
 
-The damage increases to 2d6 at level 5 and 3d6 at level 9.
+The damage increases to 2d6 at Druid level 5 and 3d6 at Druid level 9.
 
 ---
 

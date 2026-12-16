@@ -11,8 +11,6 @@ endart-caption: Legends say the magic of healing was the first learned by mortal
 
 # Life Mystic
 
-## Core Life Mystic Traits
-
 | **Primary Ability**            | Wisdom                                                |
 | ------------------------------ | ----------------------------------------------------- |
 | **Hit Points**                 | 1d6                                                   |
@@ -23,22 +21,37 @@ endart-caption: Legends say the magic of healing was the first learned by mortal
 
 ## Life Mystic Features
 
-| Level | Proficiency | Class Features            |
-| ----- | ----------- | ------------------------- |
-| 1     | +2          | Spellcasting, Turn Undead |
-| 2     | +2          | —                         |
-| 3     | +2          | Ability Bonus             |
-| 4     | +2          | —                         |
-| 5     | +2          | —                         |
-| 6     | +2          | —                         |
-| 7     | +2          | Ability Bonus             |
-| 8     | +2          | —                         |
-| 9     | +3          | —                         |
-| 10    | +3          | —                         |
+| Level | Class Features            |
+| ----- | ------------------------- |
+| 1     | Spellcasting, Turn Undead |
+| 2     | —                         |
+| 3     | —                         |
+| 4     | —                         |
+| 5     | —                         |
+| 6     | —                         |
+| 7     | —                         |
+| 8     | —                         |
+| 9     | —                         |
+| 10    | —                         |
+
+## Life Mystic Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +3    |  +5   |  +4   |
+| 2     |    +5    |   +3   |   +3    |  +5   |  +4   |
+| 3     |    +5    |   +3   |   +3    |  +6   |  +4   |
+| 4     |    +5    |   +3   |   +3    |  +6   |  +4   |
+| 5     |    +5    |   +3   |   +4    |  +6   |  +5   |
+| 6     |    +5    |   +3   |   +4    |  +6   |  +5   |
+| 7     |    +6    |   +4   |   +4    |  +7   |  +5   |
+| 8     |    +6    |   +4   |   +4    |  +7   |  +5   |
+| 9     |    +7    |   +4   |   +5    |  +8   |  +6   |
+| 10    |    +7    |   +4   |   +5    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Life Mystic spell list. Wisdom is your casting ability. You know two cantrips.
+You can cast spells from the Life Mystic spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -61,19 +74,11 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 ## Level 1: Turn Undead
 
-As an action, you present your sacred symbol. All undead within 30 feet of you must make Wisdom saves opposed by your Wisdom check. If they fail, they are frightened of you for 1 minute or until they take damage. If they succeed, they are immune to your use of this feature for the next 24 hours.
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
+As an action, you present your sacred symbol. All undead within 30 feet of you must make Wisdom saves opposed by your Magic Bonus check. If they fail, they are frightened of you for 1 minute or until they take damage. If they succeed, they are immune to your use of this feature for the next 24 hours.
 
 ## Life Mystic Spells
 
-The tables are numbered for random spell selection.
+The tables are numbered to allow quick generation of spells known for a new character.
 
 ### Cantrips
 
@@ -171,9 +176,9 @@ You can use a higher-level spell slot to cast this spell. A level 2 slot allows 
 
 **Range:** Touch
 
-A creature you touch regains 2d8 + your spellcasting bonus hit points.
+A creature you touch regains 2d6 + your Magic Bonus hit points.
 
-The healing increases to 4d8 + your spellcasting bonus if you use a level 2 slot and 6d8 + your spellcasting bonus if you use a level 3 slot.
+The healing increases to 4d6 + your Magic Bonus if you use a level 2 slot and 6d6 + your Magic Bonus if you use a level 3 slot.
 
 ---
 
@@ -195,7 +200,7 @@ You see the presence of magical effects within 30 feet on objects that are visib
 
 **Range:** 120 feet
 
-Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell's level). On a successful check, the spell ends.
+Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make a check using your Magic Bonus (DC 15 plus that spell's level). On a successful check, the spell ends.
 
 ---
 
@@ -311,7 +316,7 @@ You touch a creature. If that creature died within the last minute, it returns t
 
 Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage.
 
-The damage increases to 2d8 radiant damage at level 5 and 3d8 radiant damage at level 9.
+The damage increases to 2d8 radiant damage at Mystic level 5 and 3d8 radiant damage at Mystic level 9.
 
 ---
 
@@ -361,7 +366,7 @@ The dead often demand a service in return for the information they provide. If y
 
 **Duration:** Concentration, up to 1 minute
 
-You conjure a floating, spectral weapon that appears within range in a space of your choice, and you can immediately make one melee spell attack against one creature within 5 feet of it. On a hit, the target takes force damage equal to 2d6 plus your spellcasting ability modifier.
+You conjure a floating, spectral weapon that appears within range in a space of your choice, and you can immediately make one melee spell attack against one creature within 5 feet of it. On a hit, the target takes force damage equal to 2d6 plus your Damage Bonus.
 
 On your later turns, you can move the force up to 20 feet and repeat the attack against a creature within 5 feet of it.
 
@@ -401,11 +406,9 @@ You manifest a minor wonder within range. You can create minor illusions, alter 
 
 **Range:** Self
 
-Guided by a flash of magical insight, you make one attack with a weapon.
+Guided by a flash of magical insight, you make one attack with a weapon. If the attack deals damage, it can be Radiant damage or the weapon's normal damage type, your choice.
 
-The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity.
-
-You deal an additional 1d6 radiant damage with this attack at level 5 and 2d6 radiant damage at level 9.
+You deal an additional 1d6 radiant damage with this attack at Mystic level 5 and 2d6 radiant damage at Mystic level 9.
 
 ---
 

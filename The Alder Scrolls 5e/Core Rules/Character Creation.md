@@ -18,20 +18,28 @@ Use the following steps to create a character.
 
 ## Determine Abilities
 
-Roll six d6s and allocate each die to a different ability, choosing how to allocate them or doing it at random. Use the table below to determine their abilities. Then allocate 2 points to your abilities, with each point granting +1. You can allocate both points to the same ability for a +2 bonus.
+Roll four d6s and record the total of the highest three dice. Do this five more times, so you have six numbers. Once you've generated six scores, assign them to Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma. Fill in the ability modifiers as well. The table below maps the rolled ability score to its modifier.
 
-| d6  | Ability Score |
-| :-: | :-----------: |
-|  1  |      -1       |
-|  2  |      +0       |
-| 3-4 |      +1       |
-| 5-6 |      +2       |
+*Mathematically, the modifier is equal to the score minus 10 divided by 2 rounded down.*
 
-If you did not roll at least one 5 or 6 on your six d6 rolls, you may re-roll.
+| Score | Modifier |
+| :---: | :------: |
+|   3   |    −4    |
+|  4–5  |    −3    |
+|  6–7  |    −2    |
+|  8–9  |    −1    |
+| 10–11 |    +0    |
+| 12–13 |    +1    |
+| 14–15 |    +2    |
+| 16–17 |    +3    |
+| 18–19 |    +4    |
+|  20   |    +5    |
+
+High ability scores are not critical to an effective character and there will plenty of opportunity to increase them, so don't worry if you have some low rolls!
 
 ## Class
 
-Choose one of the available [Classes](Classes.md) that fits with your character's abilities.
+Choose one of the available [Classes](../../Core%20Rules/Classes.md) that fits your desired character concept.
 
 ## Ancestry
 
@@ -41,7 +49,7 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 **Nocturnal.** You have Darkvision with a range of 60 feet.
 
-**Claws.** You can use your claws as natural weapons for your Unarmed Strikes. They have the finesse property and you count as being proficient with them when attacking. They deal 1d6 slashing damage on a hit.
+**Claws.** You can use your claws as natural weapons for your Unarmed Strikes and you count as being proficient with them when attacking. They deal 1d6 slashing damage on a hit.
 
 ### Elf
 
@@ -55,7 +63,7 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 ### Human
 
-**Jack of all Trades.** Increase your proficiency bonus by +1.
+**Adaptable.** Increase one ability score by +2 and another by +1.
 
 ### Lizardfolk
 
@@ -75,24 +83,24 @@ You can pick one of the ancestries listed below. Your size is Medium and your cr
 
 You have decided to embark on a life of adventure. Why grind away at a mundane career when you can risk life and limb in search of treasures hidden in monster infested holes in the ground? You background grants a unique narrative benefit to your character that improves as you gain experience and levels.
 
-| Background | Benefit                                                                                                                                                                                                                                                                                     |
-|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Acolyte    | You are trained in the rites and rituals of a particular faith.                                                                                                                                                                                                                             |
-| Alchemist  | You know how to craft basic potions.                                                                                                                                                                                                                                                        |
-| Blacksmith | You know how to craft basic weapons and armor.                                                                                                                                                                                                                                              |
-| Healer     | You are trained in non-magical healing and herbalism.                                                                                                                                                                                                                                       |
-| Merchant   | You have various contacts for buying and selling goods.                                                                                                                                                                                                                                     |
-| Noble      | You have friends in high places and start with +100 gp.                                                                                                                                                                                                                                     |
-| Peasant    | You know various mundane skills such as carpentry, weaving, farming, etc.                                                                                                                                                                                                                   |
-| Scribe     | You are trained in various languages. Whenever you read or hear a language, you can make a DC 10 Intelligence check. On a success, you understand at least half of the words and meaning of the text or spoken words. If the result was a 20 or higher, you understand at least 90 percent. |
-| Soldier    | You are familiar with military strategy and logistics.                                                                                                                                                                                                                                      |
-| Traveler   | You are familiar with camping and navigation in the wilds.                                                                                                                                                                                                                                  |
+| Background | Benefit                                                                                                                                                                                                                                                                                |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Acolyte    | You are trained in the rites and rituals of a particular faith.                                                                                                                                                                                                                        |
+| Alchemist  | You know how to craft basic potions.                                                                                                                                                                                                                                                   |
+| Blacksmith | You know how to craft basic weapons and armor.                                                                                                                                                                                                                                         |
+| Healer     | You are trained in non-magical healing and herbalism.                                                                                                                                                                                                                                  |
+| Merchant   | You have various contacts for buying and selling goods.                                                                                                                                                                                                                                |
+| Noble      | You have friends in high places and start with +100 gp.                                                                                                                                                                                                                                |
+| Peasant    | You know various mundane skills such as carpentry, weaving, farming, etc.                                                                                                                                                                                                              |
+| Scribe     | You are trained in various languages. Whenever you read or hear a language, you can make a DC 10 History check. On a success, you understand at least half of the words and meaning of the text or spoken words. If the result was a 20 or higher, you understand at least 90 percent. |
+| Soldier    | You are familiar with military strategy and logistics.                                                                                                                                                                                                                                 |
+| Traveler   | You are familiar with camping and navigation in the wilds.                                                                                                                                                                                                                             |
 
 ### Skills
 
-Every background also lets you choose 4 skills that make sense with your background.
+Every background also lets you choose 2 skills that make sense with your background.
 
-**Expertise**. If you ever gain proficiency with skill you are already proficient with, you gain expertise with that skill instead, allowing you to add your proficiency bonus twice. If you would gain proficiency with a skill you already have expertise in, you can choose a different skill to gain proficiency with instead.
+**Expertise**. If you ever gain proficiency with skill you are already proficient with, you gain expertise with that skill instead, allowing you to roll with advantage. If you would gain proficiency with a skill you already have expertise in, you can choose a different skill to gain proficiency with instead.
 
 ### Languages
 
@@ -104,7 +112,7 @@ Common, Old Common, Common Sign Language, High Elvish, Dark Elvish, Wood Elvish,
 
 ## Star Sign
 
-Choose your [Star Sign](Star%20Signs.md), what constellation were you born under?
+Choose your [Star Sign](../../Core%20Rules/Star%20Signs.md), what constellation were you born under?
 
 ## Starter Packs
 

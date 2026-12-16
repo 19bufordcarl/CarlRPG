@@ -194,13 +194,13 @@ Some goods and services are rare, and the player characters cannot expect to fin
 
 ## Means of Travel
 
-| Vehicle               | Supply   | Cost    |
-| --------------------- | -------- | ------- |
-| Canoe (2 crew)        | Common   | 15 gp   |
-| Rowboat (4 crew)      | Common   | 30 gp   |
-| Sailing Boat (6 crew) | Uncommon | 75 gp   |
-| Cart (2 crew)         | Common   | 10 gp   |
-| Wagon (4 crew)        | Common   | 20 gp   |
+| Vehicle               | Supply   | Cost  |
+| --------------------- | -------- | ----- |
+| Canoe (2 crew)        | Common   | 15 gp |
+| Rowboat (4 crew)      | Common   | 30 gp |
+| Sailing Boat (6 crew) | Uncommon | 75 gp |
+| Cart (2 crew)         | Common   | 10 gp |
+| Wagon (4 crew)        | Common   | 20 gp |
 
 ## Hunting & Fishing
 

@@ -1,30 +1,45 @@
+<!-- latex: \onecolumn -->
+
 # Bard
 
-## Core Bard Traits
-
-| **Primary Ability**            | Charisma                                            |
-| ------------------------------ | --------------------------------------------------- |
-| **Hit Points**                 | 1d4                                                 |
-| **Saving Throw Proficiencies** | Dexterity, Charisma                                 |
-| **Skill Proficiencies**        | Choose 4 skills                                     |
-| **Musical Proficiencies**      | Choose 2 instruments                                |
-| **Weapon Proficiencies**       | Choose 2 categories                                 |
-| **Starting Equipment**         | Padded Jacket, Dagger, Sabre, 2 Musical Instruments |
+| **Saving Throws**        | Dexterity, Charisma                                   |
+| ------------------------ | ----------------------------------------------------- |
+| **Hit Points**           | 1d4                                                   |
+| **Skill Proficiencies**  | Performance + choose 4 skills + 2 musical instruments |
+| **Weapon Proficiencies** | Choose 2 categories                                   |
+| **Starting Equipment**   | Padded Jacket, Dagger, Sabre, 2 Musical Instruments   |
 
 ## Bard Features
 
-| Level | Proficiency | Charms | Class Features                                      |
-| ----- | ----------- | ------ | --------------------------------------------------- |
-| 1     | +2          | 2      | Bardic Influence, Bardic Inspiration, Bardic Charms |
-| 2     | +2          | 2      | —                                                   |
-| 3     | +2          | 2      | Ability Bonus                                       |
-| 4     | +2          | 3      | —                                                   |
-| 5     | +2          | 3      | Enhanced Charm                                      |
-| 6     | +2          | 4      | —                                                   |
-| 7     | +2          | 4      | Ability Bonus                                       |
-| 8     | +2          | 5      | —                                                   |
-| 9     | +3          | 5      | Masterful Charm                                     |
-| 10    | +3          | 5      | —                                                   |
+| Level | Charms | Class Features                                      |
+| ----- | ------ | --------------------------------------------------- |
+| 1     | 2      | Bardic Influence, Bardic Inspiration, Bardic Charms |
+| 2     | 2      | —                                                   |
+| 3     | 2      | —                                                   |
+| 4     | 3      | —                                                   |
+| 5     | 3      | Enhanced Charm                                      |
+| 6     | 4      | —                                                   |
+| 7     | 4      | —                                                   |
+| 8     | 5      | —                                                   |
+| 9     | 5      | Masterful Charm                                     |
+| 10    | 5      | —                                                   |
+
+## Bard Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +4    |   +3   |   +2    |  +5   |  +5   |
+| 2     |    +4    |   +3   |   +2    |  +5   |  +5   |
+| 3     |    +5    |   +3   |   +2    |  +6   |  +6   |
+| 4     |    +5    |   +3   |   +2    |  +6   |  +6   |
+| 5     |    +5    |   +4   |   +2    |  +6   |  +6   |
+| 6     |    +5    |   +4   |   +2    |  +6   |  +6   |
+| 7     |    +6    |   +4   |   +2    |  +7   |  +7   |
+| 8     |    +6    |   +4   |   +2    |  +7   |  +7   |
+| 9     |    +7    |   +4   |   +3    |  +8   |  +8   |
+| 10    |    +7    |   +4   |   +3    |  +8   |  +8   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Bardic Influence
 
@@ -34,7 +49,7 @@ People and creatures take a natural liking to you. When you roll initiative, you
 
 During combat, your singing and oration inspire others. On your turn, you gain Bardic Inspiration dice based on your level. When you gain the dice, you can keep them or give some or all of them to friendly creatures that can hear you. A creature can roll a Bardic Inspiration die and add the result as a bonus to an attack roll, a damage roll, or a saving throw. Dice must be spent before rolling the d20 or damage.
 
-All dice you gained on your last turn are lost at the start of your next turn when you regain your dice.
+The number of Bardic Inspiration dice you have is a maximum. When you gain dice at the start of your turn, you only gain dice up to your maximum. For example, if you are a level 5 Bard, you would have 3 dice. If you only gave 2 to other creatures on your last turn, on this turn you would only gain 2 dice, back to your maximum of 3.
 
 | Level | Bardic Inspiration Dice |
 | ----- | ----------------------- |
@@ -51,27 +66,19 @@ All dice you gained on your last turn are lost at the start of your next turn wh
 
 ## Level 1: Bardic Charms
 
-**Charms.** You pick up a strange mix of magic from your travels and studies called charms. These are a specific type of spell that do not have levels.
+**Charms.** You pick up a strange mix of magic from your travels and studies called charms. These are a specific type of spell that do not use slots or levels.
 
-**Saving Throws.** The saving throw DC of your Bard features is 8 + your Charisma modifier + your proficiency bonus.
+**Saving Throws.** The saving throw DC of your Bard features is 8 + your Magic Bonus.
 
-**Casting Charms.** As an action, you can attempt to cast a charm by making a Charisma check against its DC. If the charm calls for a saving throw, your spell save DC is 8 + your Charisma modifier + your proficiency bonus.
+**Casting Charms.** As an action, you can attempt to cast a charm by making a Magic Bonus check against its DC.
 
-**Learning Charms.** You start with 2 charms known. You gain new charms as you level up as denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
+**Learning Charms.** You start with 2 charms known. You gain new charms at the Bard levels denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
 
-**Magical Mishaps.** If you ever roll a critical failure on your Charisma check to cast a charm, it backfires. The DM decides the nature of the backfire, but the standard backfire is that if the charm targets a foe, it targets an ally instead and vice versa.
-
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
+**Magical Mishaps.** If you ever roll a critical failure on your check to cast a charm, it backfires. The DM decides the nature of the backfire, but the standard backfire is that if the charm targets a foe, it targets an ally instead and vice versa.
 
 ## Level 5: Enhanced Charm
 
-Choose one charm. You gain advantage on Charisma checks to cast that charm.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
+Choose one charm. You gain advantage on checks to cast that charm.
 
 ## Level 9: Masterful Charm
 
@@ -103,7 +110,7 @@ If the creature ends its turn in a space where it doesn't have line of sight to 
 
 You touch a creature and end one condition on it: blinded, paralyzed, or poisoned. If the creature has no such conditions, it heals 1d6 hit points per Bard level you have.
 
-On a failed Charisma check, the creature takes 1d6 necrotic damage instead and you cannot heal that creature until you finish a long rest.
+On a failed casting check, the creature takes 1d6 necrotic damage instead and you cannot heal that creature until you finish a long rest.
 
 ## Rally
 

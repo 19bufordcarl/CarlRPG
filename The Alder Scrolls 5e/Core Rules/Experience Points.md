@@ -18,6 +18,10 @@ The DM can award XP however they wish, but the system below is recommend for sta
 | Exceptional           |   d2 + 3   |
 | End of an arc         |   d6 + 5   |
 
+## Ability Scores
+
+At the end of each session, each player may select one ability score they wish to attempt to raise for their character. It must be something their character reasonably attempted or got better at in the prior session. In order to improve the ability score, the player rolls a d20. If the result is greater than the ability score, it increases by 1. Otherwise, it remains unchanged. This means a score cannot be raised above 20 in this way. Make sure to adjust the modifier accordingly.
+
 ## Narrative XP
 
 As the party reaches higher levels, the DM may gate the next level up behind achieving a certain magical artifact or other source of power in the narrative of the campaign. The exact nature of this requirement can vary, but players should generally expect gaining levels to require a justification in the fiction of the world. Until that requirement is met, as determined by the DM, a PC will wait at their max required XP amount being "ready" to level up when a moment presents itself in the narrative. On the opposite side, if the narrative presents a moment that makes sense for the PCs to level up early, the DM may allow them to level up immediately even if their XP is not high enough.

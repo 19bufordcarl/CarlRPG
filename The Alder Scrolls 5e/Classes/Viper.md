@@ -1,35 +1,48 @@
 # Viper
 
-## Core Viper Traits
-
-| **Primary Ability**            | Dexterity                                       |
-| ------------------------------ | ----------------------------------------------- |
-| **Hit Points**                 | 1d4                                             |
-| **Saving Throw Proficiencies** | Dexterity, Intelligence                         |
-| **Skill Proficiencies**        | Choose 4 skills                                 |
-| **Weapon Proficiencies**       | Choose 3 categories                             |
-| **Starting Equipment**         | Padded Jacket, 2 Daggers, Sabre, Poisoner's Kit |
+| **Primary Ability**            | Dexterity                                        |
+| ------------------------------ | ------------------------------------------------ |
+| **Hit Points**                 | 1d4                                              |
+| **Saving Throw Proficiencies** | Dexterity, Intelligence                          |
+| **Skill Proficiencies**        | Medicine, Stealth + choose 2 skills              |
+| **Weapon Proficiencies**       | Choose 3 categories                              |
+| **Starting Equipment**         | Studded Jacket, 2 Daggers, Sabre, Poisoner's Kit |
 
 ## Viper Features
 
-| Level | Proficiency | Class Features          |
-| ----- | ----------- | ----------------------- |
-| 1     | +2          | Poisoner, Smoke Bomb    |
-| 2     | +2          | —                       |
-| 3     | +2          | Ability Bonus, Ambusher |
-| 4     | +2          | —                       |
-| 5     | +2          | Exotic Venoms           |
-| 6     | +2          | —                       |
-| 7     | +2          | Ability Bonus           |
-| 8     | +2          | —                       |
-| 9     | +3          | Deadly Venom            |
-| 10    | +3          | —                       |
+| Level | Class Features       |
+| ----- | -------------------- |
+| 1     | Poisoner, Smoke Bomb |
+| 2     | —                    |
+| 3     | Ambusher             |
+| 4     | —                    |
+| 5     | Exotic Venoms        |
+| 6     | —                    |
+| 7     | —                    |
+| 8     | —                    |
+| 9     | Deadly Venom         |
+| 10    | —                    |
+
+## Viper Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +3    |  +3   |  +5   |
+| 2     |    +5    |   +3   |   +3    |  +3   |  +5   |
+| 3     |    +6    |   +4   |   +3    |  +3   |  +6   |
+| 4     |    +6    |   +4   |   +3    |  +3   |  +6   |
+| 5     |    +6    |   +4   |   +4    |  +4   |  +6   |
+| 6     |    +6    |   +4   |   +4    |  +4   |  +6   |
+| 7     |    +7    |   +5   |   +4    |  +4   |  +7   |
+| 8     |    +7    |   +5   |   +4    |  +4   |  +7   |
+| 9     |    +8    |   +5   |   +5    |  +5   |  +8   |
+| 10    |    +8    |   +5   |   +5    |  +5   |  +8   |
 
 ## Level 1: Poisoner
 
 You can use an action to mix a poison with your poisoner's kit and apply it to a weapon (or an arrow or similar ammunition) or a drink. The drink remains poisoned for 10 minutes. The weapon remains poisoned for 2 rounds.
 
-If the poison is ingested or the weapon hits a creature, the target must make a Constitution save opposed by your Intelligence check. On a failed save, the target takes damage based on your level. On a success, they take half damage.
+If the poison is ingested or the weapon hits a creature, the target must make a Constitution save opposed by your Medicine check. On a failed save, the target takes damage based on your level. On a success, they take half damage.
 
 | Level | Poison Damage |
 | ----- | ------------- |
@@ -45,10 +58,6 @@ You know how to formulate a make-shift smoke bomb. You can spend 1 minute creati
 
 As an action, you can throw a smoke bomb up to 60 feet, causing it to detonate and create a thick, billowing 20-foot radius sphere of fog that blocks sight.
 
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
 ## Level 3: Ambusher
 
 You have advantage on initiative rolls. If you surprise your enemies, you can take an extra action on your turn.
@@ -56,10 +65,6 @@ You have advantage on initiative rolls. If you surprise your enemies, you can ta
 ## Level 5: Exotic Venoms
 
 You have studied exotic creatures and know their weaknesses. Your poisons ignore resistance and immunity.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 9: Deadly Venom
 

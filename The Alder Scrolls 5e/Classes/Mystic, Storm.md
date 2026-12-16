@@ -1,7 +1,5 @@
 # Storm Mystic
 
-## Core Storm Mystic Traits
-
 | **Primary Ability**            | Charisma                             |
 | ------------------------------ | ------------------------------------ |
 | **Hit Points**                 | 1d6                                  |
@@ -12,22 +10,37 @@
 
 ## Storm Mystic Features
 
-| Level | Proficiency | Class Features |
-| ----- | ----------- | -------------- |
-| 1     | +2          | Spellcasting, Storm's Fury |
-| 2     | +2          | — |
-| 3     | +2          | Ability Bonus |
-| 4     | +2          | — |
-| 5     | +2          | Storm's Calm |
-| 6     | +2          | — |
-| 7     | +2          | Ability Bonus |
-| 8     | +2          | — |
-| 9     | +3          | Storm's Wrath |
-| 10    | +3          | — |
+| Level | Class Features             |
+| ----- | -------------------------- |
+| 1     | Spellcasting, Storm's Fury |
+| 2     | —                          |
+| 3     | —                          |
+| 4     | —                          |
+| 5     | Storm's Calm               |
+| 6     | —                          |
+| 7     | —                          |
+| 8     | —                          |
+| 9     | Storm's Wrath              |
+| 10    | —                          |
+
+## Storm Mystic Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +5    |   +3   |   +3    |  +5   |  +4   |
+| 2     |    +5    |   +3   |   +3    |  +5   |  +4   |
+| 3     |    +5    |   +3   |   +4    |  +6   |  +4   |
+| 4     |    +6    |   +4   |   +4    |  +6   |  +4   |
+| 5     |    +6    |   +4   |   +4    |  +6   |  +5   |
+| 6     |    +6    |   +4   |   +4    |  +6   |  +5   |
+| 7     |    +6    |   +4   |   +5    |  +7   |  +5   |
+| 8     |    +7    |   +5   |   +5    |  +7   |  +5   |
+| 9     |    +8    |   +5   |   +5    |  +8   |  +6   |
+| 10    |    +8    |   +5   |   +5    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Storm Mystic spell list. Charisma is your casting ability. You know two cantrips.
+You can cast spells from the Storm Mystic spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -54,17 +67,9 @@ Whenever a creature is within 5 feet of you, you can deal 1d8 lightning damage t
 
 The damage increases to 2d8 at level 9.
 
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
 ## Level 5: Storm's Calm
 
 You gain Resistance to lightning and thunder damage.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 9: Storm's Wrath
 
@@ -222,7 +227,7 @@ Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied 
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 20 feet until after its next turn.
 
-The damage increases to 2d8 cold damage at level 5 and 3d8 cold damage at level 9.
+The damage increases to 2d8 cold damage at Mystic level 5 and 3d8 cold damage at Mystic level 9.
 
 ---
 
@@ -258,7 +263,7 @@ No sound can be created within or pass through a 20-foot-radius sphere centered 
 
 You send a bolt of scintillating lightning energy at a foe. Make a ranged attack against the target. On a hit, the target takes 1d6 lightning damage and falls prone.
 
-The damage increases to 2d6 lightning damage at level 5 and 3d6 lightning damage at level 9.
+The damage increases to 2d6 lightning damage at Mystic level 5 and 3d6 lightning damage at Mystic level 9.
 
 ---
 

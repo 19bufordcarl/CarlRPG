@@ -42,12 +42,11 @@
 
 
 
+
 \clearpage
 \twocolumn
 
 \section{Rogue}\label{rogue}
-
-\subsection{Core Rogue Traits}\label{core-rogue-traits}
 
 \needspace{11\baselineskip}
 
@@ -55,8 +54,8 @@
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.3171}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6829}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.3133}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6867}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 \textbf{Primary Ability}
@@ -66,9 +65,9 @@ Dexterity
 \midrule\noalign{}
 \textbf{Hit Points} & 1d4 \\
 \textbf{Saving Throw Proficiencies} & Dexterity, Intelligence \\
-\textbf{Skill Proficiencies} & Choose 4 skills \\
+\textbf{Skill Proficiencies} & Choose 5 skills \\
 \textbf{Weapon Proficiencies} & Choose 3 categories \\
-\textbf{Starting Equipment} & Padded Jacket, Cloak, 2 Daggers, Sabre,
+\textbf{Starting Equipment} & Studded Jacket, Cloak, 2 Daggers, Sabre,
 Thieves' Tools \\
 \bottomrule\noalign{}
 \end{tabular}
@@ -83,28 +82,69 @@ Thieves' Tools \\
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1064}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2340}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6596}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1389}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8611}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Level
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Proficiency
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Class Features
 \end{minipage} \\
 \midrule\noalign{}
-1 & +2 & Sneak Attack, Roguish Archetype \\
-2 & +2 & --- \\
-3 & +2 & Cunning Action, Ability Bonus \\
-4 & +2 & --- \\
-5 & +2 & --- \\
-6 & +2 & --- \\
-7 & +2 & Ability Bonus \\
-8 & +2 & --- \\
-9 & +3 & Uncanny Dodge \\
-10 & +3 & --- \\
+1 & Sneak Attack, Roguish Archetype \\
+2 & --- \\
+3 & Cunning Action \\
+4 & --- \\
+5 & --- \\
+6 & --- \\
+7 & --- \\
+8 & --- \\
+9 & Uncanny Dodge \\
+10 & --- \\
+\bottomrule\noalign{}
+\end{tabular}
+\end{table}
+}
+
+\subsection{Rogue Bonuses}\label{rogue-bonuses}
+
+\needspace{20\baselineskip}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{table}[!htbp]
+\centering
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1944}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1389}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Damage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Defense
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Magic
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skill
+\end{minipage} \\
+\midrule\noalign{}
+1 & +5 & +3 & +3 & +2 & +5 \\
+2 & +5 & +3 & +3 & +2 & +5 \\
+3 & +6 & +4 & +3 & +2 & +6 \\
+4 & +6 & +4 & +3 & +2 & +6 \\
+5 & +6 & +4 & +4 & +3 & +6 \\
+6 & +6 & +4 & +4 & +3 & +6 \\
+7 & +7 & +5 & +4 & +3 & +7 \\
+8 & +7 & +5 & +4 & +3 & +7 \\
+9 & +8 & +5 & +5 & +4 & +8 \\
+10 & +8 & +5 & +5 & +4 & +8 \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
@@ -137,19 +177,13 @@ special set of abilities.
   choice and can cast one illusionist spell once per long rest. Each
   time you gain a level, you can swap those choices for different
   options. You use the rules for casting spells as per the illusionist
-  class.
+  class. Increase your Magic Bonus to be equal to your Skill Bonus.
 \item
   \textbf{Assassin.} You are a hired killer capable of felling even the
-  mightiest opponent with a single blow. You gain your Intelligence
-  modifier as a bonus to damage rolls. As a search action, you can study
-  a target within 30 feet. On your next turn, roll double the number of
-  sneak attack dice you normally roll.
-\item
-  \textbf{Bardic Apprentice.} You know how to play two musical
-  instruments and gain proficiency with the performance skill, you gain
-  expertise if you are already proficient with that skill. You can
-  figure out how to use magic items that would otherwise require
-  class-specific knowledge.
+  mightiest opponent with a single blow. Increase your Damage Bonus by
+  +3. As a search action, you can study a target within 30 feet. On your
+  next turn, roll double the number of sneak attack dice you normally
+  roll.
 \item
   \textbf{Con Artist.} You excel at adopting various disguises and
   personas to win trust. You have advantage on all checks made to
@@ -164,24 +198,17 @@ special set of abilities.
   proficient with a skill gained from this feature, you gain expertise
   with it. You also know how to navigate by the constellations.
 \item
-  \textbf{Thief.} You gain a bonus to Stealth checks equal to your
-  Intelligence modifier. If you are hidden and do anything on your turn
-  to reveal yourself, you can try to hide again that turn. Normally when
-  you reveal yourself you cannot try to hide again.
+  \textbf{Thief.} You gain proficiency with Stealth checks, if you are
+  already proficient you gain expertise. If you are hidden and do
+  anything on your turn to reveal yourself, you can try to hide again
+  that turn. Normally when you reveal yourself you cannot try to hide
+  again.
 \end{itemize}
 
 \subsection{Level 3: Cunning Action}\label{level-3-cunning-action}
 
 Once on your turn, you can dash, disengage, or hide without using your
 action.
-
-\subsection{Level 3: Ability Bonus}\label{level-3-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
-
-\subsection{Level 7: Ability Bonus}\label{level-7-ability-bonus}
-
-You gain a +1 bonus to two different abilities of your choice.
 
 \subsection{Level 9: Uncanny Dodge}\label{level-9-uncanny-dodge}
 

@@ -1,33 +1,46 @@
 # Moon Mystic
 
-## Core Moon Mystic Traits
-
-| **Primary Ability**            | Wisdom                                       |
-| ------------------------------ | -------------------------------------------- |
-| **Hit Points**                 | 1d6                                          |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                         |
-| **Skill Proficiencies**        | Choose 2 skills                              |
-| **Weapon Proficiencies**       | Choose 1 category                            |
-| **Starting Equipment**         | Breastplate, Handaxe, Dagger, Moonstone Ring |
+| **Primary Ability**            | Wisdom                                         |
+| ------------------------------ | ---------------------------------------------- |
+| **Hit Points**                 | 1d6                                            |
+| **Saving Throw Proficiencies** | Intelligence, Wisdom                           |
+| **Skill Proficiencies**        | Choose 2 skills                                |
+| **Weapon Proficiencies**       | Choose 1 category                              |
+| **Starting Equipment**         | Padded Jacket, Handaxe, Dagger, Moonstone Ring |
 
 ## Moon Mystic Features
 
-| Level | Proficiency | Class Features |
-| ----- | ----------- | -------------- |
-| 1     | +2          | Spellcasting, Shape Water, Lunar Navigation |
-| 2     | +2          | — |
-| 3     | +2          | Ability Bonus |
-| 4     | +2          | — |
-| 5     | +2          | Control Water |
-| 6     | +2          | — |
-| 7     | +2          | Ability Bonus |
-| 8     | +2          | — |
-| 9     | +3          | Lunar Shape |
-| 10    | +3          | — |
+| Level | Class Features                              |
+| ----- | ------------------------------------------- |
+| 1     | Spellcasting, Shape Water, Lunar Navigation |
+| 2     | —                                           |
+| 3     | —                                           |
+| 4     | —                                           |
+| 5     | Control Water                               |
+| 6     | —                                           |
+| 7     | —                                           |
+| 8     | —                                           |
+| 9     | Lunar Shape                                 |
+| 10    | —                                           |
+
+## Moon Mystic Bonuses
+
+| Level | Accuracy | Damage | Defense | Magic | Skill |
+| ----- | :------: | :----: | :-----: | :---: | :---: |
+| 1     |    +4    |   +2   |   +3    |  +5   |  +4   |
+| 2     |    +4    |   +2   |   +3    |  +5   |  +4   |
+| 3     |    +4    |   +2   |   +3    |  +6   |  +4   |
+| 4     |    +4    |   +2   |   +3    |  +6   |  +4   |
+| 5     |    +4    |   +2   |   +3    |  +6   |  +5   |
+| 6     |    +4    |   +2   |   +3    |  +6   |  +5   |
+| 7     |    +5    |   +3   |   +4    |  +7   |  +5   |
+| 8     |    +5    |   +3   |   +4    |  +7   |  +5   |
+| 9     |    +6    |   +3   |   +4    |  +8   |  +6   |
+| 10    |    +6    |   +3   |   +4    |  +8   |  +6   |
 
 ## Level 1: Spellcasting
 
-You can cast spells from the Moon Mystic spell list. Wisdom is your casting ability. You know two cantrips.
+You can cast spells from the Moon Mystic spell list using your Magic Bonus. You know two cantrips.
 
 You prepare a number of spells equal to your total number of spell slots. You may change your prepared spells after an extended period of downtime.
 
@@ -53,7 +66,7 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 As an action, choose a 5-foot cube of water you can see within 30 feet. You shape it in one of the following ways:
 
 - **Part.** You push the water aside, creating a 5-foot-wide, 5-foot-deep trench for 1 minute.
-- **Raise or Lower.** You raise or lower the water's level by up to 2 feet.
+- **Raise or Lower.** You raise or lower the water's height by up to 2 feet.
 - **Move.** You move the water up to 5 feet in any direction.
 - **Freeze.** You freeze a 5-foot square of the water's surface for 1 minute.
 
@@ -61,17 +74,9 @@ As an action, choose a 5-foot cube of water you can see within 30 feet. You shap
 
 You can see in moonlight as well as daylight and you can never lose your orientation as long as you can see the moon and stars.
 
-## Level 3: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
-
 ## Level 5: Control Water
 
 Your Shape Water feature improves to have a range of 120 feet and affect a cube of water up to 30 feet.
-
-## Level 7: Ability Bonus
-
-You gain a +1 bonus to two different abilities of your choice.
 
 ## Level 9: Lunar Shape
 
@@ -80,7 +85,7 @@ As an action, you can assume a fluid, moonlit form for 1 minute. While in this f
 - **Swim Speed.** A swim speed equal to your walking speed.
 - **Waterbreathing.** Can breathe water in addition to air.
 - **Fluid.** Can move through spaces as narrow as 1 inch.
-- **Frost Breath.** As an action, exhale a 30-foot-cone of freezing mist. Creatures in the area must make a Constitution save, taking 4d8 cold damage on a failure or half as much on a success.
+- **Frost Breath.** As an action, exhale a 30-foot-cone of freezing mist. Creatures in the area must make a Constitution save, taking 4d8 cold damage on a failure or half as much on a success. The save DC is equal to 8 + your Magic Bonus.
 
 Once you use this feature, you can't use it again until you finish a long rest.
 
@@ -90,12 +95,12 @@ The tables are numbered for random spell selection.
 
 ### Cantrips
 
-| d4 | Cantrip |
-| -- | ------- |
-| 1  | Light |
-| 2  | Minor Illusion |
-| 3  | Prestidigitation |
-| 4  | Ray of Frost |
+| d4  | Cantrip          |
+| --- | ---------------- |
+| 1   | Light            |
+| 2   | Minor Illusion   |
+| 3   | Prestidigitation |
+| 4   | Ray of Frost     |
 
 ### Level 1 Spells
 
@@ -160,9 +165,9 @@ You bless up to three creatures within range. A blessed creature adds 1d4 to the
 
 **Range:** Touch
 
-A creature you touch regains 2d8 + your spellcasting bonus hit points.
+A creature you touch regains 2d6 + your Magic Bonus hit points.
 
-The healing increases to 4d8 + your spellcasting bonus if you use a level 2 slot and 6d8 + your spellcasting bonus if you use a level 3 slot.
+The healing increases to 4d6 + your Magic Bonus if you use a level 2 slot and 6d6 + your Magic Bonus if you use a level 3 slot.
 
 ---
 
@@ -226,7 +231,9 @@ An object you touch sheds dim light in a 30-foot radius and Dim Light for an add
 
 **Duration:** 8 hours
 
-You touch a creature. Until the spell ends, the target can treat its AC as 13 + its Wisdom modifier. The spell ends if you cast it again.
+You touch a creature. Until the spell ends, the target has an AC of 13 if its AC is lower than that. The spell ends if you cast it again.
+
+If you cast this spell with a level 2 slot, the AC is 14, and with a level 3 slot the AC is 15.
 
 ---
 
@@ -240,7 +247,7 @@ You touch a creature. Until the spell ends, the target can treat its AC as 13 + 
 
 You create a sound or an image of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again.
 
-A creature can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC.
+A creature can determine that it is an illusion with a successful Investigation check against your spell save DC.
 
 **Sound.** If you create a sound, its volume can range from a whisper to a scream that can last up to the spell's duration.
 
@@ -284,7 +291,7 @@ You create a minor magical effect within range. You can light a torch, create a 
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 20 feet until after its next turn.
 
-The damage increases to 2d8 cold damage at level 5 and 3d8 cold damage at level 9.
+The damage increases to 2d8 cold damage at Mystic level 5 and 3d8 cold damage at Mystic level 9.
 
 ---
 
