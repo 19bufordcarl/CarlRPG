@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 19:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 22:42
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -302,15 +302,24 @@ Package pdfpages Warning: Option `nup' not set correctly.
 (pdfpages)                I will continue with `nup=1x2'. Please remember
 (pdfpages)                to set `nup' correctly when using `booklet'.
 
-<WitchZine.pdf, id=3, page=1, 614.295pt x 794.97pt>
+<WitchZine.pdf, id=3, page=8, 614.295pt x 794.97pt>
 File: WitchZine.pdf Graphic file (type pdf)
-<use WitchZine.pdf, page 1>
-Package pdftex.def Info: WitchZine.pdf , page1 used on input line 7.
+<use WitchZine.pdf, page 8>
+Package pdftex.def Info: WitchZine.pdf , page8 used on input line 7.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
 File: WitchZine.pdf Graphic file (type pdf)
-<use WitchZine.pdf, page 1>
-Package pdftex.def Info: WitchZine.pdf , page1 used on input line 7.
+<use WitchZine.pdf, page 8>
+Package pdftex.def Info: WitchZine.pdf , page8 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: WitchZine.pdf Graphic file (type pdf)
+<use WitchZine.pdf, page 8>
+Package pdftex.def Info: WitchZine.pdf , page8 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: WitchZine.pdf Graphic file (type pdf)
+<use WitchZine.pdf, page 8>
+Package pdftex.def Info: WitchZine.pdf , page8 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+<WitchZine.pdf, id=4, page=1, 614.295pt x 794.97pt>
 File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 1>
 Package pdftex.def Info: WitchZine.pdf , page1 used on input line 7.
@@ -320,12 +329,8 @@ File: WitchZine.pdf Graphic file (type pdf)
 Package pdftex.def Info: WitchZine.pdf , page1 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: WitchZine.pdf Graphic file (type pdf)
-<use WitchZine.pdf, page 1>
-Package pdftex.def Info: WitchZine.pdf , page1 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: WitchZine.pdf Graphic file (type pdf)
-<use WitchZine.pdf, page 1>
-Package pdftex.def Info: WitchZine.pdf , page1 used on input line 7.
+<use WitchZine.pdf, page 8>
+Package pdftex.def Info: WitchZine.pdf , page8 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 1>
@@ -335,8 +340,8 @@ Package pdftex.def Info: WitchZine.pdf , page1 used on input line 7.
 
 
  <./WitchZine.pdf{C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.m
-ap}>]
-<WitchZine.pdf, id=16, page=2, 614.295pt x 794.97pt>
+ap}> <./WitchZine.pdf>]
+<WitchZine.pdf, id=24, page=2, 614.295pt x 794.97pt>
 File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 2>
 Package pdftex.def Info: WitchZine.pdf , page2 used on input line 7.
@@ -345,7 +350,7 @@ File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 2>
 Package pdftex.def Info: WitchZine.pdf , page2 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<WitchZine.pdf, id=17, page=7, 614.295pt x 794.97pt>
+<WitchZine.pdf, id=25, page=7, 614.295pt x 794.97pt>
 File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 7>
 Package pdftex.def Info: WitchZine.pdf , page7 used on input line 7.
@@ -365,7 +370,7 @@ Package pdftex.def Info: WitchZine.pdf , page7 used on input line 7.
  [2
 
  <./WitchZine.pdf> <./WitchZine.pdf>]
-<WitchZine.pdf, id=28, page=6, 614.295pt x 794.97pt>
+<WitchZine.pdf, id=35, page=6, 614.295pt x 794.97pt>
 File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 6>
 Package pdftex.def Info: WitchZine.pdf , page6 used on input line 7.
@@ -374,7 +379,7 @@ File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 6>
 Package pdftex.def Info: WitchZine.pdf , page6 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<WitchZine.pdf, id=29, page=3, 614.295pt x 794.97pt>
+<WitchZine.pdf, id=36, page=3, 614.295pt x 794.97pt>
 File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 3>
 Package pdftex.def Info: WitchZine.pdf , page3 used on input line 7.
@@ -394,7 +399,7 @@ Package pdftex.def Info: WitchZine.pdf , page3 used on input line 7.
  [3
 
  <./WitchZine.pdf> <./WitchZine.pdf>]
-<WitchZine.pdf, id=42, page=4, 614.295pt x 794.97pt>
+<WitchZine.pdf, id=40, page=4, 614.295pt x 794.97pt>
 File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 4>
 Package pdftex.def Info: WitchZine.pdf , page4 used on input line 7.
@@ -403,7 +408,7 @@ File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 4>
 Package pdftex.def Info: WitchZine.pdf , page4 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<WitchZine.pdf, id=43, page=5, 614.295pt x 794.97pt>
+<WitchZine.pdf, id=41, page=5, 614.295pt x 794.97pt>
 File: WitchZine.pdf Graphic file (type pdf)
 <use WitchZine.pdf, page 5>
 Package pdftex.def Info: WitchZine.pdf , page5 used on input line 7.
@@ -422,27 +427,28 @@ Package pdftex.def Info: WitchZine.pdf , page5 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
  [4
 
- <./WitchZine.pdf> <./WitchZine.pdf>] (Witch-Zine.aux)
+ <./WitchZine.pdf> <./WitchZine.pdf>]
+(Witch-Zine.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 6305 strings out of 467392
- 131525 string characters out of 5405638
+ 6308 strings out of 467392
+ 131616 string characters out of 5405638
  670013 words of memory out of 5000000
- 35642 multiletter control sequences out of 15000+600000
+ 35645 multiletter control sequences out of 15000+600000
  629889 words of font info for 43 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,17n,107p,11243b,478s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,17n,107p,11243b,476s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on Witch-Zine.pdf (4 pages, 506634 bytes).
+Output written on Witch-Zine.pdf (4 pages, 512626 bytes).
 PDF statistics:
- 51 PDF objects out of 1000 (max. 8388607)
+ 52 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 46 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 51 words of extra memory for PDF output out of 10000 (max. 10000000)
 

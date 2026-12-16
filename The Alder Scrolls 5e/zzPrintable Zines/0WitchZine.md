@@ -1,12 +1,13 @@
 ---
 title: Witch
 author: Class Handbook
-tagline: Your trusty class handbook for fantasy gaming.
+tagline: 
 coverart: witchy.jpg
 splashart: evilWizard.png
-splashart-caption: The right curse can go a long way.
+splashart-caption: The right curse goes a long way.
 endart: badassWitch.jpg
 endart-caption: Now that is a badass witch.
+covercheat: 0WitchZine-cheatsheet
 ---
 
 ```{=latex}
@@ -72,6 +73,10 @@ endart-caption: Now that is a badass witch.
 
 You have mastered the profane magics of witchcraft, allowing you bestow a hex upon a humanoid for whom you know their true name. The hex requires an hour long ritual with several prepared components including at least the victim's blood and a cauldron. The DM adjudicates how effective the curse is and may call for a primary ability check to determine the results.
 
+```{=latex}
+\newpage
+```
+
 # Witch Rites
 
 ## Augury
@@ -95,6 +100,10 @@ If a creature drinks water blessed in this way multiple times within 8 hours, th
 You can take 1 minute to prepare a 60-foot-radius circle on the ground of benevolent eldritch magic. When a creature within the circle makes an attack roll or saving throw, they may add 1d4 to the roll.
 
 This magic ends after 1 hour.
+
+```{=latex}
+\newpage
+```
 
 ## Cursed Water
 

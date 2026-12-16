@@ -1,12 +1,13 @@
 ---
 title: Warlock
 author: Class Handbook
-tagline: Your trusty class handbook for fantasy gaming.
-coverart: vampireOC.png
-splashart: warlockDisease.jpg
-splashart-caption: With unknown power comes unknown costs
+tagline: 
+coverart: oseWarlock.png
+splashart: 
+splashart-caption: 
 endart: werebeast.jpg
 endart-caption: What is the worth of single mortal soul?
+covercheat: 0WarlockZine-cheatsheet
 ---
 
 ```{=latex}
@@ -76,6 +77,10 @@ A mysterious entity whose nature is utterly foreign and beyond the very fabric o
 
 **Level 3: Shared Memories.** As an action, you can touch a creature to share your memories with it or peer into its memories. A creature can resist this with a successful Wisdom save.
 
+```{=latex}
+\newpage
+```
+
 **Level 5: Detect Thoughts.** You sense the presence of thoughts within 30 feet that belong to creatures that know languages or are telepathic.
 
 You don't read the thoughts, but you know that a thinking creature is present.
@@ -92,6 +97,10 @@ As an action, you can force a creature you can see to make a Wisdom save. If it 
 
 *Reminder: Creatures take 1d6 bludgeoning damage for every 10 feet they fall.*
 
+```{=latex}
+\newpage
+```
+
 ## Undying One
 
 An entity of great necromantic power and unnaturally long life who holds secrets of the world innumerable and utterly profane.
@@ -104,7 +113,7 @@ An entity of great necromantic power and unnaturally long life who holds secrets
 
 **Level 5: Necromantic Ritual.** As an action, you summon a cursed spirit to aid you in combat. The spirit has the following statistics.
 
->**AC** 13 - **HP** 15 - **MOVE** 40 feet (fly) - **STR** 4 - **DEX** 10 - **CON** 10 - **INT** 10 - **WIS** 18 - **CHA** 12
+>**AC** 13 **HP** 15 **MOVE** 40 feet (fly) **STR** 4 **DEX** 10 **CON** 10 **INT** 10 **WIS** 18 **CHA** 12
 >
 >**Incorporeal.** Can move through but cannot end a turn inside a solid object.
 >
@@ -120,6 +129,10 @@ As a cost, you are vulnerable to radiant damage, fire damage, and damage from si
 
 **Level 9: Saving Throws.** You gain proficiency with Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma saves. If you already have proficiency with these saves, you instead gain expertise with them.
 
+```{=latex}
+\newpage
+```
+
 ## Cryptid
 
 This entity is an evil and malevolent creature. A bedtime story told to children to discourage them from going out into the dark woods. Except these dark creatures and the mythical powers they say to wield are not always as fake as they may seem. Sometimes, there really is a monster under your bed, outside your window, or watching you from behind that tree…
@@ -127,6 +140,10 @@ This entity is an evil and malevolent creature. A bedtime story told to children
 **Level 1: Curse of Lycanthropy.** As an action, you can transform into a werewolf, or similar hybrid perversion of nature if you are under the cover of darkness. You gain an insatiable bloodlust for the hearts of humanoid creatures. You revert to your normal form in the presence of sunlight. If you do not consume a heart by the time you revert forms, you take a death save failure.
 
 While transformed, you gain a +6 to your Strength, Dexterity, and Constitution scores, bypassing their normal maximums. Your unarmed strikes use your Magic Bonus for the attack roll and deal 1d12 + your Magic Bonus slashing damage. You also have resistance to bludgeoning, piercing, and slashing damage, unless it is coming from a silvered weapon, or more powerful magic weapon.
+
+```{=latex}
+\newpage
+```
 
 **Level 1: Beast Sense.** You gain advantage on perception checks, and your sense of hearing, smell, and sight are heightened. You cannot be surprised and have blindsight out to 30 feet.
 

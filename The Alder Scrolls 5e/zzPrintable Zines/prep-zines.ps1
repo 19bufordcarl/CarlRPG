@@ -99,15 +99,15 @@ $Classes = [ordered]@{
     }
     "Mystic, Storm" = @{
         Title = "Storm Mystic"; Tagline = ""
-        CoverArt = "kraken.jpg"; SplashArt = "seaMonster.jpg"; SplashArtCaption = "The fiercest storms are often at sea... with a giant monster too."
-        EndArt = "lightningArrow.jpg"; EndArtCaption = "Lightning is power incarnate, straight from the heavens."
+        CoverArt = "oseLightning.png"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "seaMonster.jpg"; EndArtCaption = "The fiercest storms are often at sea... with a giant monster too."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Mystic, Sun" = @{
         Title = "Sun Mystic"; Tagline = ""
-        CoverArt = "solar5e-bw.png"; SplashArt = "holyPaladin.jpg"; SplashArtCaption = "By the holy light!"
-        EndArt = "risingSun.jpg"; EndArtCaption = "The sun is warmth and the giver of life itself."
-        CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
+        CoverArt = "oseSunCleric1.png"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "oseSunCleric2.png"; EndArtCaption = "By the holy light!"
+        CheatSheetCover = "OnePager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Necromancer" = @{
         Title = "Necromancer"; Tagline = ""
@@ -140,28 +140,28 @@ $Classes = [ordered]@{
         CheatSheetCover = "OnePager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Sorcerer" = @{
-        Title = "Sorcerer"; Tagline = "Your trusty class handbook for fantasy gaming."
-        CoverArt = "magicMissile.jpg"; SplashArt = "spellRune.jpg"; SplashArtCaption = "The raw elements of magic are the building blocks of sorcery."
-        EndArt = "flameAtronach.png"; EndArtCaption = "Pyromancy is the oldest form of sorcery."
+        Title = "Sorcerer"; Tagline = ""
+        CoverArt = "oseSorcerer.png"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "oseFireball.png"; EndArtCaption = "Fireball is always a good trick."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Viper" = @{
         Title = "Viper"; Tagline = ""
-        CoverArt = "alchemist.png"; SplashArt = "classicEdgelord.jpeg"; SplashArtCaption = "A viper is a master of death and destruction."
-        EndArt = "skullPoison.jpg"; EndArtCaption = "Drink up, it looks perfectly harmless..."
+        CoverArt = "alchemist.png"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "classicEdgelord.jpeg"; EndArtCaption = "A viper is a master of death and destruction."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Warlock" = @{
-        Title = "Warlock"; Tagline = "Your trusty class handbook for fantasy gaming."
-        CoverArt = "vampireOC.png"; SplashArt = "warlockDisease.jpg"; SplashArtCaption = "With unknown power comes unknown costs"
+        Title = "Warlock"; Tagline = ""
+        CoverArt = "oseWarlock.png"; SplashArt = ""; SplashArtCaption = ""
         EndArt = "werebeast.jpg"; EndArtCaption = "What is the worth of single mortal soul?"
-        CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
+        CheatSheetCover = "TwoPager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Witch" = @{
-        Title = "Witch"; Tagline = "Your trusty class handbook for fantasy gaming."
-        CoverArt = "witchy.jpg"; SplashArt = "evilWizard.png"; SplashArtCaption = "The right curse can go a long way."
+        Title = "Witch"; Tagline = ""
+        CoverArt = "witchy.jpg"; SplashArt = "evilWizard.png"; SplashArtCaption = "The right curse goes a long way."
         EndArt = "badassWitch.jpg"; EndArtCaption = "Now that is a badass witch."
-        CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
+        CheatSheetCover = "TwoPager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Wizard" = @{
         Title = "Wizard"; Tagline = "Your trusty class handbook for fantasy gaming."

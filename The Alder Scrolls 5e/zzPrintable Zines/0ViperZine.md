@@ -3,10 +3,10 @@ title: Viper
 author: Class Handbook
 tagline: 
 coverart: alchemist.png
-splashart: classicEdgelord.jpeg
-splashart-caption: A viper is a master of death and destruction.
-endart: skullPoison.jpg
-endart-caption: Drink up, it looks perfectly harmless...
+splashart: 
+splashart-caption: 
+endart: classicEdgelord.jpeg
+endart-caption: A viper is a master of death and destruction.
 ---
 
 ```{=latex}
@@ -75,6 +75,10 @@ If the poison is ingested or the weapon hits a creature, the target must make a 
 You know how to formulate a make-shift smoke bomb. You can spend 1 minute creating a smoke-bomb with access to your poisoner's kit. Your poisoner's kit has enough supplies to make 3 smoke bombs. Resupplying costs 1 gp per smoke bomb and must be done with an alchemical vendor of some sort.
 
 As an action, you can throw a smoke bomb up to 60 feet, causing it to detonate and create a thick, billowing 20-foot radius sphere of fog that blocks sight.
+
+```{=latex}
+\newpage
+```
 
 ## Level 3: Ambusher
 

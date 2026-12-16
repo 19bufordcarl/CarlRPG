@@ -1,12 +1,12 @@
 ---
 title: Sorcerer
 author: Class Handbook
-tagline: Your trusty class handbook for fantasy gaming.
-coverart: magicMissile.jpg
-splashart: spellRune.jpg
-splashart-caption: The raw elements of magic are the building blocks of sorcery.
-endart: flameAtronach.png
-endart-caption: Pyromancy is the oldest form of sorcery.
+tagline: 
+coverart: oseSorcerer.png
+splashart: 
+splashart-caption: 
+endart: oseFireball.png
+endart-caption: Fireball is always a good trick.
 ---
 
 ```{=latex}
@@ -72,6 +72,10 @@ At 9th level, the base damage increases to 2d12.
 
 Choose Pyromancy, Cryomancy, or Electromancy. You gain abilities based on this choice, detailed at the end of this class description. You gain more abilities from your specialty as you gain levels.
 
+```{=latex}
+\newpage
+```
+
 ## Level 3: Elemental Rune
 
 As an action, you can spend 1 or more mana points and store your raw elemental power in a magical glyph that you place on a surface within 10 feet. The rune is invisible to others but appears to you as a circle of arcane symbols in a circle occupying a 5 foot diameter. When a creature steps on the rune, it detonates, dealing 3d6 damage per mana point spent on this effect.
@@ -88,15 +92,13 @@ You gain resistance to fire, cold, or lightning damage in accordance with your s
 
 ---
 
-# Sorcerous Specialties
-
 ```{=latex}
 \clearpage
 ```
 
-## Pyromancy
+# Sorcerous Specialties
 
-You are trained in the ways of magical fire. Fire is wild, ambitious, and alive.
+## Pyromancy
 
 ### Level 1: Burning Flames
 
@@ -104,9 +106,9 @@ Whenever you roll fire damage, if any die shows its maximum result, roll an addi
 
 ### Level 1: Flickering Flame
 
-As an action, you can cause fire to erupt from one of your hands. This fire sheds bright light for 20 feet and dim light for an additional 20 feet. When you take this action or as a separate action on a later turn, you can touch a flammable object in melee range and cause it to ignite.
+As an action, you can cause fire to erupt from one of your hands. This fire sheds bright light for 20 feet and dim light for an additional 20 feet. When you take this action or as a separate action on a later turn, you can touch a flammable object to ignite it.
 
-You can choose to douse your hand on your turn without using an action.
+You can choose to douse your hand without using an action.
 
 ### Level 1: Gout of Flame
 
@@ -136,15 +138,13 @@ Until the end of your next turn, creatures that end their turn in the targeted a
 
 Choose one of the features listed below.
 
-#### Level 9: Immolating Rebuke (Choice 1)
+#### Level 9: Fiery Rebuke (Choice 1)
 
-When a creature hits you with a melee attack, you can expend 1 mana point and deal 2d6 fire damage to it.
-
-Once you use this feature, you cannot use it again until you finish a short rest.
+When a creature hits you with a melee attack, you can expend 2 mana points and deal 2d6 fire damage to it.
 
 #### Level 9: Fire Flight (Choice 2)
 
-Your flame mastery lets you propel yourself through the air, gaining a fly speed of 30 feet.
+Your pyromancy grants you a passive fly speed of 30 feet.
 
 ---
 
@@ -154,15 +154,13 @@ Your flame mastery lets you propel yourself through the air, gaining a fly speed
 
 ## Cryomancy
 
-You are trained in the ways of magical frost. Frost is patient, quiet, but inevitable.
-
 ### Level 1: Freezing Magic
 
 Whenever you deal cold damage to a creature, you can spend a mana point to force it to make a Constitution saving throw. On a failure, its speed is reduced by 30 feet until the end of its next turn.
 
 ### Level 1: Icy Touch
 
-As an action, you can touch a body of water and freeze a 5-foot cube of it. You can also touch a non-magical object, such as a door, and freeze it solid. Opening the door requires a Strength check as an action. The DC equals your spell save DC. You can unfreeze the target at any time without using an action.
+As an action, you can touch a body of water and freeze a 5-foot cube of it. You can also touch a non-magical object, such as a door, and freeze it solid. Opening the door requires an action and a successful Strength check. The DC equals your spell save DC. You can unfreeze the target without using an action.
 
 ### Level 1: Ice Shard
 
@@ -194,13 +192,11 @@ Choose one of the features listed below.
 
 #### Level 9: Frost Cloak (Choice 1)
 
-When a creature hits you with a melee attack, you can expend 1 mana point and deal 2d6 cold damage to it.
-
-Once you use this feature, you cannot use it again until you finish a short rest.
+When a creature hits you with a melee attack, you can expend 2 mana points and deal 2d6 cold damage to it.
 
 #### Level 9: Frozen Fortitude (Choice 2)
 
-The frost magic that flows through you fortifies your physical form, granting you superior durability and strengthened willpower. You gain +1 AC and proficiency with Constitution saving throws.
+You gain +1 AC and proficiency with Constitution saving throws.
 
 ---
 
@@ -226,6 +222,10 @@ The target can move only by pushing or pulling against a fixed object or surface
 
 When the effect ends, the target floats gently to the ground if it is still aloft.
 
+```{=latex}
+\newpage
+```
+
 ### Level 1: Chain Lightning
 
 As an action, you can make a ranged attack against up to three targets within 60 feet. On a hit, this attack does 1d6 + your Damage Bonus lightning damage. The damage increases to 2d6 at level 9.
@@ -237,6 +237,10 @@ You can expend mana points to increase the attacks' damage by 2d6 per point spen
 As an action, you can expend a mana point to make a melee attack against a creature within 30 feet using a conjured whip made of pure lightning. On a hit, this attack does 2d6 + your Damage Bonus lightning damage and you can move the target 10 feet in any direction if they are size Medium or smaller.
 
 At level 9, the damage increases to 4d6 and the whip can move Large targets.
+
+```{=latex}
+\newpage
+```
 
 ### Level 5: Specialty Feature Choice
 
@@ -251,6 +255,10 @@ Creatures made of inorganic material such as stone, crystal, or metal have disad
 #### Level 5: Thunderstep (Choice 2)
 
 Once on your turn, you can spend 2 mana points and cause a burst of thunder to erupt from under you, allowing you to move up to 30 feet in any direction without provoking opportunity attacks. This does not expend an action or any movement.
+
+```{=latex}
+\newpage
+```
 
 ### Level 9: Lightning Bolt
 

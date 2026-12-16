@@ -70,11 +70,13 @@ You gain the Light cantrip.
 
 When you cast the cantrip, it sheds bright sunlight rather than dim light. On your turn, you add your Damage Bonus twice to weapon damage rolls against targets in the spell's area. If the target is undead, you also add your experience level to these rolls.
 
-## Sun Mystic Spells
+<!-- latex: \newpage -->
 
-The tables are numbered for random spell selection.
+# Sun Spells
 
-### Cantrips
+*Random spell generation optional.*
+
+## Cantrips
 
 | d6 | Cantrip |
 | -- | ------- |
@@ -87,7 +89,7 @@ The tables are numbered for random spell selection.
 
 \*You gain this cantrip via the Radiant Aura class feature; reroll it if you gain it randomly.
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d4 | Level 1 |
 | -- | ------- |
@@ -96,7 +98,7 @@ The tables are numbered for random spell selection.
 | 3  | Cure Wounds |
 | 4  | Guiding Bolt |
 
-### Level 2 Spells
+## Level 2 Spells
 
 | d4  | Level 2           |
 | --- | ----------------- |
@@ -105,7 +107,7 @@ The tables are numbered for random spell selection.
 | 3   | Restorative Touch |
 | 4   | Scorching Ray     |
 
-### Level 3 Spells
+## Level 3 Spells
 
 | d4 | Level 3 |
 | -- | ------- |
@@ -113,10 +115,6 @@ The tables are numbered for random spell selection.
 | 2  | Revivify |
 | 3  | Speak with Dead |
 | 4  | Spirit Guardians |
-
-# Sun Mystic Spell List
-
-Spells descriptions are listed below.
 
 ---
 
@@ -236,6 +234,8 @@ You touch a creature and end one condition on it: blinded, paralyzed, or poisone
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Revivify
 
 **Level:** 3
@@ -279,6 +279,8 @@ If you cast this spell with a level 3 slot, the damage increases to 3d6.
 Choose a living creature within range that has 0 hit points. It regains 1 hit point.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Speak with Dead
 

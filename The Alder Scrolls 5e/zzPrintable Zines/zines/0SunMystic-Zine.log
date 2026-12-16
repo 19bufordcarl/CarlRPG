@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 19:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 22:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -340,8 +340,12 @@ Package pdftex.def Info: SunMysticZine.pdf , page1 used on input line 7.
 
 
  <./SunMysticZine.pdf{C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdft
-ex.map}> <./SunMysticZine.pdf>]
-<SunMysticZine.pdf, id=26, page=2, 614.295pt x 794.97pt>
+ex.map}> <./SunMysticZine.pdf
+
+pdfTeX warning: pdflatex.exe (file ./SunMysticZine.pdf): PDF inclusion: multipl
+e pdfs with page group included in a single page
+>]
+<SunMysticZine.pdf, id=28, page=2, 614.295pt x 794.97pt>
 File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 2>
 Package pdftex.def Info: SunMysticZine.pdf , page2 used on input line 7.
@@ -350,7 +354,7 @@ File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 2>
 Package pdftex.def Info: SunMysticZine.pdf , page2 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<SunMysticZine.pdf, id=27, page=7, 614.295pt x 794.97pt>
+<SunMysticZine.pdf, id=29, page=7, 614.295pt x 794.97pt>
 File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 7>
 Package pdftex.def Info: SunMysticZine.pdf , page7 used on input line 7.
@@ -370,7 +374,7 @@ Package pdftex.def Info: SunMysticZine.pdf , page7 used on input line 7.
  [2
 
  <./SunMysticZine.pdf> <./SunMysticZine.pdf>]
-<SunMysticZine.pdf, id=38, page=6, 614.295pt x 794.97pt>
+<SunMysticZine.pdf, id=39, page=6, 614.295pt x 794.97pt>
 File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 6>
 Package pdftex.def Info: SunMysticZine.pdf , page6 used on input line 7.
@@ -379,7 +383,7 @@ File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 6>
 Package pdftex.def Info: SunMysticZine.pdf , page6 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<SunMysticZine.pdf, id=39, page=3, 614.295pt x 794.97pt>
+<SunMysticZine.pdf, id=40, page=3, 614.295pt x 794.97pt>
 File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 3>
 Package pdftex.def Info: SunMysticZine.pdf , page3 used on input line 7.
@@ -399,7 +403,7 @@ Package pdftex.def Info: SunMysticZine.pdf , page3 used on input line 7.
  [3
 
  <./SunMysticZine.pdf> <./SunMysticZine.pdf>]
-<SunMysticZine.pdf, id=43, page=4, 614.295pt x 794.97pt>
+<SunMysticZine.pdf, id=44, page=4, 614.295pt x 794.97pt>
 File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 4>
 Package pdftex.def Info: SunMysticZine.pdf , page4 used on input line 7.
@@ -408,7 +412,7 @@ File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 4>
 Package pdftex.def Info: SunMysticZine.pdf , page4 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<SunMysticZine.pdf, id=44, page=5, 614.295pt x 794.97pt>
+<SunMysticZine.pdf, id=45, page=5, 614.295pt x 794.97pt>
 File: SunMysticZine.pdf Graphic file (type pdf)
 <use SunMysticZine.pdf, page 5>
 Package pdftex.def Info: SunMysticZine.pdf , page5 used on input line 7.
@@ -427,7 +431,8 @@ Package pdftex.def Info: SunMysticZine.pdf , page5 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
  [4
 
- <./SunMysticZine.pdf> <./SunMysticZine.pdf>] (SunMystic-Zine.aux)
+ <./SunMysticZine.pdf> <./SunMysticZine.pdf>]
+(SunMystic-Zine.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
@@ -445,9 +450,9 @@ Here is how much of TeX's memory you used:
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on SunMystic-Zine.pdf (4 pages, 1039699 bytes).
+Output written on SunMystic-Zine.pdf (4 pages, 1874346 bytes).
 PDF statistics:
- 52 PDF objects out of 1000 (max. 8388607)
+ 53 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  51 words of extra memory for PDF output out of 10000 (max. 10000000)
 

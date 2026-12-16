@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 19:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 22:37
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1199,11 +1199,11 @@ Package caption Info: End \AtBeginDocument code.
 Package babel Info: Main language set to 'english'.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <20.74> not available
 (Font)              Font shape `T1/pbk/l/n' tried instead on input line 41.
-<vampireOC.png, id=4, 679.03688pt x 683.55376pt>
-File: vampireOC.png Graphic file (type png)
-<use vampireOC.png>
-Package pdftex.def Info: vampireOC.png  used on input line 41.
-(pdftex.def)             Requested size: 384.59943pt x 387.15775pt.
+<oseWarlock.png, id=4, 468.24937pt x 581.92406pt>
+File: oseWarlock.png Graphic file (type png)
+<use oseWarlock.png>
+Package pdftex.def Info: oseWarlock.png  used on input line 41.
+(pdftex.def)             Requested size: 311.53195pt x 387.1611pt.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
 (Font)              Font shape `T1/pbk/l/n' tried instead on input line 41.
 [1
@@ -1211,79 +1211,67 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
 
 
 {C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/carl
-d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./vampireOC.png>]
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 47.
-LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 47.
- [2
-
-]
-<warlockDisease.jpg, id=16, 108.405pt x 108.405pt>
-File: warlockDisease.jpg Graphic file (type jpg)
-<use warlockDisease.jpg>
-Package pdftex.def Info: warlockDisease.jpg  used on input line 55.
-(pdftex.def)             Requested size: 506.0282pt x 506.0282pt.
-LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 57.
- [3
-
- <./warlockDisease.jpg>]
+d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./oseWarlock.png>
+] (0WarlockZine-cheatsheet.tex
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 66.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 1.
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 66.
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 1.
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 11.
+LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 11.
+LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
+(Font)              Font shape `T1/pbk/db/n' tried instead on input line 16.
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <10> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 41.
+LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 4
+1.
 
+(C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
+File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
+)
+LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <10> not available
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 41.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `pbk' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+[2
+
+
+]) [3]
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 75.
+(Font)              <12> on input line 67.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 75.
+(Font)              <8> on input line 67.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 75.
-LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 7
-5.
-
-(C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
-File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
-)
+(Font)              <6> on input line 67.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <12> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 75.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `pbk' (encoding: TS1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 67.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <8> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 75.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 67.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <6> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 75.
-LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
-(Font)              Font shape `T1/pbk/db/n' tried instead on input line 78.
-LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 92.
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 168.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 67.
 
 [4
 
 
 
-]
-Underfull \vbox (badness 1194) has occurred while \output is active []
 
+
+]
+LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
+(Font)              Font shape `T1/pbk/l/it' tried instead on input line 226.
  [5
 
-]
-Underfull \vbox (badness 1163) has occurred while \output is active []
-
- [6]
-[7
-
-]
-<werebeast.jpg, id=34, 108.405pt x 108.405pt>
+] [6] [7]
+<werebeast.jpg, id=33, 108.405pt x 108.405pt>
 File: werebeast.jpg Graphic file (type jpg)
 <use werebeast.jpg>
 Package pdftex.def Info: werebeast.jpg  used on input line 348.
@@ -1298,20 +1286,20 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26752 strings out of 467392
- 569997 string characters out of 5405638
- 1041069 words of memory out of 5000000
- 55438 multiletter control sequences out of 15000+600000
- 658210 words of font info for 156 fonts, out of 8000000 for 9000
+ 26716 strings out of 467392
+ 568901 string characters out of 5405638
+ 1041195 words of memory out of 5000000
+ 55390 multiletter control sequences out of 15000+600000
+ 657346 words of font info for 163 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 136i,17n,156p,1010b,859s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 136i,12n,156p,1010b,381s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on WarlockZine.pdf (8 pages, 1404672 bytes).
+Output written on WarlockZine.pdf (8 pages, 1885757 bytes).
 PDF statistics:
- 53 PDF objects out of 1000 (max. 8388607)
+ 52 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 52764 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 50711 words of extra memory for PDF output out of 51595 (max. 10000000)
 

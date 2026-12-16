@@ -64,6 +64,8 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 | 9     | 4 | 3 | 2 |
 | 10    | 4 | 3 | 2 |
 
+<!-- latex: \newpage -->
+
 ## Level 1: Storm's Fury
 
 Whenever a creature is within 5 feet of you, you can deal 1d8 lightning damage to the creature. Once you deal damage in this way, you cannot do so again until the start of your next turn.
@@ -78,11 +80,13 @@ You gain Resistance to lightning and thunder damage.
 
 When you roll lightning or thunder damage, you can deal maximum damage instead of rolling. You take a failed death save when you use this feature.
 
-## Storm Mystic Spells
+<!-- latex: \newpage -->
+
+# Storm Spells
 
 *Random spell generation optional.*
 
-### Cantrips
+## Cantrips
 
 | d4  | Cantrip      |
 | --- | ------------ |
@@ -91,7 +95,7 @@ When you roll lightning or thunder damage, you can deal maximum damage instead o
 | 3   | Ray of Frost |
 | 4   | Thaumaturgy  |
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d4  | Level 1      |
 | --- | ------------ |
@@ -100,7 +104,7 @@ When you roll lightning or thunder damage, you can deal maximum damage instead o
 | 3   | Thunderwave  |
 | 4   | Wall of Fog  |
 
-### Level 2 Spells
+## Level 2 Spells
 
 | d4  | Level 2          |
 | --- | ---------------- |
@@ -109,7 +113,7 @@ When you roll lightning or thunder damage, you can deal maximum damage instead o
 | 3   | Silence          |
 | 4   | See Invisibility |
 
-### Level 3 Spells
+## Level 3 Spells
 
 | d4  | Level 3         |
 | --- | --------------- |
@@ -117,10 +121,6 @@ When you roll lightning or thunder damage, you can deal maximum damage instead o
 | 2   | Haste           |
 | 3   | Lightning Bolt  |
 | 4   | Water Breathing |
-
-# Storm Mystic Spell List
-
-Spells descriptions are listed below.
 
 ---
 
@@ -161,6 +161,8 @@ You touch a willing creature. For the duration, the target gains a fly speed.
 When the spell ends, the target falls if it is still aloft unless it can stop the fall.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Haste
 
@@ -221,6 +223,8 @@ You can make ranged spell attacks against up to three targets. The damage is 6d1
 Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space you can see. Casting this spell does not use your action.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Ray of Frost
 

@@ -61,6 +61,8 @@ You know how to formulate a make-shift smoke bomb. You can spend 1 minute creati
 
 As an action, you can throw a smoke bomb up to 60 feet, causing it to detonate and create a thick, billowing 20-foot radius sphere of fog that blocks sight.
 
+<!-- latex: \newpage -->
+
 ## Level 3: Ambusher
 
 You have advantage on initiative rolls. If you surprise your enemies, you can take an extra action on your turn.
