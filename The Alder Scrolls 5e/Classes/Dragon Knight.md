@@ -57,6 +57,8 @@ Once per turn, whenever you take the attack action, you may replace one of your 
 
 The save DC for your breath weapon is equal to 8 + your Magic Bonus.
 
+<!-- latex: \newpage -->
+
 ## Level 1: Draconic Resilience
 
 You gain resistance to the damage type associated with your breath weapon.

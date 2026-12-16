@@ -2,9 +2,9 @@
 title: Necromancer
 author: Class Handbook
 tagline: 
-coverart: necromancer.png
-splashart: lich.png
-splashart-caption: The ultimate goal of any necromancer is to ascend to lichdom.
+coverart: lich.png
+splashart: 
+splashart-caption: 
 endart: skull.png
 endart-caption: The skull is the most ancient and feared symbol of necromancy.
 ---
@@ -86,6 +86,10 @@ At the start of your turn, any undead created by your currently active soul focu
 
 ---
 
+```{=latex}
+\newpage
+```
+
 # Rituals
 
 Rituals that require your soul focus note that in their duration entry.
@@ -102,7 +106,7 @@ Rituals that require your soul focus note that in their duration entry.
 
 You call forth spirits of the dead to animate nearby corpses up to size Medium. If you invoke this ritual and already have zombies animated with it, you animate additional ones until you reach your limit. You animate one zombie at level 1, two at level 5, and three at level 9.
 
-**AC** 12 - **HP** 12 - **MOVE** 30 feet - **STR** 14 - **DEX** 8 - **CON** 14 - **INT** 6 - **WIS** 8 - **CHA** 4
+**AC** 12 **HP** 12 **MOVE** 30 feet **STR** 14 **DEX** 8 **CON** 14 **INT** 6 **WIS** 8 **CHA** 4
 
 **Death Proof (15+).** When reduced to 0 hit points by damage other than radiant, roll a d20. On 15+ it is instead reduced to 1 hit point.
 
@@ -120,7 +124,7 @@ You call forth spirits of the dead to animate nearby corpses up to size Medium. 
 
 You conjure forth the spirits of slain warriors to animate skeletons up to size Medium. If you invoke this ritual and already have skeletons animated with it, you animate additional ones until you reach your limit. You animate one skeleton at level 3, two at level 6, and three at level 10.
 
-**AC** 16 - **HP** 8 - **MOVE** 30 feet - **STR** 10 - **DEX** 14 - **CON** 10 - **INT** 6 - **WIS** 8 - **CHA** 4
+**AC** 16 **HP** 8 **MOVE** 30 feet **STR** 10 **DEX** 14 **CON** 10 **INT** 6 **WIS** 8 **CHA** 4
 
 **Death Splinters.** If killed by a melee attack, the creature that destroyed it takes 1d8 piercing damage.
 
@@ -138,13 +142,17 @@ You conjure forth the spirits of slain warriors to animate skeletons up to size 
 
 You draw the ghost of someone who died a painful death. The spirit manifests using the stats below.
 
-**AC** 13 - **HP** 25 - **MOVE** 40 feet (fly) - **STR** 4 - **DEX** 10 - **CON** 10 - **INT** 10 - **WIS** 18 - **CHA** 12
+**AC** 13 **HP** 25 **MOVE** 40 feet (fly) **STR** 4 **DEX** 10 **CON** 10 **INT** 10 **WIS** 18 **CHA** 12
 
 **Incorporeal.** Can move through but cannot end a turn inside a solid object.
 
 **Insubstantial (16+).** The first time this creature takes damage on a turn, roll a d20. On 16+ it takes no damage that turn.
 
 **Initiative 10: Frightening Howl.** Hostile creatures in melee range must make a Wisdom save using Necromancer's save DC. **Failure:** 1d4 psychic damage per 2 Necromancer levels, and frightened of the ghost for 1 round. **Success:** Half damage
+
+```{=latex}
+\newpage
+```
 
 ## Curse of Death's Doorstep
 
@@ -172,6 +180,10 @@ You weave necromantic energy through a creature's spirit, sending tendrils into 
 
 The skin covering your skull peels back, revealing a horrid, bloody mask that leaves creatures shrieking in terror. Creatures of your choice within 30 feet of you must make Wisdom saves. On a failed save, a creature is frightened of you and cannot move closer to you.
 
+```{=latex}
+\newpage
+```
+
 ## Vampiric Harvest
 
 **Level:** 1 Ritual (Necromancer)
@@ -189,6 +201,10 @@ You infuse an aura of death energy around a creature, allowing you to collect it
 Once per turn when the target takes damage, you gain one blood point. At the start of your next turn when the spell's duration expires, a creature of your choice within range regains 3 hit points per blood point you collected. You then lose all blood points.
 
 ---
+
+```{=latex}
+\newpage
+```
 
 # Tools of Death
 
@@ -223,6 +239,10 @@ In your hands, the weapon uses your Magic Bonus instead of your Accuracy Bonus f
 At higher levels, you gain reaper dice as the scythe's cuts open the gate between life and death. Your reaper dice are 1d6 at level 5, 2d6 at level 7, and 3d6 at level 9.
 
 When you hit a hostile creature with the scythe, you can roll the reaper dice and apply the total as necrotic damage to the target of your attack or as healing to a creature within melee range of you.
+
+```{=latex}
+\newpage
+```
 
 ## Thief's Hands
 

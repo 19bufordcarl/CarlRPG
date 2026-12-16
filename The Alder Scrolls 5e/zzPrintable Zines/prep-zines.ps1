@@ -52,20 +52,20 @@ $Classes = [ordered]@{
     "Dragon Knight" = @{
         Title = "Dragon Knight"; Tagline = ""
         CoverArt = "oseDragonborn.png"; SplashArt = ""; SplashArtCaption = ""
-        EndArt = "dragonSigil.jpg"; EndArtCaption = ""
+        EndArt = "dragonSigil.jpg"; EndArtCaption = "The dragon's are said to be masters of ancient magic."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Druid, Sage" = @{
-        Title = "Sage Druid"; Tagline = "Your trusty class handbook for fantasy gaming."
-        CoverArt = ""; SplashArt = ""; SplashArtCaption = ""
-        EndArt = ""; EndArtCaption = ""
+        Title = "Druid Sage"; Tagline = ""
+        CoverArt = "lizardDruid.jpg"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "oseDruid.png"; EndArtCaption = "The sage druids are guardians of the natural world."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Druid, Shifter" = @{
-        Title = "Shifter Druid"; Tagline = "Your trusty class handbook for fantasy gaming."
-        CoverArt = "lizardDruid.jpg"; SplashArt = "elk.jpg"; SplashArtCaption = "Druids are shepherds of the natural world."
+        Title = "Druid Shifter"; Tagline = ""
+        CoverArt = "elk.jpg"; SplashArt = ""; SplashArtCaption = ""
         EndArt = "malfurion.jpg"; EndArtCaption = "Nature shall rise against you."
-        CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
+        CheatSheetCover = "TwoPager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Fighter" = @{
         Title = "Fighter"; Tagline = ""
@@ -87,9 +87,9 @@ $Classes = [ordered]@{
     }
     "Mystic, Lore" = @{
         Title = "Lore Mystic"; Tagline = ""
-        CoverArt = "almalexia.jpg"; SplashArt = "mysticBook.jpg"; SplashArtCaption = "There is great knowledge hidden in the deep lore of the world."
+        CoverArt = "almalexia.jpg"; SplashArt = ""; SplashArtCaption = ""
         EndArt = "vivec.jpg"; EndArtCaption = "Some powers have been lost to time, existing only in ancient lore."
-        CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
+        CheatSheetCover = "OnePager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Mystic, Moon" = @{
         Title = "Moon Mystic"; Tagline = ""
@@ -111,7 +111,7 @@ $Classes = [ordered]@{
     }
     "Necromancer" = @{
         Title = "Necromancer"; Tagline = ""
-        CoverArt = "necromancer.png"; SplashArt = "lich.png"; SplashArtCaption = "The ultimate goal of any necromancer is to ascend to lichdom."
+        CoverArt = "lich.png"; SplashArt = ""; SplashArtCaption = ""
         EndArt = "skull.png"; EndArtCaption = "The skull is the most ancient and feared symbol of necromancy."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
@@ -123,8 +123,8 @@ $Classes = [ordered]@{
     }
     "Ranger" = @{
         Title = "Ranger"; Tagline = ""
-        CoverArt = "orcRanger.jpg"; SplashArt = "rangerSD.png"; SplashArtCaption = "A ranger is at home in the wilds."
-        EndArt = "wanderer.png"; EndArtCaption = "A ranger is a natural companion to animals."
+        CoverArt = "wanderer.png"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "rangerSD.png"; EndArtCaption = "A ranger is at home in the wilds."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Rogue" = @{
@@ -134,10 +134,10 @@ $Classes = [ordered]@{
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Runesmith" = @{
-        Title = "Runesmith"; Tagline = "Your trusty class handbook for fantasy gaming."
+        Title = "Runesmith"; Tagline = ""
         CoverArt = "oseRunes.png"; SplashArt = "magicSword.jpg"; SplashArtCaption = "Nothing makes a hero more than reforging an ancient magic sword."
         EndArt = "dwarfSmith.jpg"; EndArtCaption = "A runesmith uses their craft to evoke ancient magic."
-        CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
+        CheatSheetCover = "OnePager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Sorcerer" = @{
         Title = "Sorcerer"; Tagline = "Your trusty class handbook for fantasy gaming."

@@ -6,7 +6,7 @@ coverart: oseDragonborn.png
 splashart: 
 splashart-caption: 
 endart: dragonSigil.jpg
-endart-caption: 
+endart-caption: The dragon's are said to be masters of ancient magic.
 ---
 
 ```{=latex}
@@ -71,6 +71,10 @@ As a Dragon Knight, you have been trained in the ancient magic of the dragons an
 Once per turn, whenever you take the attack action, you may replace one of your attacks with your breath weapon. Each creature in the affected area must make a saving throw with the respective ability, taking 3d6 + your Damage Bonus in damage of the respective type on a failed save or half damage on a successful one.
 
 The save DC for your breath weapon is equal to 8 + your Magic Bonus.
+
+```{=latex}
+\newpage
+```
 
 ## Level 1: Draconic Resilience
 

@@ -53,6 +53,8 @@ You exert an aura of a sacred, mystical power granted by your paladin oath. At t
 
 As an action, you present your sacred symbol. All undead within 30 feet of you must make Wisdom saves opposed by your Magic Bonus check. If they fail, they are frightened of you for 1 minute or until they take damage. If they succeed, they are immune to your use of this feature for the next 24 hours.
 
+<!-- latex: \newpage -->
+
 ## Level 5: Two Attacks
 
 When you attack, you can make two weapon attacks.

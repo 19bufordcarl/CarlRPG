@@ -1,12 +1,12 @@
 ---
-title: Sage Druid
+title: Druid Sage
 author: Class Handbook
-tagline: Your trusty class handbook for fantasy gaming.
-coverart: 
+tagline: 
+coverart: lizardDruid.jpg
 splashart: 
 splashart-caption: 
-endart: 
-endart-caption: 
+endart: oseDruid.png
+endart-caption: The sage druids are guardians of the natural world.
 ---
 
 ```{=latex}
@@ -91,11 +91,11 @@ Your druidic magic has taught you how to perform a ritual that allows you to spe
 
 You add your Damage Bonus to the damage you deal with any Druid cantrip.
 
-## Druid Sage Spells
+# Druid Sage Spells
 
-The tables are numbered to allow quick generation of spells known for a new character.
+*Random spell generation optional.*
 
-### Cantrips
+## Cantrips
 
 | d6  | Cantrip         |
 | --- | --------------- |
@@ -108,7 +108,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 
 \*You gain this cantrip via the Sage of Nature class feature; reroll it if you gain it randomly.
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d4  | Level 1        |
 | --- | -------------- |
@@ -119,7 +119,11 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5   | Thunderwave    |
 | 6   | Wall of Fog    |
 
-### Level 2 Spells
+```{=latex}
+\newpage
+```
+
+## Level 2 Spells
 
 | d4  | Level 2           |
 | --- | ----------------- |
@@ -130,7 +134,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5   | Spike Growth      |
 | 6   | Warding Wind      |
 
-### Level 3 Spells
+## Level 3 Spells
 
 | d4  | Level 3         |
 | --- | --------------- |
@@ -138,10 +142,6 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 2   | Lightning Bolt  |
 | 3   | Revivify        |
 | 4   | Water Breathing |
-
-# Druid Sage Spell List
-
-Spells descriptions are listed below.
 
 ---
 
@@ -188,6 +188,10 @@ You see the presence of magical effects within 30 feet on objects that are visib
 Whispering to the spirits of nature, you cause a minor natural wonder within range. Some useful examples include: cause an orb to predict the weather, create an ominous sound of nature such as a lion's roar, change the coloration of nearby flora, bond to a friendly beast to feel its emotions, cause a flower to blossom, etc. The effect must be centered around nature and cannot cause direct harm. The spell ends if you cast it again.
 
 ---
+
+```{=latex}
+\newpage
+```
 
 ## Entangle
 
@@ -330,6 +334,10 @@ You see creatures and objects that are invisible as if they were visible.
 Choose a living creature within range that has 0 hit points. It regains 1 hit point.
 
 ---
+
+```{=latex}
+\newpage
+```
 
 ## Spike Growth
 

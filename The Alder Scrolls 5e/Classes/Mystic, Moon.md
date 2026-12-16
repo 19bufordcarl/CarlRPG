@@ -92,11 +92,13 @@ As an action, you can assume a fluid, moonlit form for 1 minute. While in this f
 
 Once you use this feature, you can't use it again until you finish a long rest.
 
-## Moon Mystic Spells
+<!-- latex: \newpage -->
+
+# Moon Spells
 
 *Random spell generation optional.*
 
-### Cantrips
+## Cantrips
 
 | d4  | Cantrip          |
 | --- | ---------------- |
@@ -105,7 +107,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 | 3   | Prestidigitation |
 | 4   | Ray of Frost     |
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d6 | Level 1 |
 | -- | ------- |
@@ -116,7 +118,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 | 5  | Mage Armor |
 | 6  | Wall of Fog |
 
-### Level 2 Spells
+## Level 2 Spells
 
 | d6 | Level 2 |
 | -- | ------- |
@@ -127,7 +129,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 | 5  | See Invisibility |
 | 6  | Silence |
 
-### Level 3 Spells
+## Level 3 Spells
 
 | d4 | Level 3 |
 | -- | ------- |
@@ -135,10 +137,6 @@ Once you use this feature, you can't use it again until you finish a long rest.
 | 2  | Revivify |
 | 3  | Speak with Dead |
 | 4  | Water Breathing |
-
-# Moon Mystic Spell List
-
-Spells descriptions are listed below.
 
 ---
 
@@ -327,6 +325,8 @@ You touch a creature and end one condition on it: blinded, paralyzed, or poisone
 You touch a creature. If that creature died within the last minute, it returns to life, restores one failed death save, and regains 1 hit point. It cannot restore failed death saves again until it finishes a long rest.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## See Invisibility
 

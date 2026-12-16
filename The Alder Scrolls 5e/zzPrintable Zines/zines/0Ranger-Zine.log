@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 19:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 21:04
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -302,15 +302,24 @@ Package pdfpages Warning: Option `nup' not set correctly.
 (pdfpages)                I will continue with `nup=1x2'. Please remember
 (pdfpages)                to set `nup' correctly when using `booklet'.
 
-<RangerZine.pdf, id=3, page=1, 614.295pt x 794.97pt>
+<RangerZine.pdf, id=3, page=4, 614.295pt x 794.97pt>
 File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 1>
-Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
+<use RangerZine.pdf, page 4>
+Package pdftex.def Info: RangerZine.pdf , page4 used on input line 7.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
 File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 1>
-Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
+<use RangerZine.pdf, page 4>
+Package pdftex.def Info: RangerZine.pdf , page4 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: RangerZine.pdf Graphic file (type pdf)
+<use RangerZine.pdf, page 4>
+Package pdftex.def Info: RangerZine.pdf , page4 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: RangerZine.pdf Graphic file (type pdf)
+<use RangerZine.pdf, page 4>
+Package pdftex.def Info: RangerZine.pdf , page4 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+<RangerZine.pdf, id=4, page=1, 614.295pt x 794.97pt>
 File: RangerZine.pdf Graphic file (type pdf)
 <use RangerZine.pdf, page 1>
 Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
@@ -320,12 +329,8 @@ File: RangerZine.pdf Graphic file (type pdf)
 Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 1>
-Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 1>
-Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
+<use RangerZine.pdf, page 4>
+Package pdftex.def Info: RangerZine.pdf , page4 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: RangerZine.pdf Graphic file (type pdf)
 <use RangerZine.pdf, page 1>
@@ -335,38 +340,19 @@ Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
 
 
  <./RangerZine.pdf{C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.
-map}>]
-<RangerZine.pdf, id=16, page=2, 614.295pt x 794.97pt>
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 2>
-Package pdftex.def Info: RangerZine.pdf , page2 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 2>
-Package pdftex.def Info: RangerZine.pdf , page2 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 1>
-Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 1>
-Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 2>
-Package pdftex.def Info: RangerZine.pdf , page2 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
- [2
+map}> <./RangerZine.pdf
 
- <./RangerZine.pdf>]
+pdfTeX warning: pdflatex.exe (file ./RangerZine.pdf): PDF inclusion: multiple p
+dfs with page group included in a single page
+>]
+<RangerZine.pdf, id=28, page=2, 614.295pt x 794.97pt>
 File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 1>
-Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
+<use RangerZine.pdf, page 2>
+Package pdftex.def Info: RangerZine.pdf , page2 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 1>
-Package pdftex.def Info: RangerZine.pdf , page1 used on input line 7.
+<use RangerZine.pdf, page 2>
+Package pdftex.def Info: RangerZine.pdf , page2 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 <RangerZine.pdf, id=29, page=3, 614.295pt x 794.97pt>
 File: RangerZine.pdf Graphic file (type pdf)
@@ -378,39 +364,14 @@ File: RangerZine.pdf Graphic file (type pdf)
 Package pdftex.def Info: RangerZine.pdf , page3 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: RangerZine.pdf Graphic file (type pdf)
+<use RangerZine.pdf, page 2>
+Package pdftex.def Info: RangerZine.pdf , page2 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: RangerZine.pdf Graphic file (type pdf)
 <use RangerZine.pdf, page 3>
 Package pdftex.def Info: RangerZine.pdf , page3 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
- [3
-
- <./RangerZine.pdf>]
-<RangerZine.pdf, id=39, page=4, 614.295pt x 794.97pt>
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 4>
-Package pdftex.def Info: RangerZine.pdf , page4 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 4>
-Package pdftex.def Info: RangerZine.pdf , page4 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<RangerZine.pdf, id=40, page=5, 614.295pt x 794.97pt>
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 5>
-Package pdftex.def Info: RangerZine.pdf , page5 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 5>
-Package pdftex.def Info: RangerZine.pdf , page5 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 4>
-Package pdftex.def Info: RangerZine.pdf , page4 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: RangerZine.pdf Graphic file (type pdf)
-<use RangerZine.pdf, page 5>
-Package pdftex.def Info: RangerZine.pdf , page5 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
- [4
+ [2
 
  <./RangerZine.pdf> <./RangerZine.pdf>] (Ranger-Zine.aux)
  ***********
@@ -419,20 +380,20 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 6299 strings out of 467392
- 131380 string characters out of 5405638
+ 6296 strings out of 467392
+ 131286 string characters out of 5405638
  670014 words of memory out of 5000000
- 35636 multiletter control sequences out of 15000+600000
+ 35633 multiletter control sequences out of 15000+600000
  629889 words of font info for 43 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,17n,107p,11244b,478s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,17n,107p,11244b,476s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on Ranger-Zine.pdf (4 pages, 3014698 bytes).
+Output written on Ranger-Zine.pdf (2 pages, 2919149 bytes).
 PDF statistics:
- 51 PDF objects out of 1000 (max. 8388607)
+ 43 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 36 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 31 words of extra memory for PDF output out of 10000 (max. 10000000)
 

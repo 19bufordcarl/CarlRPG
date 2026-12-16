@@ -1,12 +1,13 @@
 ---
 title: Runesmith
 author: Class Handbook
-tagline: Your trusty class handbook for fantasy gaming.
+tagline: 
 coverart: oseRunes.png
 splashart: magicSword.jpg
 splashart-caption: Nothing makes a hero more than reforging an ancient magic sword.
 endart: dwarfSmith.jpg
 endart-caption: A runesmith uses their craft to evoke ancient magic.
+covercheat: 0RunesmithZine-cheatsheet
 ---
 
 ```{=latex}
@@ -68,6 +69,10 @@ Runesmiths learn to craft runes of power — secret, carved symbols imbued with 
 
 **Maximum number of runes:** Laws of deep magic and the celestial bodies govern the runes. A Runesmith can carve each rune they know but once per day and can only have active runes equal to their level at a time. If a Runesmith carves runes beyond their limit, their other runes lose their power, starting with the first carved. Only successfully carved runes count for these limits.
 
+```{=latex}
+\newpage
+```
+
 ## Level 1: Enchanted Weapon
 
 When you first choose this class and over a period of extended downtime, you can enchant one weapon with your rune magic. You roll an additional 1d4 when rolling the weapon's damage. You can only have one such weapon enchanted in this way at a time.
@@ -79,6 +84,10 @@ When you attack, you can make two weapon attacks.
 ## Level 7: Mighty Enchantment
 
 If the d4 you roll for Enchanted Weapon rolls a 4, roll an additional 1d4. Repeat this process for the extra dice granted by this feature.
+
+```{=latex}
+\newpage
+```
 
 # Runes of Power
 

@@ -57,6 +57,8 @@ You have unmatched experienced roaming the wilds and leading expeditions.
 
 **Druidic Novice.** You have picked up druidic magic allowing you to speak with animals. You must perform a ritual that takes 1 minute in order to activate this feature, which then lasts for 1 hour.
 
+<!-- latex: \newpage -->
+
 ## Level 3: Superior Strike
 
 You can make a total of three attacks when you use rapid strike.

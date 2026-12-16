@@ -76,6 +76,8 @@ Several beast forms are detailed at the bottom of the class description. A form 
 
 Your druidic magic has taught you how to perform a ritual that allows you to speak with animals. You must perform a ritual that takes 1 minute in order to activate this feature, which then lasts for 1 hour.
 
+<!-- latex: \newpage -->
+
 ## Wild Shape Forms
 
 Each form lists a level. You can only transform into a form whose level is less than or equal to your Druid Shifter level.
@@ -88,7 +90,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Wolf
 
->***Level 1 Form***
+***Level 1 Form***
 
 |      Stat      |  Value  |
 | :------------: | :-----: |
@@ -110,9 +112,11 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ---
 
+<!-- latex: \newpage -->
+
 ### Rat
 
->***Level 1 Form***
+***Level 1 Form***
 
 |     Stat     |        Value         |
 | :----------: | :------------------: |
@@ -132,7 +136,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Fish
 
->***Level 2 Form***
+***Level 2 Form***
 
 |     Stat     |       Value        |
 | :----------: | :----------------: |
@@ -150,9 +154,11 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ---
 
+<!-- latex: \newpage -->
+
 ### Bird
 
->***Level 4 Form***
+***Level 4 Form***
 
 |     Stat     |       Value        |
 | :----------: | :----------------: |
@@ -170,7 +176,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ### Bear
 
->***Level 8 Form***
+***Level 8 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
@@ -192,9 +198,11 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ---
 
+<!-- latex: \newpage -->
+
 ### Sabre Tooth Tiger
 
->***Level 10 Form***
+***Level 10 Form***
 
 |     Stat     | Value  |
 | :----------: | :----: |
@@ -216,11 +224,13 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ---
 
-## Druid Shifter Spells
+<!-- latex: \newpage -->
+
+# Druid Shifter Spells
 
 *Random spell generation optional.*
 
-### Cantrips
+## Cantrips
 
 | d6  | Cantrip         |
 | --- | --------------- |
@@ -231,7 +241,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 | 5   | Spare the Dying |
 | 6   | Thorn Whip      |
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d4  | Level 1        |
 | --- | -------------- |
@@ -242,7 +252,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 | 5   | Thunderwave    |
 | 6   | Wall of Fog    |
 
-### Level 2 Spells
+## Level 2 Spells
 
 | d4  | Level 2           |
 | --- | ----------------- |
@@ -253,11 +263,9 @@ Each form lists a level. You can only transform into a form whose level is less 
 | 5   | Spike Growth      |
 | 6   | Warding Wind      |
 
-# Druid Shifter Spell List
-
-Spells descriptions are listed below.
-
 ---
+
+<!-- latex: \newpage -->
 
 ## Augury
 
@@ -290,6 +298,8 @@ The healing increases to 4d6 + your Magic Bonus if you use a level 2 slot and 6d
 You see the presence of magical effects within 30 feet on objects that are visible to you. Magic appears as a faint aura, the details of which allow you to determine its origin and the basic details of its effect.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Druidcraft
 
@@ -423,6 +433,8 @@ The transformation of the ground is camouflaged to look natural. Any creature th
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Thorn Whip
 
 **Level:** Cantrip
@@ -446,6 +458,8 @@ The damage increases to 2d6 at Druid level 5 and 3d6 at Druid level 9.
 You create a thick, billowing wall of fog that blocks sight and sound. It is one-foot thick, 10 feet high, and up to 30 feet long. The wall can bend and turn as you wish, but all of it must be within the spell's range when you create it.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Warding Wind
 

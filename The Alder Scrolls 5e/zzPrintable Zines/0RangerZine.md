@@ -2,11 +2,11 @@
 title: Ranger
 author: Class Handbook
 tagline: 
-coverart: orcRanger.jpg
-splashart: rangerSD.png
-splashart-caption: A ranger is at home in the wilds.
-endart: wanderer.png
-endart-caption: A ranger is a natural companion to animals.
+coverart: wanderer.png
+splashart: 
+splashart-caption: 
+endart: rangerSD.png
+endart-caption: A ranger is at home in the wilds.
 ---
 
 ```{=latex}
@@ -71,6 +71,10 @@ You have unmatched experienced roaming the wilds and leading expeditions.
 **Lead by Example.** When you make a check, you can provide guidance to your allies. Until your next turn, friendly creatures within 30 feet of you can use your result in place of rolling that same check.
 
 **Druidic Novice.** You have picked up druidic magic allowing you to speak with animals. You must perform a ritual that takes 1 minute in order to activate this feature, which then lasts for 1 hour.
+
+```{=latex}
+\newpage
+```
 
 ## Level 3: Superior Strike
 

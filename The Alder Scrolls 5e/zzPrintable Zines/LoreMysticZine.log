@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 19:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 20:47
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1212,72 +1212,73 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
 
 {C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/carl
 d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./almalexia.jpg>]
-<mysticBook.jpg, id=10, 108.405pt x 108.405pt>
-File: mysticBook.jpg Graphic file (type jpg)
-<use mysticBook.jpg>
-Package pdftex.def Info: mysticBook.jpg  used on input line 50.
-(pdftex.def)             Requested size: 506.0282pt x 506.0282pt.
-LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 52.
- [2
-
- <./mysticBook.jpg>]
+ (0LoreMysticZine-cheatsheet.tex
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 62.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 1.
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 62.
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 1.
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 10.
+LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 10.
+LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <10> not available
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 19.
+LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 1
+9.
 
+(C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
+File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
+)
+LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <10> not available
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 19.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `pbk' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
+(Font)              Font shape `T1/pbk/db/n' tried instead on input line 29.
+)
+[2
+
+
+]
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 71.
+(Font)              <12> on input line 68.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 71.
+(Font)              <8> on input line 68.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 71.
-LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 7
-1.
-
-(C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
-File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
-)
+(Font)              <6> on input line 68.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <12> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 71.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `pbk' (encoding: TS1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 68.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <8> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 71.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 68.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <6> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 71.
-LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
-(Font)              Font shape `T1/pbk/db/n' tried instead on input line 74.
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 89.
-LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 89.
-LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 165.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 68.
 
 [3
 
 
 
+
+
 ]
-LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <14.4> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 233.
+LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
+(Font)              Font shape `T1/pbk/l/it' tried instead on input line 228.
  [4
 
-] [5] [6] [7] [8] [9] [10] [11
+] [5] [6] [7] [8]
+Underfull \vbox (badness 1024) has occurred while \output is active []
 
-]
-<vivec.jpg, id=44, 614.295pt x 794.97pt>
+ [9]
+[10] [11]
+<vivec.jpg, id=43, 614.295pt x 794.97pt>
 File: vivec.jpg Graphic file (type jpg)
 <use vivec.jpg>
-Package pdftex.def Info: vivec.jpg  used on input line 843.
+Package pdftex.def Info: vivec.jpg  used on input line 846.
 (pdftex.def)             Requested size: 354.12144pt x 458.28084pt.
  [12
 
@@ -1289,20 +1290,20 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26812 strings out of 467392
- 570801 string characters out of 5405638
- 1042234 words of memory out of 5000000
- 55483 multiletter control sequences out of 15000+600000
- 659451 words of font info for 167 fonts, out of 8000000 for 9000
+ 26744 strings out of 467392
+ 569265 string characters out of 5405638
+ 1041928 words of memory out of 5000000
+ 55416 multiletter control sequences out of 15000+600000
+ 657381 words of font info for 164 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 136i,17n,156p,1013b,867s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 136i,12n,156p,1013b,381s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on LoreMysticZine.pdf (12 pages, 433504 bytes).
+Output written on LoreMysticZine.pdf (12 pages, 279167 bytes).
 PDF statistics:
- 63 PDF objects out of 1000 (max. 8388607)
+ 62 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 52764 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 50711 words of extra memory for PDF output out of 51595 (max. 10000000)
 

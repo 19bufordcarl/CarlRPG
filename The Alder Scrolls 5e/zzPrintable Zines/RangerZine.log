@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 19:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 21:04
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1199,11 +1199,11 @@ Package caption Info: End \AtBeginDocument code.
 Package babel Info: Main language set to 'english'.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <20.74> not available
 (Font)              Font shape `T1/pbk/l/n' tried instead on input line 41.
-<orcRanger.jpg, id=4, 108.405pt x 108.405pt>
-File: orcRanger.jpg Graphic file (type jpg)
-<use orcRanger.jpg>
-Package pdftex.def Info: orcRanger.jpg  used on input line 41.
-(pdftex.def)             Requested size: 387.25708pt x 387.25708pt.
+<wanderer.png, id=4, 1666.225pt x 1293.83376pt>
+File: wanderer.png Graphic file (type png)
+<use wanderer.png>
+Package pdftex.def Info: wanderer.png  used on input line 41.
+(pdftex.def)             Requested size: 455.27676pt x 353.52515pt.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
 (Font)              Font shape `T1/pbk/l/n' tried instead on input line 41.
 [1
@@ -1211,84 +1211,73 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
 
 
 {C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/carl
-d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./orcRanger.jpg>]
-<rangerSD.png, id=10, 447.17062pt x 635.37375pt>
-File: rangerSD.png Graphic file (type png)
-<use rangerSD.png>
-Package pdftex.def Info: rangerSD.png  used on input line 49.
-(pdftex.def)             Requested size: 421.13194pt x 598.37602pt.
-LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 51.
- [2
-
- <./rangerSD.png>]
+d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./wanderer.png>]
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 60.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 51.
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 60.
-
-(C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 51.
+ (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 69.
+(Font)              <12> on input line 60.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 69.
+(Font)              <8> on input line 60.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 69.
+(Font)              <6> on input line 60.
 LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 6
-9.
-
+0.
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
 File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
 )
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <12> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 69.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 60.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `pbk' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <8> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 69.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 60.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <6> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 69.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 60.
 LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
-(Font)              Font shape `T1/pbk/db/n' tried instead on input line 72.
+(Font)              Font shape `T1/pbk/db/n' tried instead on input line 63.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 87.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 78.
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 87.
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 78.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 163.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 154.
 
-[3
+[2
 
 
 
-] [4
-
+] [3
 
 ]
-<wanderer.png, id=24, 1666.225pt x 1293.83376pt>
-File: wanderer.png Graphic file (type png)
-<use wanderer.png>
-Package pdftex.def Info: wanderer.png  used on input line 207.
-(pdftex.def)             Requested size: 354.12144pt x 274.97058pt.
- [5
+<rangerSD.png, id=19, 447.17062pt x 635.37375pt>
+File: rangerSD.png Graphic file (type png)
+<use rangerSD.png>
+Package pdftex.def Info: rangerSD.png  used on input line 200.
+(pdftex.def)             Requested size: 354.12144pt x 503.17102pt.
+LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
+(Font)              Font shape `T1/pbk/l/it' tried instead on input line 202.
+ [4
 
 
- <./wanderer.png>] (RangerZine.aux)
+ <./rangerSD.png>] (RangerZine.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26704 strings out of 467392
- 569440 string characters out of 5405638
+ 26697 strings out of 467392
+ 569301 string characters out of 5405638
  1041022 words of memory out of 5000000
- 55428 multiletter control sequences out of 15000+600000
+ 55421 multiletter control sequences out of 15000+600000
  654109 words of font info for 131 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  136i,17n,156p,1009b,861s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1296,9 +1285,9 @@ Here is how much of TeX's memory you used:
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on RangerZine.pdf (5 pages, 3009674 bytes).
+Output written on RangerZine.pdf (4 pages, 2914965 bytes).
 PDF statistics:
- 43 PDF objects out of 1000 (max. 8388607)
+ 39 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 48668 words of extra memory for PDF output out of 51595 (max. 10000000)
+ 48663 words of extra memory for PDF output out of 51595 (max. 10000000)
 

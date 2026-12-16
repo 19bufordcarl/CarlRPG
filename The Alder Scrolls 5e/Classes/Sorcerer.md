@@ -73,7 +73,9 @@ You gain resistance to fire, cold, or lightning damage in accordance with your s
 
 ---
 
-# Sorcerous Specialty
+# Sorcerous Specialties
+
+<!-- latex: \clearpage -->
 
 ## Pyromancy
 
@@ -129,6 +131,8 @@ Your flame mastery lets you propel yourself through the air, gaining a fly speed
 
 ---
 
+<!-- latex: \clearpage -->
+
 ## Cryomancy
 
 You are trained in the ways of magical frost. Frost is patient, quiet, but inevitable.
@@ -180,6 +184,8 @@ Once you use this feature, you cannot use it again until you finish a short rest
 The frost magic that flows through you fortifies your physical form, granting you superior durability and strengthened willpower. You gain +1 AC and proficiency with Constitution saving throws.
 
 ---
+
+<!-- latex: \clearpage -->
 
 ## Electromancy
 

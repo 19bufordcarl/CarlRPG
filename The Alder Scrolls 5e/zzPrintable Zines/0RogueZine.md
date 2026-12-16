@@ -24,18 +24,18 @@ endart-caption: A rogue drops into action
 
 ## Rogue Features
 
-| Level | Class Features                  |
-| ----- | ------------------------------- |
-| 1     | Sneak Attack, Roguish Archetype |
-| 2     | —                               |
-| 3     | Cunning Action                  |
-| 4     | —                               |
-| 5     | —                               |
-| 6     | —                               |
-| 7     | —                               |
-| 8     | —                               |
-| 9     | Uncanny Dodge                   |
-| 10    | —                               |
+| Level | Sneak Attack Dice | Class Features                  |
+| ----- | :---------------: | ------------------------------- |
+| 1     |        1d6        | Sneak Attack, Roguish Archetype |
+| 2     |        1d6        | —                               |
+| 3     |        2d6        | Cunning Action                  |
+| 4     |        2d6        | —                               |
+| 5     |        3d6        | —                               |
+| 6     |        3d6        | —                               |
+| 7     |        4d6        | —                               |
+| 8     |        4d6        | —                               |
+| 9     |       5d10        | Uncanny Dodge                   |
+| 10    |       5d10        | —                               |
 
 ## Rogue Bonuses
 

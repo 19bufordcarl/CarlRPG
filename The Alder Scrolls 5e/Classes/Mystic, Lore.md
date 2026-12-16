@@ -68,12 +68,11 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 You can spend 10 minutes in quiet meditation, studying a page of text written in a language you do not know or a cypher. Alternatively, you can study the area around you in a 30-foot diameter. At the end of this time, make a DC 10 Arcana check. If you succeed, you can read most of the text or you gain an insight into the past of the place. The DM determines the full scope of what you learn, but typically you learn who built a place, why, and what they used it for. If you fail, you cannot use this class feature on that text or location until you gain a level.
 
-
-## Lore Mystic Spells
+# Lore Spells
 
 *Random spell generation optional.*
 
-### Cantrips
+## Cantrips
 
 | d6  | Cantrip          |
 | --- | ---------------- |
@@ -84,7 +83,7 @@ You can spend 10 minutes in quiet meditation, studying a page of text written in
 | 5   | Ray of Frost     |
 | 6   | Sacred Flame     |
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d10 | Level 1              |
 | --- | -------------------- |
@@ -99,7 +98,9 @@ You can spend 10 minutes in quiet meditation, studying a page of text written in
 | 9   | Mage Armor           |
 | 10  | Wall of Fog          |
 
-### Level 2 Spells
+<!-- latex: \newpage -->
+
+## Level 2 Spells
 
 | d8  | Level 2          |
 | --- | ---------------- |
@@ -112,7 +113,7 @@ You can spend 10 minutes in quiet meditation, studying a page of text written in
 | 7   | Silence          |
 | 8   | Zone of Truth    |
 
-### Level 3 Spells
+## Level 3 Spells
 
 | d8  | Level 3          |
 | --- | ---------------- |
@@ -241,6 +242,8 @@ If the creature ends its turn in a space where it doesn't have line of sight to 
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Feather Fall
 
 **Level:** 1
@@ -305,6 +308,8 @@ Choose a creature that you can see within range. The target must succeed on a Wi
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Levitate
 
 **Level:** 2
@@ -364,6 +369,8 @@ As an action on your later turns, you can control the hand thus again. As part o
 The hand can't attack, activate magic items, or carry more than 10 pounds.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Minor Illusion
 
@@ -494,6 +501,8 @@ Until the spell ends, you can ask the spirit of the corpse up to five questions.
 The dead often demand a service in return for the information they provide. If you accept such a deal, you cannot cast this spell again until you complete the task or make a good faith effort to do so.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Spirit Guardians
 
