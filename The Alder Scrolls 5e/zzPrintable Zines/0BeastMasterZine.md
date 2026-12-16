@@ -2,11 +2,11 @@
 title: Beast Master
 author: Class Handbook
 tagline: 
-coverart: 
+coverart: traveler.jpg
 splashart: 
 splashart-caption: 
-endart: 
-endart-caption: 
+endart: dino.jpg
+endart-caption: Nature provides to those who know how to ask it.
 ---
 
 ```{=latex}
@@ -62,19 +62,17 @@ A Beast Master may attempt to forge a bond with an encountered animal. If the at
 
 **Establishing a connection.** The Beast Master must approach a single animal in a peaceful manner and make a DC 10 Animal Handling check. On a success, the animal becomes the Beast Master's loyal companion.
 
-**Type of animals.** Both wild and domestic animals may be companions. Giant or magical animals may be companions at the DM's discretion.
-
 **Maximum companions.** A Beast Master may have multiple companions, but the sum of the tiers of their companions may not exceed the Beast Master's Magic Bonus. The Companion Combat Statistics table denotes the basic statistics of companions by tier.
 
 ### Companion Combat Statistics
 
-| Tier | AC  | HP  | No. Attacks | Attack Bonus | Damage |
-| ---- | --- | --- | ----------- | ------------ | ------ |
-| 1    | 10  | 1   | 1           | +3           | 1d2    |
-| 2    | 11  | 5   | 1           | +4           | 1d4    |
-| 3    | 12  | 10  | 1           | +5           | 1d6+3  |
-| 4    | 14  | 20  | 1           | +6           | 1d6+4  |
-| 5    | 15  | 40  | 2           | +7           | 1d6+3  |
+| Tier | AC  | HP  | # Atk | Atk Mod | Damage |
+| ---- | --- | --- | ----- | ------- | ------ |
+| 1    | 10  | 1   | 1     | +3      | 1d2    |
+| 2    | 11  | 5   | 1     | +4      | 1d4    |
+| 3    | 12  | 10  | 1     | +5      | 1d6+3  |
+| 4    | 14  | 20  | 1     | +6      | 1d6+4  |
+| 5    | 15  | 40  | 2     | +7      | 1d6+3  |
 
 **Death or dismissal.** Animal companions use death saving throws as if they were another player character. If an animal companion dies or is dismissed, the Beast Master may attempt to forge a connection with a new animal.
 

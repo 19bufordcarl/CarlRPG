@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 19:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 20:41
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -341,7 +341,7 @@ Package pdftex.def Info: LifeMysticZine.pdf , page1 used on input line 7.
 
  <./LifeMysticZine.pdf{C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdf
 tex.map}> <./LifeMysticZine.pdf>]
-<LifeMysticZine.pdf, id=24, page=2, 614.295pt x 794.97pt>
+<LifeMysticZine.pdf, id=26, page=2, 614.295pt x 794.97pt>
 File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 2>
 Package pdftex.def Info: LifeMysticZine.pdf , page2 used on input line 7.
@@ -350,7 +350,7 @@ File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 2>
 Package pdftex.def Info: LifeMysticZine.pdf , page2 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<LifeMysticZine.pdf, id=25, page=7, 614.295pt x 794.97pt>
+<LifeMysticZine.pdf, id=27, page=7, 614.295pt x 794.97pt>
 File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 7>
 Package pdftex.def Info: LifeMysticZine.pdf , page7 used on input line 7.
@@ -370,7 +370,7 @@ Package pdftex.def Info: LifeMysticZine.pdf , page7 used on input line 7.
  [2
 
  <./LifeMysticZine.pdf> <./LifeMysticZine.pdf>]
-<LifeMysticZine.pdf, id=35, page=6, 614.295pt x 794.97pt>
+<LifeMysticZine.pdf, id=37, page=6, 614.295pt x 794.97pt>
 File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 6>
 Package pdftex.def Info: LifeMysticZine.pdf , page6 used on input line 7.
@@ -379,7 +379,7 @@ File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 6>
 Package pdftex.def Info: LifeMysticZine.pdf , page6 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<LifeMysticZine.pdf, id=36, page=3, 614.295pt x 794.97pt>
+<LifeMysticZine.pdf, id=38, page=3, 614.295pt x 794.97pt>
 File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 3>
 Package pdftex.def Info: LifeMysticZine.pdf , page3 used on input line 7.
@@ -399,7 +399,7 @@ Package pdftex.def Info: LifeMysticZine.pdf , page3 used on input line 7.
  [3
 
  <./LifeMysticZine.pdf> <./LifeMysticZine.pdf>]
-<LifeMysticZine.pdf, id=40, page=4, 614.295pt x 794.97pt>
+<LifeMysticZine.pdf, id=42, page=4, 614.295pt x 794.97pt>
 File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 4>
 Package pdftex.def Info: LifeMysticZine.pdf , page4 used on input line 7.
@@ -408,7 +408,7 @@ File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 4>
 Package pdftex.def Info: LifeMysticZine.pdf , page4 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<LifeMysticZine.pdf, id=41, page=5, 614.295pt x 794.97pt>
+<LifeMysticZine.pdf, id=43, page=5, 614.295pt x 794.97pt>
 File: LifeMysticZine.pdf Graphic file (type pdf)
 <use LifeMysticZine.pdf, page 5>
 Package pdftex.def Info: LifeMysticZine.pdf , page5 used on input line 7.
@@ -445,9 +445,9 @@ Here is how much of TeX's memory you used:
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on LifeMystic-Zine.pdf (4 pages, 567083 bytes).
+Output written on LifeMystic-Zine.pdf (4 pages, 2515480 bytes).
 PDF statistics:
- 49 PDF objects out of 1000 (max. 8388607)
+ 51 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  51 words of extra memory for PDF output out of 10000 (max. 10000000)
 

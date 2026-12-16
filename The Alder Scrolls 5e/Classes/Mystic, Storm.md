@@ -80,7 +80,7 @@ When you roll lightning or thunder damage, you can deal maximum damage instead o
 
 ## Storm Mystic Spells
 
-The tables are numbered for random spell selection.
+*Random spell generation optional.*
 
 ### Cantrips
 

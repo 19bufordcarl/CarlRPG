@@ -1,12 +1,13 @@
 ---
 title: Illusionist
 author: Class Handbook
-tagline: Your trusty class handbook for fantasy gaming.
-coverart: mageThief.jpg
-splashart: mirror.jpg
-splashart-caption: Is a reflection the truth, or just another illusion?
-endart: shadow.jpg
-endart-caption: An illusionist is a master of the shadows.
+tagline: 
+coverart: oseIllusion.png
+splashart: 
+splashart-caption: 
+endart: mageThief.jpg
+endart-caption: An illusionist is a master of misdirection.
+covercheat: 0IllusionistZine-cheatsheet
 ---
 
 ```{=latex}
@@ -79,6 +80,10 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 | 9     | 4   | 3   | 1   |
 | 10    | 4   | 3   | 2   |
 
+```{=latex}
+\newpage
+```
+
 ## Level 5: Illusory Copy
 
 As an action, you can create a perfect visual illusion of yourself at a point you can see within 30 feet. The illusion is intangible. It lasts for 1 minute but it ends early if you dismiss it or fall unconscious. The illusion is animated and mimics your expressions and gestures. While it persists, you gain the following benefits.
@@ -89,11 +94,15 @@ As an action, you can create a perfect visual illusion of yourself at a point yo
 
 **Move**. Once per turn, you can move the illusion up to 30 feet to an unoccupied space you can see that is within 120 feet of yourself.
 
-## Illusionist Spells
+```{=latex}
+\clearpage
+```
 
-The tables are numbered to allow quick generation of spells known for a new character.
+# Illusionist Spells
 
-### Cantrips
+*Random spell generation optional.*
+
+## Cantrips
 
 | d4 | Cantrip |
 | -- | ------- |
@@ -102,7 +111,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 3  | Minor Illusion |
 | 4  | Prestidigitation |
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d6  | Level 1          |
 | --- | ---------------- |
@@ -113,7 +122,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5   | Phantasmal Force |
 | 6   | Wall of Fog      |
 
-### Level 2 Spells
+## Level 2 Spells
 
 | d6 | Level 2 |
 | -- | ------- |
@@ -124,7 +133,11 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5  | Mirror Image |
 | 6  | Misty Step |
 
-### Level 3 Spells
+```{=latex}
+\newpage
+```
+
+## Level 3 Spells
 
 | d6 | Level 3 |
 | -- | ------- |
@@ -134,12 +147,6 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 4  | Hallucinatory Terrain |
 | 5  | Rope Trick |
 | 6  | Spectral Force |
-
-# Illusionist Spell List
-
-Spells descriptions are listed below.
-
----
 
 ## Audible Glamor
 
@@ -162,6 +169,10 @@ You send a bolt of scintillating, chromatic energy at a foe. Make a ranged attac
 The damage increases to 2d8 radiant damage at Illusionist level 5 and 3d8 radiant damage at Illusionist level 9.
 
 ---
+
+```{=latex}
+\newpage
+```
 
 ## Color Spray
 
@@ -249,7 +260,7 @@ Creatures of your choice within range become invisible. The spell ends early imm
 
 **Duration:** Concentration, up to 1 minute
 
-You can create illusory, static objects such as pillars, trees, walls, and other terrain features within 30 feet of yourself. Each object can occupy a space up to 10 feet on each side. You can pass through these objects but cannot see through them. Other creatures treat them as solid. A creature can use its action to inspect an object. It makes a Wisdom saving throw. If it succeeds, it too can move through them.
+You can create illusory, static objects such as pillars, trees, walls, and other terrain features within 30 feet of yourself. Each object can occupy a space up to 10 feet on each side. You can pass through these objects but cannot see through them. Other creatures treat them as solid. A creature can use its action to inspect an object. It makes an Intelligence saving throw. If it succeeds, it too can move through them.
 
 ---
 
@@ -376,6 +387,10 @@ Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied 
 
 ---
 
+```{=latex}
+\newpage
+```
+
 ## Phantasmal Force
 
 **Level:** 1
@@ -432,6 +447,10 @@ You conjure a rope that extends up to 30 feet above you. At the top of the rope 
 Creatures on the platform remain invisible until they take damage or target a hostile creature with a spell or effect. If one creature does so, the platform no longer grants invisibility.
 
 ---
+
+```{=latex}
+\newpage
+```
 
 ## Spectral Force
 

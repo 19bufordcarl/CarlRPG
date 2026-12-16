@@ -78,7 +78,7 @@ You add your Damage Bonus to the damage you deal with any Druid cantrip.
 
 ## Druid Sage Spells
 
-The tables are numbered to allow quick generation of spells known for a new character.
+*Random spell generation optional.*
 
 ### Cantrips
 
@@ -123,10 +123,6 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 2   | Lightning Bolt  |
 | 3   | Revivify        |
 | 4   | Water Breathing |
-
-# Druid Sage Spell List
-
-Spells descriptions are listed below.
 
 ---
 

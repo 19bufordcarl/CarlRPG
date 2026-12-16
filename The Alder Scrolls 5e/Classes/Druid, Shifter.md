@@ -218,7 +218,7 @@ Each form lists a level. You can only transform into a form whose level is less 
 
 ## Druid Shifter Spells
 
-The tables are numbered to allow quick generation of spells known for a new character.
+*Random spell generation optional.*
 
 ### Cantrips
 

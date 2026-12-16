@@ -45,8 +45,8 @@ $Classes = [ordered]@{
     }
     "Beast Master" = @{
         Title = "Beast Master"; Tagline = ""
-        CoverArt = ""; SplashArt = ""; SplashArtCaption = ""
-        EndArt = ""; EndArtCaption = ""
+        CoverArt = "traveler.jpg"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "dino.jpg"; EndArtCaption = "Nature provides to those who know how to ask it."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Dragon Knight" = @{
@@ -74,14 +74,14 @@ $Classes = [ordered]@{
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Illusionist" = @{
-        Title = "Illusionist"; Tagline = "Your trusty class handbook for fantasy gaming."
-        CoverArt = "mageThief.jpg"; SplashArt = "mirror.jpg"; SplashArtCaption = "Is a reflection the truth, or just another illusion?"
-        EndArt = "shadow.jpg"; EndArtCaption = "An illusionist is a master of the shadows."
-        CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
+        Title = "Illusionist"; Tagline = ""
+        CoverArt = "oseIllusion.png"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "mageThief.jpg"; EndArtCaption = "An illusionist is a master of misdirection."
+        CheatSheetCover = "TwoPager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Mystic, Life" = @{
         Title = "Life Mystic"; Tagline = ""
-        CoverArt = "oldWoman.jpg"; SplashArt = ""; SplashArtCaption = ""
+        CoverArt = "oseCleric.png"; SplashArt = ""; SplashArtCaption = ""
         EndArt = "ogCleric.png"; EndArtCaption = "Legends say the magic of healing was the first learned by mortals."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }

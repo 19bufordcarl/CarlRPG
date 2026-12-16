@@ -59,7 +59,7 @@ A spell's duration is the length of time the spell persists after it is cast. A 
 
 ### Concentration
 
-Some spells and other effects require concentration to remain active, as specified in their descriptions. You lose concentration, the effect ends. You can maintain concentration for up to 10 minutes.
+Some spells and other effects require concentration to remain active, as specified in their descriptions. You lose concentration, the effect ends. You can maintain concentration for the length of time specified in the spell.
 
 **Another Concentration Effect.** You lose concentration on an effect the moment you start casting a spell that requires concentration or activate another effect that requires concentration.
 

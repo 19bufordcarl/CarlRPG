@@ -68,9 +68,10 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 You can spend 10 minutes in quiet meditation, studying a page of text written in a language you do not know or a cypher. Alternatively, you can study the area around you in a 30-foot diameter. At the end of this time, make a DC 10 Arcana check. If you succeed, you can read most of the text or you gain an insight into the past of the place. The DM determines the full scope of what you learn, but typically you learn who built a place, why, and what they used it for. If you fail, you cannot use this class feature on that text or location until you gain a level.
 
+
 ## Lore Mystic Spells
 
-The tables are numbered for random spell selection.
+*Random spell generation optional.*
 
 ### Cantrips
 
@@ -123,10 +124,6 @@ The tables are numbered for random spell selection.
 | 6   | Speak with Dead  |
 | 7   | Spirit Guardians |
 | 8   | Water Breathing  |
-
-# Lore Mystic Spell List
-
-Spells descriptions are listed below.
 
 ---
 

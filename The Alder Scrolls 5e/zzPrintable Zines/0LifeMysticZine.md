@@ -2,7 +2,7 @@
 title: Life Mystic
 author: Class Handbook
 tagline: 
-coverart: oldWoman.jpg
+coverart: oseCleric.png
 splashart: 
 splashart-caption: 
 endart: ogCleric.png
@@ -83,11 +83,11 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 
 As an action, you present your sacred symbol. All undead within 30 feet of you must make Wisdom saves opposed by your Magic Bonus check. If they fail, they are frightened of you for 1 minute or until they take damage. If they succeed, they are immune to your use of this feature for the next 24 hours.
 
-## Life Mystic Spells
+# Life Spells
 
-The tables are numbered to allow quick generation of spells known for a new character.
+*Random spell generation optional.*
 
-### Cantrips
+## Cantrips
 
 | d6  | Cantrip         |
 | --- | --------------- |
@@ -98,7 +98,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5   | Thaumaturgy     |
 | 6   | True Strike     |
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d6  | Level 1        |
 | --- | -------------- |
@@ -109,7 +109,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5   | Guiding Bolt   |
 | 6   | Inflict Wounds |
 
-### Level 2 Spells
+## Level 2 Spells
 
 | d6  | Level 2           |
 | --- | ----------------- |
@@ -120,7 +120,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5   | Spectral Weapon   |
 | 6   | Zone of Truth     |
 
-### Level 3 Spells
+## Level 3 Spells
 
 | d6  | Level 3                |
 | --- | ---------------------- |
@@ -130,10 +130,6 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 4   | Revivify               |
 | 5   | Speak with Dead        |
 | 6   | Spirit Guardians       |
-
-# Life Mystic Spell List
-
-Spells descriptions are listed below.
 
 ---
 

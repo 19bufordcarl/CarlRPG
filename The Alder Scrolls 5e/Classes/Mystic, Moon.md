@@ -94,7 +94,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 ## Moon Mystic Spells
 
-The tables are numbered for random spell selection.
+*Random spell generation optional.*
 
 ### Cantrips
 
