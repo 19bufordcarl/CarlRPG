@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Viper
 
-| **Primary Ability**            | Dexterity                                        |
-| ------------------------------ | ------------------------------------------------ |
-| **Hit Points**                 | 1d4                                              |
-| **Saving Throw Proficiencies** | Dexterity, Intelligence                          |
-| **Skill Proficiencies**        | Medicine, Stealth + choose 2 skills              |
-| **Weapon Proficiencies**       | Choose 3 categories                              |
-| **Starting Equipment**         | Studded Jacket, 2 Daggers, Sabre, Poisoner's Kit |
+| **Saving Throws**        | Dexterity, Constitution, Intelligence            |
+| ------------------------ | ------------------------------------------------ |
+| **Hit Points**           | 1d4                                              |
+| **Skill Proficiencies**  | Medicine, Stealth + choose 2 skills              |
+| **Weapon Proficiencies** | Choose 3 categories                              |
+| **Starting Equipment**   | Studded Jacket, 2 Daggers, Sabre, Poisoner's Kit |
 
 ## Viper Features
 
@@ -37,6 +38,8 @@
 | 8     |    +7    |   +5   |   +4    |  +4   |  +7   |
 | 9     |    +8    |   +5   |   +5    |  +5   |  +8   |
 | 10    |    +8    |   +5   |   +5    |  +5   |  +8   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Poisoner
 

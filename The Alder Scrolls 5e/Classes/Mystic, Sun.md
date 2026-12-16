@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Sun Mystic
 
-| **Primary Ability**            | Charisma                                      |
-| ------------------------------ | --------------------------------------------- |
-| **Hit Points**                 | 1d6                                           |
-| **Saving Throw Proficiencies** | Wisdom, Charisma                              |
-| **Skill Proficiencies**        | Choose 2 skills                               |
-| **Weapon Proficiencies**       | Choose 2 categories                           |
-| **Starting Equipment**         | Padded Jacket, Longbow, Dagger, Golden Amulet |
+| **Saving Throws**        | Wisdom, Charisma                              |
+| ------------------------ | --------------------------------------------- |
+| **Hit Points**           | 1d6                                           |
+| **Skill Proficiencies**  | Choose 2 skills                               |
+| **Weapon Proficiencies** | Choose 2 categories                           |
+| **Starting Equipment**   | Padded Jacket, Longbow, Dagger, Golden Amulet |
 
 ## Sun Mystic Features
 
@@ -37,6 +38,8 @@
 | 8     |    +7    |   +5   |   +4    |  +7   |  +5   |
 | 9     |    +8    |   +5   |   +4    |  +8   |  +6   |
 | 10    |    +8    |   +5   |   +4    |  +8   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Spellcasting
 

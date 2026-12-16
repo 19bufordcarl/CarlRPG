@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Beast Master
 
-| **Primary Ability**            | Wisdom                                               |
-| ------------------------------ | ---------------------------------------------------- |
-| **Hit Points**                 | 1d6                                                  |
-| **Saving Throw Proficiencies** | Dexterity, Wisdom                                    |
-| **Skill Proficiencies**        | Animal Handling, Nature, Survival                    |
-| **Weapon Proficiencies**       | Choose 3 categories                                  |
-| **Starting Equipment**         | Padded Jacket, Cloak, 2 Handaxes, 2 Daggers, Longbow |
+| **Saving Throws**        | Dexterity, Wisdom                                    |
+| ------------------------ | ---------------------------------------------------- |
+| **Hit Points**           | 1d6                                                  |
+| **Skill Proficiencies**  | Animal Handling, Nature, Survival                    |
+| **Weapon Proficiencies** | Choose 3 categories                                  |
+| **Starting Equipment**   | Padded Jacket, Cloak, 2 Handaxes, 2 Daggers, Longbow |
 
 ## Beast Master Features
 
@@ -37,6 +38,8 @@
 | 8     |    +7    |   +4   |   +4    |  +5   |  +5   |
 | 9     |    +8    |   +5   |   +5    |  +5   |  +6   |
 | 10    |    +8    |   +5   |   +5    |  +5   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Animal Companions
 

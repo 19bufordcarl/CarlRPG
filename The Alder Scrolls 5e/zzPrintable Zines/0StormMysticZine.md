@@ -9,15 +9,18 @@ endart: lightningArrow.jpg
 endart-caption: Lightning is power incarnate, straight from the heavens.
 ---
 
+```{=latex}
+\onecolumn
+```
+
 # Storm Mystic
 
-| **Primary Ability**            | Charisma                             |
-| ------------------------------ | ------------------------------------ |
-| **Hit Points**                 | 1d6                                  |
-| **Saving Throw Proficiencies** | Constitution, Charisma               |
-| **Skill Proficiencies**        | Choose 2 skills                      |
-| **Weapon Proficiencies**       | Choose 3 categories                  |
-| **Starting Equipment**         | Chain Mail, Spear, Longsword, Shield |
+| **Saving Throws**        | Constitution, Wisdom, Charisma       |
+| ------------------------ | ------------------------------------ |
+| **Hit Points**           | 1d6                                  |
+| **Skill Proficiencies**  | Choose 2 skills                      |
+| **Weapon Proficiencies** | Choose 3 categories                  |
+| **Starting Equipment**   | Chain Mail, Spear, Longsword, Shield |
 
 ## Storm Mystic Features
 
@@ -48,6 +51,10 @@ endart-caption: Lightning is power incarnate, straight from the heavens.
 | 8     |    +7    |   +5   |   +5    |  +7   |  +5   |
 | 9     |    +8    |   +5   |   +5    |  +8   |  +6   |
 | 10    |    +8    |   +5   |   +5    |  +8   |  +6   |
+
+```{=latex}
+\twocolumn
+```
 
 ## Level 1: Spellcasting
 

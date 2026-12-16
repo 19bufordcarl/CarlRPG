@@ -9,15 +9,18 @@ endart: dragonSigil.jpg
 endart-caption: 
 ---
 
+```{=latex}
+\onecolumn
+```
+
 # Dragon Knight
 
-| **Primary Ability**            | Strength                                        |
-| ------------------------------ | ----------------------------------------------- |
-| **Hit Points**                 | 1d8                                             |
-| **Saving Throw Proficiencies** | Strength, Constitution                          |
-| **Skill Proficiencies**        | Athletics + choose 1 skill                      |
-| **Weapon Proficiencies**       | Choose 4 categories                             |
-| **Starting Equipment**         | Half Plate, Greatsword, Longsword, Large Shield |
+| **Saving Throws**        | Strength, Constitution                          |
+| ------------------------ | ----------------------------------------------- |
+| **Hit Points**           | 1d8                                             |
+| **Skill Proficiencies**  | Athletics + choose 1 skill                      |
+| **Weapon Proficiencies** | Choose 4 categories                             |
+| **Starting Equipment**   | Half Plate, Greatsword, Longsword, Large Shield |
 
 ## Dragon Knight Features
 
@@ -48,6 +51,10 @@ endart-caption:
 | 8     |    +7    |   +5   |   +4    |  +6   |  +5   |
 | 9     |    +8    |   +5   |   +5    |  +7   |  +6   |
 | 10    |    +8    |   +5   |   +5    |  +7   |  +6   |
+
+```{=latex}
+\twocolumn
+```
 
 ## Level 1: Breath Weapon
 

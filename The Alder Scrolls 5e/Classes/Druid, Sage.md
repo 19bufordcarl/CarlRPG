@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Druid Sage
 
-| **Primary Ability**            | Intelligence                               |
-| ------------------------------ | ------------------------------------------ |
-| **Hit Points**                 | 1d4                                        |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                       |
-| **Skill Proficiencies**        | Animal Handling, Medicine, Nature          |
-| **Weapon Proficiencies**       | Choose 1 category                          |
-| **Starting Equipment**         | Padded Jacket, Robe, Staff, Thorny Circlet |
+| **Saving Throws**        | Intelligence, Wisdom                       |
+| ------------------------ | ------------------------------------------ |
+| **Hit Points**           | 1d4                                        |
+| **Skill Proficiencies**  | Animal Handling, Medicine, Nature          |
+| **Weapon Proficiencies** | Choose 1 category                          |
+| **Starting Equipment**   | Padded Jacket, Robe, Staff, Thorny Circlet |
 
 ## Druid Sage Features
 
@@ -37,6 +38,8 @@
 | 8     |    +4    |   +2   |   +3    |  +7   |  +5   |
 | 9     |    +5    |   +3   |   +3    |  +8   |  +6   |
 | 10    |    +5    |   +3   |   +3    |  +8   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Spellcasting
 

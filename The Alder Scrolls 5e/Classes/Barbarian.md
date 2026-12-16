@@ -39,6 +39,8 @@
 | 9     |    +8    |   +6   |   +5    |  +4   |  +5   |
 | 10    |    +8    |   +6   |   +5    |  +4   |  +5   |
 
+<!-- latex: \twocolumn -->
+
 ## Level 1: Totem Warrior
 
 As a Barbarian, you have been given a totem charm by your clan that is imbued with ancient magic of the wilds. On your turn, you can grasp your charm to activate its magic. You grow to be Large size and gain several effects which are listed below.

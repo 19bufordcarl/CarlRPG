@@ -9,15 +9,18 @@ endart: thiefSD.png
 endart-caption: A rogue drops into action
 ---
 
+```{=latex}
+\onecolumn
+```
+
 # Rogue
 
-| **Primary Ability**            | Dexterity                                               |
-| ------------------------------ | ------------------------------------------------------- |
-| **Hit Points**                 | 1d4                                                     |
-| **Saving Throw Proficiencies** | Dexterity, Intelligence                                 |
-| **Skill Proficiencies**        | Choose 5 skills                                         |
-| **Weapon Proficiencies**       | Choose 3 categories                                     |
-| **Starting Equipment**         | Studded Jacket, Cloak, 2 Daggers, Sabre, Thieves' Tools |
+| **Saving Throws**        | Dexterity, Intelligence                                 |
+| ------------------------ | ------------------------------------------------------- |
+| **Hit Points**           | 1d4                                                     |
+| **Skill Proficiencies**  | Choose 5 skills                                         |
+| **Weapon Proficiencies** | Choose 3 categories                                     |
+| **Starting Equipment**   | Studded Jacket, Cloak, 2 Daggers, Sabre, Thieves' Tools |
 
 ## Rogue Features
 
@@ -48,6 +51,10 @@ endart-caption: A rogue drops into action
 | 8     |    +7    |   +5   |   +4    |  +3   |  +7   |
 | 9     |    +8    |   +5   |   +5    |  +4   |  +8   |
 | 10    |    +8    |   +5   |   +5    |  +4   |  +8   |
+
+```{=latex}
+\twocolumn
+```
 
 ## Level 1: Sneak Attack
 

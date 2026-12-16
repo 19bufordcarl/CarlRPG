@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Necromancer
 
-| **Primary Ability**            | Intelligence                          |
-| ------------------------------ | ------------------------------------- |
-| **Hit Points**                 | 1d6                                   |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                  |
-| **Skill Proficiencies**        | Choose 2 skills                       |
-| **Weapon Proficiencies**       | Choose 1 category                     |
-| **Starting Equipment**         | Padded Jacket, Grimoire, Robe, Dagger |
+| **Saving Throws**        | Intelligence, Wisdom                  |
+| ------------------------ | ------------------------------------- |
+| **Hit Points**           | 1d6                                   |
+| **Skill Proficiencies**  | Choose 2 skills                       |
+| **Weapon Proficiencies** | Choose 1 category                     |
+| **Starting Equipment**   | Padded Jacket, Grimoire, Robe, Dagger |
 
 ## Necromancer Features
 
@@ -37,6 +38,8 @@
 | 8     |    +6    |   +5   |   +4    |  +7   |  +5   |
 | 9     |    +7    |   +5   |   +4    |  +8   |  +6   |
 | 10    |    +7    |   +5   |   +4    |  +8   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Apprentice of Undeath
 

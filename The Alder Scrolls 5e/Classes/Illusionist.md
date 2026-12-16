@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Illusionist
 
-| **Primary Ability**            | Intelligence                       |
-| ------------------------------ | ---------------------------------- |
-| **Hit Points**                 | 1d6                                |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom, Charisma     |
-| **Skill Proficiencies**        | Choose 3 skills                    |
-| **Weapon Proficiencies**       | Choose 1 category                  |
-| **Starting Equipment**         | Padded Jacket, Dagger, Cloak, Wand |
+| **Saving Throws**        | Intelligence, Wisdom, Charisma     |
+| ------------------------ | ---------------------------------- |
+| **Hit Points**           | 1d6                                |
+| **Skill Proficiencies**  | Choose 3 skills                    |
+| **Weapon Proficiencies** | Choose 1 category                  |
+| **Starting Equipment**   | Padded Jacket, Dagger, Cloak, Wand |
 
 ## Illusionist Features
 
@@ -37,6 +38,8 @@
 | 8     |    +5    |   +3   |   +3    |  +7   |  +6   |
 | 9     |    +6    |   +3   |   +3    |  +8   |  +7   |
 | 10    |    +6    |   +3   |   +3    |  +8   |  +7   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Spellcasting
 

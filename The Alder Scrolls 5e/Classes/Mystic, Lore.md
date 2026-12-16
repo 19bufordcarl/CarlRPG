@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Lore Mystic
 
-| **Primary Ability**            | Intelligence                               |
-| ------------------------------ | ------------------------------------------ |
-| **Hit Points**                 | 1d4                                        |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                       |
-| **Skill Proficiencies**        | Choose 2 skills                            |
-| **Weapon Proficiencies**       | Choose 1 category                          |
-| **Starting Equipment**         | Padded Jacket, 2 Daggers, Staff, Orb, Robe |
+| **Saving Throws**        | Intelligence, Wisdom                       |
+| ------------------------ | ------------------------------------------ |
+| **Hit Points**           | 1d4                                        |
+| **Skill Proficiencies**  | Choose 2 skills                            |
+| **Weapon Proficiencies** | Choose 1 category                          |
+| **Starting Equipment**   | Padded Jacket, 2 Daggers, Staff, Orb, Robe |
 
 ## Lore Mystic Features
 
@@ -37,6 +38,8 @@
 | 8     |    +5    |   +3   |   +3    |  +7   |  +6   |
 | 9     |    +6    |   +3   |   +4    |  +8   |  +7   |
 | 10    |    +6    |   +3   |   +4    |  +8   |  +7   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Spellcasting
 

@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Druid Shifter
 
-| **Primary Ability**            | Wisdom                                     |
-| ------------------------------ | ------------------------------------------ |
-| **Hit Points**                 | 1d6                                        |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                       |
-| **Skill Proficiencies**        | Animal Handling, Nature, Survival          |
-| **Weapon Proficiencies**       | Choose 1 category                          |
-| **Starting Equipment**         | Padded Jacket, Robe, Staff, Thorny Circlet |
+| **Saving Throws**        | Intelligence, Wisdom                       |
+| ------------------------ | ------------------------------------------ |
+| **Hit Points**           | 1d6                                        |
+| **Skill Proficiencies**  | Animal Handling, Nature, Survival          |
+| **Weapon Proficiencies** | Choose 1 category                          |
+| **Starting Equipment**   | Padded Jacket, Robe, Staff, Thorny Circlet |
 
 ## Druid Shifter Features
 
@@ -37,6 +38,8 @@
 | 8     |    +7    |   +4   |   +4    |  +6   |  +5   |
 | 9     |    +8    |   +5   |   +5    |  +7   |  +6   |
 | 10    |    +8    |   +5   |   +5    |  +7   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Spellcasting
 

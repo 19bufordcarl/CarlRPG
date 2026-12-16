@@ -9,15 +9,18 @@ endart: azura-bw.jpg
 endart-caption: Come moon and star, let us gaze upon the world.
 ---
 
+```{=latex}
+\onecolumn
+```
+
 # Moon Mystic
 
-| **Primary Ability**            | Wisdom                                         |
-| ------------------------------ | ---------------------------------------------- |
-| **Hit Points**                 | 1d6                                            |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                           |
-| **Skill Proficiencies**        | Choose 2 skills                                |
-| **Weapon Proficiencies**       | Choose 1 category                              |
-| **Starting Equipment**         | Padded Jacket, Handaxe, Dagger, Moonstone Ring |
+| **Saving Throws**        | Intelligence, Wisdom                           |
+| ------------------------ | ---------------------------------------------- |
+| **Hit Points**           | 1d6                                            |
+| **Skill Proficiencies**  | Choose 2 skills                                |
+| **Weapon Proficiencies** | Choose 1 category                              |
+| **Starting Equipment**   | Padded Jacket, Handaxe, Dagger, Moonstone Ring |
 
 ## Moon Mystic Features
 
@@ -48,6 +51,10 @@ endart-caption: Come moon and star, let us gaze upon the world.
 | 8     |    +5    |   +3   |   +4    |  +7   |  +5   |
 | 9     |    +6    |   +3   |   +4    |  +8   |  +6   |
 | 10    |    +6    |   +3   |   +4    |  +8   |  +6   |
+
+```{=latex}
+\twocolumn
+```
 
 ## Level 1: Spellcasting
 

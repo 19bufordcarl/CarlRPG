@@ -31,29 +31,28 @@ d20s.
 
 \subsection{Ability Checks}\label{ability-checks}
 
-You make an ability check when you attempt a risky action.
-
-\subsection{Format}\label{format}
-
-A check looks like this:
+You make an ability check when you attempt a risky action. Usually an
+appropriate skill should be chosen rather than an ability score unless
+no skill could apply. A check looks like this:
 
 \begin{itemize}
 \tightlist
 \item
-  Make a Strength (Athletics) check.
+  Make an Athletics check.
 \item
   Make a Constitution check.
 \end{itemize}
 
 \subsection{Modifiers}\label{modifiers}
 
-The check format tells you which modifiers to use.
+The check format tells you which modifiers to use. The standard DC in
+either case is 15. The DM can modify this as needed.
 
-\textbf{Ability Modifier.} Use the modifier for the ability listed in
-the check.
+\textbf{Ability Score.} If the check lists an ability, the modifier
+equals the modifier for that ability.
 
-\textbf{Proficiency.} If the check lists a skill, you add your
-proficiency to the check if you are proficient with it.
+\textbf{Skill Bonus.} If the check lists a skill, the modifier equals
+your Skill Bonus if you are proficient in that skill, otherwise it is 0.
 
 \subsection{Target Number: DC}\label{target-number-dc}
 
@@ -64,15 +63,10 @@ like this:
 \begin{itemize}
 \tightlist
 \item
-  Make a DC 15 Strength (Athletics) check.
+  Make a DC 15 Athletics check.
 \item
   Make a DC 10 Constitution check.
 \end{itemize}
-
-\subsection{Resolution}\label{resolution}
-
-The rules either give a specific outcome for success or failure, or the
-DM determines what happens based on the situation.
 
 \subsection{Opposed Checks}\label{opposed-checks}
 
@@ -83,36 +77,12 @@ one winner remains.
 \subsection{Saving Throws}\label{saving-throws}
 
 A saving throw, often called a save, represents an attempt to evade
-danger. Some saving throws come up much more than others. Dexterity,
-Constitution, and Wisdom are considered primary saves, they come up the
-most. Strength, Intelligence, and Charisma are considered secondary
-saves, they come up less often.
-
-\subsection{Format}\label{format-1}
-
-When the game calls for a saving throw, it refers to an ability, like
-this: Make a Strength save. Whenever the game refers to a test, it means
-a d20 roll, so a saving throw or a check.
-
-\subsection{Modifiers}\label{modifiers-1}
-
-The saving throw format tells you which modifiers to use.
-
-\textbf{Ability Modifier.} Use the ability listed in the save.
-
-\textbf{Proficiency.} Add your proficiency to the save if a feature of
-your class tells you to.
-
-\subsection{Target Number: DC}\label{target-number-dc-1}
-
-The target number for a saving throw is called the difficulty class,
-abbreviated DC, like this:
-
-\begin{itemize}
-\tightlist
-\item
-  Make a DC 15 Strength save.
-\end{itemize}
+danger. When the game calls for a saving throw, it refers to an ability,
+like this: Make a DC 15 Strength save. Whenever the game refers to a
+test, it means a d20 roll, so a saving throw or a check. Your class
+grants you proficiency in some saving throws. If you are proficient in a
+save, you can add your Defense Bonus in addition to your ability score
+modifier.
 
 \subsection{Hit Points}\label{hit-points}
 
@@ -132,6 +102,14 @@ Death saves represent a character's physical health. Taking a death save
 failure represents significant physical damage. Healing failures is
 difficult. Player characters die when they reach 3 death save failures.
 
+\subsection{Armor Class: AC}\label{armor-class-ac}
+
+Your armor class, abbreviated as AC, describes how hard it is to
+successfully damage your character. It is a combination of your combat
+defense skill and your worn armor. Your AC is equal to the base value
+provided by your worn armor plus your Defense Bonus granted by your
+class.
+
 \subsection{Combat}\label{combat}
 
 In combat you take turns around the table. On your turn, you can move
@@ -145,14 +123,17 @@ and perform an action. With an action you can:
   \begin{itemize}
   \tightlist
   \item
-    Weapons add Strength to attack and damage roll
-  \item
-    Finesse weapons can use Dexterity instead
-  \item
-    If proficient with the weapon, add bonus to hit roll
+    If you are proficient with a weapon, you add your Accuracy Bonus to
+    the attack roll and Damage Bonus to the damage roll.
   \end{itemize}
 \item
   Cast a spell (magic action)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Your Magic Bonus is typically used for any related d20 rolls.
+  \end{itemize}
 \item
   Dash to move a second time
 \item
@@ -163,7 +144,7 @@ and perform an action. With an action you can:
 \item
   Hide from sight (Stealth check)
 \item
-  Influence a creature's attitude (Charisma check)
+  Influence a creature's attitude (Relevant skill check)
 \item
   Use a skill (Relevant skill check)
 \end{itemize}

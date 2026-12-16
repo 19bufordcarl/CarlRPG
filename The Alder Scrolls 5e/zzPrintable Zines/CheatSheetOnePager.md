@@ -6,44 +6,41 @@ If the total of the roll is greater than or equal to the target number, you succ
 
 ## Ability Checks
 
-You make an ability check when you attempt a risky action. An ability check looks like this:
+You make an ability check when you attempt a risky action. Usually an appropriate skill should be chosen rather than an ability score unless no skill could apply. A check looks like this:
 
-- Make a Strength (Athletics) check.
+- Make an Athletics check.
 - Make a Constitution check.
 
 ## Modifiers
 
-The check format tells you which modifiers to use.
+The check format tells you which modifiers to use. The standard DC in either case is 15. The DM can modify this as needed.
 
-**Ability Modifier.** Use the modifier for the ability listed in the check.
+**Ability Score.** If the check lists an ability, the modifier equals the modifier for that ability.
 
-**Proficiency.** If the check lists a skill, you add your proficiency to the check if you are proficient with it.
-
-**Advantage** means roll twice and take the highest. **Disadvantage** means roll twice and take the lowest.
+**Skill Bonus.** If the check lists a skill, the modifier equals your Skill Bonus if you are proficient in that skill, otherwise it is 0.
 
 ## Target Number: DC
 
 The target number for a skill is called the difficulty class, abbreviated DC. The rules often include the DC in the check description, like this:
 
-- Make a DC 15 Strength (Athletics) check.
+- Make a DC 15 Athletics check.
 - Make a DC 10 Constitution check.
 
 ## Saving Throws
 
-A saving throw, often called a save, represents an attempt to evade danger. When the game calls for a saving throw, it refers to an ability, like this: Make a Strength save. Whenever the game refers to a test, it means a d20 roll, so a saving throw or a check. Saving throws have their own modifiers like ability checks, but they are tracked separately.
+A saving throw, often called a save, represents an attempt to evade danger. When the game calls for a saving throw, it refers to an ability, like this: Make a DC 15 Strength save. Whenever the game refers to a test, it means a d20 roll, so a saving throw or a check. Your class grants you proficiency in some saving throws. If you are proficient in a save, you can add your Defense Bonus in addition to your ability score modifier.
 
 ## Combat
 
 In combat you take turns around the table. On your turn, you can move and perform an action. With an action you can:
 
 - Attack (d20 to hit then separate damage roll)
-	- Weapons add Strength to attack and damage roll
-	- Finesse weapons can use Dexterity instead
-	- If proficient with the weapon, add bonus to hit roll
+	- If you are proficient with a weapon, you add your Accuracy Bonus to the attack roll and Damage Bonus to the damage roll.
 - Cast a spell (magic action)
+	- Your Magic Bonus is typically used for any related d20 rolls.
 - Dash to move a second time
 - Dodge to grant disadvantage on attacks against you for 1 round
 - Disengage, allowing you to move this turn without provoking opportunity attacks
 - Hide from sight (Stealth check)
-- Influence a creature's attitude (Charisma check)
+- Influence a creature's attitude (Relevant skill check)
 - Use a skill (Relevant skill check)

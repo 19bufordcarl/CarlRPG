@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Ranger
 
-| **Primary Ability**            | Strength                                              |
-| ------------------------------ | ----------------------------------------------------- |
-| **Hit Points**                 | 1d6                                                   |
-| **Saving Throw Proficiencies** | Strength, Dexterity                                   |
-| **Skill Proficiencies**        | Choose 4 skills                                       |
-| **Weapon Proficiencies**       | Choose 3 categories                                   |
-| **Starting Equipment**         | Studded Jacket, Cloak, 2 Handaxes, 2 Daggers, Longbow |
+| **Saving Throws**        | Strength, Dexterity                                   |
+| ------------------------ | ----------------------------------------------------- |
+| **Hit Points**           | 1d6                                                   |
+| **Skill Proficiencies**  | Choose 4 skills                                       |
+| **Weapon Proficiencies** | Choose 3 categories                                   |
+| **Starting Equipment**   | Studded Jacket, Cloak, 2 Handaxes, 2 Daggers, Longbow |
 
 ## Ranger Features
 
@@ -37,6 +38,8 @@
 | 8     |    +7    |   +5   |   +4    |  +5   |  +6   |
 | 9     |    +8    |   +5   |   +5    |  +6   |  +7   |
 | 10    |    +8    |   +5   |   +5    |  +6   |  +7   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Rapid Strike
 

@@ -9,15 +9,18 @@ endart: giantGuy.jpg
 endart-caption: The primal force of the wilds flows through its warriors.
 ---
 
+```{=latex}
+\onecolumn
+```
+
 # Barbarian
 
-| **Primary Ability**            | Strength                          |
-| ------------------------------ | --------------------------------- |
-| **Hit Points**                 | 1d8                               |
-| **Saving Throw Proficiencies** | Strength, Constitution            |
-| **Skill Proficiencies**        | Athletics, Survival               |
-| **Weapon Proficiencies**       | Choose 4 categories               |
-| **Starting Equipment**         | Padded Jacket (Hide), 2 Greataxes |
+| **Saving Throws**        | Strength, Constitution            |
+| ------------------------ | --------------------------------- |
+| **Hit Points**           | 1d8                               |
+| **Skill Proficiencies**  | Athletics, Survival               |
+| **Weapon Proficiencies** | Choose 4 categories               |
+| **Starting Equipment**   | Padded Jacket (Hide), 2 Greataxes |
 
 ## Barbarian Features
 
@@ -48,6 +51,10 @@ endart-caption: The primal force of the wilds flows through its warriors.
 | 8     |    +7    |   +5   |   +4    |  +3   |  +4   |
 | 9     |    +8    |   +6   |   +5    |  +4   |  +5   |
 | 10    |    +8    |   +6   |   +5    |  +4   |  +5   |
+
+```{=latex}
+\twocolumn
+```
 
 ## Level 1: Totem Warrior
 

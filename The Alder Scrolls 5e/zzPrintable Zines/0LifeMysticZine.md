@@ -9,15 +9,18 @@ endart: ogCleric.png
 endart-caption: Legends say the magic of healing was the first learned by mortals.
 ---
 
+```{=latex}
+\onecolumn
+```
+
 # Life Mystic
 
-| **Primary Ability**            | Wisdom                                                |
-| ------------------------------ | ----------------------------------------------------- |
-| **Hit Points**                 | 1d6                                                   |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                                  |
-| **Skill Proficiencies**        | Choose 2 skills                                       |
-| **Weapon Proficiencies**       | Choose 2 categories                                   |
-| **Starting Equipment**         | Mace, Dagger, Chain Mail, Large Shield, Sacred Symbol |
+| **Saving Throws**        | Intelligence, Wisdom, Charisma                        |
+| ------------------------ | ----------------------------------------------------- |
+| **Hit Points**           | 1d6                                                   |
+| **Skill Proficiencies**  | Choose 2 skills                                       |
+| **Weapon Proficiencies** | Choose 2 categories                                   |
+| **Starting Equipment**   | Mace, Dagger, Chain Mail, Large Shield, Sacred Symbol |
 
 ## Life Mystic Features
 
@@ -48,6 +51,10 @@ endart-caption: Legends say the magic of healing was the first learned by mortal
 | 8     |    +6    |   +4   |   +4    |  +7   |  +5   |
 | 9     |    +7    |   +4   |   +5    |  +8   |  +6   |
 | 10    |    +7    |   +4   |   +5    |  +8   |  +6   |
+
+```{=latex}
+\twocolumn
+```
 
 ## Level 1: Spellcasting
 

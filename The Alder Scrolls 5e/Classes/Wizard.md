@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Wizard
 
-| **Primary Ability**            | Intelligence                          |
-| ------------------------------ | ------------------------------------- |
-| **Hit Points**                 | 1d4                                   |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                  |
-| **Skill Proficiencies**        | Choose 2 skills                       |
-| **Weapon Proficiencies**       | Choose 1 category                     |
-| **Starting Equipment**         | Padded Jacket, Staff, Spellbook, Robe |
+| **Saving Throws**        | Intelligence, Wisdom                  |
+| ------------------------ | ------------------------------------- |
+| **Hit Points**           | 1d4                                   |
+| **Skill Proficiencies**  | Choose 2 skills                       |
+| **Weapon Proficiencies** | Choose 1 category                     |
+| **Starting Equipment**   | Padded Jacket, Staff, Spellbook, Robe |
 
 ## Wizard Features
 
@@ -37,6 +38,8 @@
 | 8     |    +4    |   +3   |   +3    |  +7   |  +5   |
 | 9     |    +5    |   +3   |   +3    |  +8   |  +6   |
 | 10    |    +5    |   +3   |   +3    |  +8   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Spellcasting
 

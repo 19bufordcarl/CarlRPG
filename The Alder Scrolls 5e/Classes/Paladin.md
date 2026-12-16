@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Paladin
 
-| **Primary Ability**            | Strength                                    |
-| ------------------------------ | ------------------------------------------- |
-| **Hit Points**                 | 1d8                                         |
-| **Saving Throw Proficiencies** | Strength, Constitution, Wisdom, Charisma    |
-| **Skill Proficiencies**        | Athletics + choose 1 skill                  |
-| **Weapon Proficiencies**       | Choose 3 categories                         |
-| **Starting Equipment**         | Half Plate, Longsword, Large Shield, Dagger |
+| **Saving Throws**        | Strength, Constitution, Wisdom, Charisma    |
+| ------------------------ | ------------------------------------------- |
+| **Hit Points**           | 1d8                                         |
+| **Skill Proficiencies**  | Athletics + choose 1 skill                  |
+| **Weapon Proficiencies** | Choose 3 categories                         |
+| **Starting Equipment**   | Half Plate, Longsword, Large Shield, Dagger |
 
 ## Paladin Features
 
@@ -37,6 +38,8 @@
 | 8     |    +7    |   +5   |   +5    |  +6   |  +5   |
 | 9     |    +8    |   +5   |   +5    |  +7   |  +6   |
 | 10    |    +8    |   +5   |   +5    |  +7   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Detect Soul
 

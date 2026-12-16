@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Fighter
 
-| **Primary Ability**            | Strength                                    |
-| ------------------------------ | ------------------------------------------- |
-| **Hit Points**                 | 1d8                                         |
-| **Saving Throw Proficiencies** | Strength, Dexterity, Constitution           |
-| **Skill Proficiencies**        | Athletics + choose 1 skill                  |
-| **Weapon Proficiencies**       | Choose 4 categories                         |
-| **Starting Equipment**         | Chain Mail, Greatsword, Sabre, Large Shield |
+| **Saving Throws**        | Strength, Dexterity, Constitution           |
+| ------------------------ | ------------------------------------------- |
+| **Hit Points**           | 1d8                                         |
+| **Skill Proficiencies**  | Athletics + choose 1 skill                  |
+| **Weapon Proficiencies** | Choose 4 categories                         |
+| **Starting Equipment**   | Chain Mail, Greatsword, Sabre, Large Shield |
 
 ## Fighter Features
 
@@ -37,6 +38,8 @@
 | 8     |    +7    |   +5   |   +5    |  +2   |  +5   |
 | 9     |    +8    |   +5   |   +5    |  +3   |  +6   |
 | 10    |    +8    |   +5   |   +5    |  +3   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Weapon Specialization
 

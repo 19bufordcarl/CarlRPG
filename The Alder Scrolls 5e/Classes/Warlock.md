@@ -1,12 +1,13 @@
+<!-- latex: \onecolumn -->
+
 # Warlock
 
-| **Primary Ability**            | Intelligence                          |
-| ------------------------------ | ------------------------------------- |
-| **Hit Points**                 | 1d6                                   |
-| **Saving Throw Proficiencies** | Intelligence, Wisdom                  |
-| **Skill Proficiencies**        | Choose 3 skills                       |
-| **Weapon Proficiencies**       | Choose 2 categories                   |
-| **Starting Equipment**         | Padded Jacket, Grimoire, Robe, Dagger |
+| **Saving Throws**        | Intelligence, Wisdom, Charisma        |
+| ------------------------ | ------------------------------------- |
+| **Hit Points**           | 1d6                                   |
+| **Skill Proficiencies**  | Choose 3 skills                       |
+| **Weapon Proficiencies** | Choose 2 categories                   |
+| **Starting Equipment**   | Padded Jacket, Grimoire, Robe, Dagger |
 
 ## Warlock Features
 
@@ -37,6 +38,8 @@
 | 8     |    +5    |   +3   |   +3    |  +7   |  +5   |
 | 9     |    +6    |   +3   |   +3    |  +8   |  +6   |
 | 10    |    +6    |   +3   |   +3    |  +8   |  +6   |
+
+<!-- latex: \twocolumn -->
 
 ## Level 1: Warlock Pact
 

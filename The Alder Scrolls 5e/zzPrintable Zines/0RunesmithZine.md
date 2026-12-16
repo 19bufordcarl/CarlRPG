@@ -9,15 +9,18 @@ endart: dwarfSmith.jpg
 endart-caption: A runesmith uses their craft to evoke ancient magic.
 ---
 
+```{=latex}
+\onecolumn
+```
+
 # Runesmith
 
-| **Primary Ability**            | Strength                                          |
-| ------------------------------ | ------------------------------------------------- |
-| **Hit Points**                 | 1d6                                               |
-| **Saving Throw Proficiencies** | Strength, Intelligence, Wisdom                    |
-| **Skill Proficiencies**        | Choose 2 skills                                   |
-| **Weapon Proficiencies**       | Choose 3 categories                               |
-| **Starting Equipment**         | Battleaxe, Large Shield, Chain Mail, Carver's Kit |
+| **Saving Throws**        | Strength, Intelligence, Wisdom                    |
+| ------------------------ | ------------------------------------------------- |
+| **Hit Points**           | 1d6                                               |
+| **Skill Proficiencies**  | Choose 2 skills                                   |
+| **Weapon Proficiencies** | Choose 3 categories                               |
+| **Starting Equipment**   | Battleaxe, Large Shield, Chain Mail, Carver's Kit |
 
 ## Runesmith Features
 
@@ -48,6 +51,10 @@ endart-caption: A runesmith uses their craft to evoke ancient magic.
 | 8     |    +7    |   +5   |   +4    |  +7   |  +5   |
 | 9     |    +8    |   +5   |   +5    |  +8   |  +6   |
 | 10    |    +8    |   +5   |   +5    |  +8   |  +6   |
+
+```{=latex}
+\twocolumn
+```
 
 ## Level 1: Rune Magic
 

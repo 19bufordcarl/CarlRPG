@@ -45,6 +45,18 @@
 
 People and creatures take a natural liking to you. When you roll initiative, you can also make a DC 10 Charisma check. If you succeed, you call a truce and give both sides the opportunity to interact. If either side does something to offend the other, combat begins as normal. Otherwise, you have the chance to negotiate a truce.
 
+## Level 1: Bardic Charms
+
+**Charms.** You pick up a strange mix of magic from your travels and studies called charms. These are a specific type of spell that do not use slots or levels.
+
+**Saving Throws.** The saving throw DC of your Bard features is 8 + your Magic Bonus.
+
+**Casting Charms.** As an action, you can attempt to cast a charm by making a Magic Bonus check against its DC.
+
+**Learning Charms.** You start with 2 charms known. You gain new charms at the Bard levels denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
+
+**Magical Mishaps.** If you ever roll a critical failure on your check to cast a charm, it backfires. The DM decides the nature of the backfire, but the standard backfire is that if the charm targets a foe, it targets an ally instead and vice versa.
+
 ## Level 1: Bardic Inspiration
 
 During combat, your singing and oration inspire others. On your turn, you gain Bardic Inspiration dice based on your level. When you gain the dice, you can keep them or give some or all of them to friendly creatures that can hear you. A creature can roll a Bardic Inspiration die and add the result as a bonus to an attack roll, a damage roll, or a saving throw. Dice must be spent before rolling the d20 or damage.
@@ -63,18 +75,6 @@ The number of Bardic Inspiration dice you have is a maximum. When you gain dice 
 | 8     | 4d6                     |
 | 9     | 5d6                     |
 | 10    | 5d6                     |
-
-## Level 1: Bardic Charms
-
-**Charms.** You pick up a strange mix of magic from your travels and studies called charms. These are a specific type of spell that do not use slots or levels.
-
-**Saving Throws.** The saving throw DC of your Bard features is 8 + your Magic Bonus.
-
-**Casting Charms.** As an action, you can attempt to cast a charm by making a Magic Bonus check against its DC.
-
-**Learning Charms.** You start with 2 charms known. You gain new charms at the Bard levels denoted in the Bard Features table. You can change the charms you know with different charms whenever you finish a period of extended downtime.
-
-**Magical Mishaps.** If you ever roll a critical failure on your check to cast a charm, it backfires. The DM decides the nature of the backfire, but the standard backfire is that if the charm targets a foe, it targets an ally instead and vice versa.
 
 ## Level 5: Enhanced Charm
 

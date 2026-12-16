@@ -41,6 +41,7 @@
 
 
 
+
 \clearpage
 \twocolumn
 
@@ -55,29 +56,28 @@ you succeed. Otherwise, something goes wrong.
 
 \subsection{Ability Checks}\label{ability-checks}
 
-You make an ability check when you attempt a risky action. An ability
-check looks like this:
+You make an ability check when you attempt a risky action. Usually an
+appropriate skill should be chosen rather than an ability score unless
+no skill could apply. A check looks like this:
 
 \begin{itemize}
 \tightlist
 \item
-  Make a Strength (Athletics) check.
+  Make an Athletics check.
 \item
   Make a Constitution check.
 \end{itemize}
 
 \subsection{Modifiers}\label{modifiers}
 
-The check format tells you which modifiers to use.
+The check format tells you which modifiers to use. The standard DC in
+either case is 15. The DM can modify this as needed.
 
-\textbf{Ability Modifier.} Use the modifier for the ability listed in
-the check.
+\textbf{Ability Score.} If the check lists an ability, the modifier
+equals the score for that ability.
 
-\textbf{Proficiency.} If the check lists a skill, you add your
-proficiency to the check if you are proficient with it.
-
-\textbf{Advantage} means roll twice and take the highest.
-\textbf{Disadvantage} means roll twice and take the lowest.
+\textbf{Skill Bonus.} If the check lists a skill, the modifier equals
+the bonus for that skill.
 
 \subsection{Target Number: DC}\label{target-number-dc}
 
@@ -88,7 +88,7 @@ like this:
 \begin{itemize}
 \tightlist
 \item
-  Make a DC 15 Strength (Athletics) check.
+  Make a DC 15 Athletics check.
 \item
   Make a DC 10 Constitution check.
 \end{itemize}
@@ -97,9 +97,11 @@ like this:
 
 A saving throw, often called a save, represents an attempt to evade
 danger. When the game calls for a saving throw, it refers to an ability,
-like this: Make a Strength save. Whenever the game refers to a test, it
-means a d20 roll, so a saving throw or a check. Saving throws have their
-own modifiers like abilities and skills, but tracked separately.
+like this: Make a DC 15 Strength save. Whenever the game refers to a
+test, it means a d20 roll, so a saving throw or a check. Your class
+grants you proficiency in some saving throws. If you are proficient in a
+save, you can add your Defense Bonus in addition to your ability score
+modifier.
 
 \subsection{Combat}\label{combat}
 
@@ -114,14 +116,17 @@ and perform an action. With an action you can:
   \begin{itemize}
   \tightlist
   \item
-    Weapons add Strength to attack and damage roll
-  \item
-    Finesse weapons can use Dexterity instead
-  \item
-    If proficient with the weapon, add bonus to hit roll
+    If you are proficient with a weapon, you add your Accuracy Bonus to
+    the attack roll and Damage Bonus to the damage roll.
   \end{itemize}
 \item
   Cast a spell (magic action)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Your Magic Bonus is typically used for any related d20 rolls.
+  \end{itemize}
 \item
   Dash to move a second time
 \item
@@ -132,7 +137,7 @@ and perform an action. With an action you can:
 \item
   Hide from sight (Stealth check)
 \item
-  Influence a creature's attitude (Charisma check)
+  Influence a creature's attitude (Relevant skill check)
 \item
   Use a skill (Relevant skill check)
 \end{itemize}

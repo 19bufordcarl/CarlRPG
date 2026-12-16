@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 18:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 19:15
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1214,92 +1214,66 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <14.4> not available
 d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./moonMystic.jpg>
 ]
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 50.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 52.
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <24.88> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 50.
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 52.
 
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 59.
+(Font)              <12> on input line 61.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 59.
+(Font)              <8> on input line 61.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 59.
-LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 5
-9.
+(Font)              <6> on input line 61.
+LaTeX Font Info:    Trying to load font information for TS1+pbk on input line 6
+1.
 
 (C:\Users\carld\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pbk.fd
 File: ts1pbk.fd 2001/06/04 font definitions for TS1/pbk.
 )
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <12> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 59.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 61.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `pbk' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <8> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 59.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 61.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <6> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 59.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 61.
 LaTeX Font Info:    Font shape `T1/pbk/b/n' in size <12> not available
-(Font)              Font shape `T1/pbk/db/n' tried instead on input line 62.
+(Font)              Font shape `T1/pbk/db/n' tried instead on input line 64.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 78.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 79.
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <17.28> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 78.
-
-Overfull \hbox (5.06493pt too wide) in paragraph at lines 90--91
-[]\T1/pbk/l/n/12 (-20) Level  
- []
-
-
-Overfull \hbox (3.7855pt too wide) in paragraph at lines 126--127
-[]\T1/pbk/l/n/12 (-20) Level  
- []
-
-
-Overfull \hbox (11.72966pt too wide) in paragraph at lines 128--129
- []\T1/pbk/l/n/12 (-20) Accuracy 
- []
-
-
-Overfull \hbox (16.39262pt too wide) in paragraph at lines 130--131
- []\T1/pbk/l/n/12 (-20) Damage 
- []
-
-
-Overfull \hbox (10.2034pt too wide) in paragraph at lines 132--133
- []\T1/pbk/l/n/12 (-20) Defense 
- []
-
-
-Overfull \hbox (8.4894pt too wide) in paragraph at lines 134--135
- []\T1/pbk/l/n/12 (-20) Magic 
- []
-
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 79.
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 169.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 155.
+
 [2
+
 
 
 ]
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <10> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 213.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 216.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <10> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 213.
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 216.
 LaTeX Font Info:    Font shape `T1/pbk/m/sc' in size <14.4> not available
-(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 262.
- [3] [4] [5] [6] [7]
+(Font)              Font shape `T1/pbk/l/sc' tried instead on input line 265.
+ [3
+
+] [4] [5] [6] [7]
 <azura-bw.jpg, id=30, 3356.54pt x 3662.68375pt>
 File: azura-bw.jpg Graphic file (type jpg)
 <use azura-bw.jpg>
-Package pdftex.def Info: azura-bw.jpg  used on input line 651.
+Package pdftex.def Info: azura-bw.jpg  used on input line 654.
 (pdftex.def)             Requested size: 354.12144pt x 386.40952pt.
 LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 653.
+(Font)              Font shape `T1/pbk/l/it' tried instead on input line 656.
  [8
 
 
@@ -1310,18 +1284,18 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26802 strings out of 467392
- 570695 string characters out of 5405638
- 1045915 words of memory out of 5000000
+ 26801 strings out of 467392
+ 570686 string characters out of 5405638
+ 1042915 words of memory out of 5000000
  55471 multiletter control sequences out of 15000+600000
- 661016 words of font info for 169 fonts, out of 8000000 for 9000
+ 660920 words of font info for 168 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  136i,17n,156p,1013b,871s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on MoonMysticZine.pdf (8 pages, 3285075 bytes).
+Output written on MoonMysticZine.pdf (8 pages, 3284384 bytes).
 PDF statistics:
  50 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
