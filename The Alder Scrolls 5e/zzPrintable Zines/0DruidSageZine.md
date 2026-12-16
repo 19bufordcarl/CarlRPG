@@ -3,10 +3,11 @@ title: Druid Sage
 author: Class Handbook
 tagline: 
 coverart: lizardDruid.jpg
-splashart: 
-splashart-caption: 
+splashart: oseDruid2.png
+splashart-caption: Animals are a druid's most trusted allies.
 endart: oseDruid.png
 endart-caption: The sage druids are guardians of the natural world.
+covercheat: 0DruidSageZine-cheatsheet
 ---
 
 ```{=latex}
@@ -95,10 +96,6 @@ Your druidic magic has taught you how to perform a ritual that allows you to spe
 
 You add your Damage Bonus to the damage you deal with any Druid cantrip.
 
-```{=latex}
-\newpage
-```
-
 # Druid Sage Spells
 
 *Random spell generation optional.*
@@ -116,9 +113,13 @@ You add your Damage Bonus to the damage you deal with any Druid cantrip.
 
 \*You gain this cantrip via the Sage of Nature class feature; reroll it if you gain it randomly.
 
+```{=latex}
+\newpage
+```
+
 ## Level 1 Spells
 
-| d4  | Level 1        |
+| d6  | Level 1        |
 | --- | -------------- |
 | 1   | Cure Wounds    |
 | 2   | Detect Magic   |
@@ -129,7 +130,7 @@ You add your Damage Bonus to the damage you deal with any Druid cantrip.
 
 ## Level 2 Spells
 
-| d4  | Level 2           |
+| d6  | Level 2           |
 | --- | ----------------- |
 | 1   | Augury            |
 | 2   | Levitate          |
@@ -138,20 +139,22 @@ You add your Damage Bonus to the damage you deal with any Druid cantrip.
 | 5   | Spike Growth      |
 | 6   | Warding Wind      |
 
+## Level 3 Spells
+
+| d6  | Level 3           |
+| --- | ----------------- |
+| 1   | Contact Dryad     |
+| 2   | Fly               |
+| 3   | Lightning Bolt    |
+| 4   | Revivify          |
+| 5   | Speak with Plants |
+| 6   | Water Breathing   |
+
+---
+
 ```{=latex}
 \newpage
 ```
-
-## Level 3 Spells
-
-| d4  | Level 3         |
-| --- | --------------- |
-| 1   | Fly             |
-| 2   | Lightning Bolt  |
-| 3   | Revivify        |
-| 4   | Water Breathing |
-
----
 
 ## Augury
 
@@ -160,6 +163,33 @@ You add your Damage Bonus to the damage you deal with any Druid cantrip.
 You receive an omen from mystical forces about the results of a course of action that you plan to take within the next 30 minutes. The DM chooses whether to answer weal, woe, or a mix of the two, depending on the most likely outcome of the action.
 
 ---
+
+## Contact Dryad
+
+**Level:** 3
+
+**Duration:** Until dispelled
+
+You must spend 1 hour casting this spell in an old area filled with wilderness. You contact a nature spirit, a dryad. This spirit is intelligent and is loyal to you and your cause. It will fight with you until it is defeated. As long as the spirit's homeland was not destroyed, you can cast this spell again as an action to resummon the spirit. The spirit uses the statistics listed below.
+
+>**Dryad Spirit**
+>*Level 5 Medium Spirit*
+>
+>**AC:** 16
+>
+>**HP:** 30
+>
+>**Tests:** +2
+>
+>**Speed:** 30 ft., fly
+>
+>**Initiative 15: Thorn Whip.** Melee attack, +6 to hit. 2d6 slashing damage, and the target is grappled until after its next turn.
+
+---
+
+```{=latex}
+\newpage
+```
 
 ## Cure Wounds
 
@@ -237,10 +267,6 @@ The damage increases to 3d10 piercing damage if you use a level 2 slot and 4d10 
 
 ---
 
-```{=latex}
-\newpage
-```
-
 ## Levitate
 
 **Level:** 2
@@ -269,10 +295,6 @@ An object you touch sheds dim light in a 30-foot radius and Dim Light for an add
 
 ---
 
-```{=latex}
-\newpage
-```
-
 ## Lightning Bolt
 
 **Level:** 3
@@ -292,6 +314,10 @@ You can make ranged spell attacks against up to three targets. The damage is 6d1
 This spell repairs a single break or tear in an object you touch. If the break or tear is no larger than 1 foot in any dimension, you mend it, leaving no trace of the former damage.
 
 ---
+
+```{=latex}
+\newpage
+```
 
 ## Ray of Frost
 
@@ -347,6 +373,22 @@ Choose a living creature within range that has 0 hit points. It regains 1 hit po
 
 ---
 
+## Speak with Plants
+
+**Level:** 3
+
+**Range:** 30 feet
+
+You imbue plants within 30 feet of you with limited sentience and animation, giving them the ability to communicate with you and follow your simple commands. You can question plants about events in the spell's area within the past day, gaining information about creatures that have passed, weather, and other circumstances.
+
+You can also turn difficult terrain caused by plant growth (such as thickets and undergrowth) into ordinary terrain that lasts for the duration. Or you can turn ordinary terrain where plants are present into difficult terrain that lasts for the duration.
+
+The spell doesn't enable plants to uproot themselves and move about, but they can move their branches, tendrils, and stalks for you.
+
+If a plant-creature is in the area, you can communicate with it as if you shared a common language.
+
+---
+
 ```{=latex}
 \newpage
 ```
@@ -375,10 +417,6 @@ The damage increases to 2d6 at Druid level 5 and 3d6 at Druid level 9.
 
 ---
 
-```{=latex}
-\newpage
-```
-
 ## Wall of Fog
 
 **Level:** 1
@@ -402,10 +440,6 @@ You create a thick, billowing wall of fog that blocks sight and sound. It is one
 This spell grants up to ten willing creatures of your choice within range the ability to breathe underwater until the spell ends. Affected creatures also retain their normal mode of respiration.
 
 ---
-
-```{=latex}
-\newpage
-```
 
 ## Warding Wind
 

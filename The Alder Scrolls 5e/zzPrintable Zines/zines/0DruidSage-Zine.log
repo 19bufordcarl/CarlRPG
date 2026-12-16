@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 23:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  16 DEC 2026 00:38
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -302,15 +302,24 @@ Package pdfpages Warning: Option `nup' not set correctly.
 (pdfpages)                I will continue with `nup=1x2'. Please remember
 (pdfpages)                to set `nup' correctly when using `booklet'.
 
-<DruidSageZine.pdf, id=3, page=1, 614.295pt x 794.97pt>
+<DruidSageZine.pdf, id=3, page=12, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
-<use DruidSageZine.pdf, page 1>
-Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
+<use DruidSageZine.pdf, page 12>
+Package pdftex.def Info: DruidSageZine.pdf , page12 used on input line 7.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
 File: DruidSageZine.pdf Graphic file (type pdf)
-<use DruidSageZine.pdf, page 1>
-Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
+<use DruidSageZine.pdf, page 12>
+Package pdftex.def Info: DruidSageZine.pdf , page12 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: DruidSageZine.pdf Graphic file (type pdf)
+<use DruidSageZine.pdf, page 12>
+Package pdftex.def Info: DruidSageZine.pdf , page12 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: DruidSageZine.pdf Graphic file (type pdf)
+<use DruidSageZine.pdf, page 12>
+Package pdftex.def Info: DruidSageZine.pdf , page12 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+<DruidSageZine.pdf, id=4, page=1, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 1>
 Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
@@ -320,12 +329,8 @@ File: DruidSageZine.pdf Graphic file (type pdf)
 Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: DruidSageZine.pdf Graphic file (type pdf)
-<use DruidSageZine.pdf, page 1>
-Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
-(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-File: DruidSageZine.pdf Graphic file (type pdf)
-<use DruidSageZine.pdf, page 1>
-Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
+<use DruidSageZine.pdf, page 12>
+Package pdftex.def Info: DruidSageZine.pdf , page12 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 1>
@@ -335,8 +340,8 @@ Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
 
 
  <./DruidSageZine.pdf{C:/Users/carld/AppData/Local/MiKTeX/fonts/map/pdftex/pdft
-ex.map}>]
-<DruidSageZine.pdf, id=16, page=2, 614.295pt x 794.97pt>
+ex.map}> <./DruidSageZine.pdf>]
+<DruidSageZine.pdf, id=26, page=2, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 2>
 Package pdftex.def Info: DruidSageZine.pdf , page2 used on input line 7.
@@ -345,30 +350,36 @@ File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 2>
 Package pdftex.def Info: DruidSageZine.pdf , page2 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+<DruidSageZine.pdf, id=27, page=11, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
-<use DruidSageZine.pdf, page 1>
-Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
+<use DruidSageZine.pdf, page 11>
+Package pdftex.def Info: DruidSageZine.pdf , page11 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: DruidSageZine.pdf Graphic file (type pdf)
-<use DruidSageZine.pdf, page 1>
-Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
+<use DruidSageZine.pdf, page 11>
+Package pdftex.def Info: DruidSageZine.pdf , page11 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 2>
 Package pdftex.def Info: DruidSageZine.pdf , page2 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: DruidSageZine.pdf Graphic file (type pdf)
+<use DruidSageZine.pdf, page 11>
+Package pdftex.def Info: DruidSageZine.pdf , page11 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
  [2
 
- <./DruidSageZine.pdf>]
+ <./DruidSageZine.pdf> <./DruidSageZine.pdf>]
+<DruidSageZine.pdf, id=37, page=10, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
-<use DruidSageZine.pdf, page 1>
-Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
+<use DruidSageZine.pdf, page 10>
+Package pdftex.def Info: DruidSageZine.pdf , page10 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: DruidSageZine.pdf Graphic file (type pdf)
-<use DruidSageZine.pdf, page 1>
-Package pdftex.def Info: DruidSageZine.pdf , page1 used on input line 7.
+<use DruidSageZine.pdf, page 10>
+Package pdftex.def Info: DruidSageZine.pdf , page10 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<DruidSageZine.pdf, id=26, page=3, 614.295pt x 794.97pt>
+<DruidSageZine.pdf, id=38, page=3, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 3>
 Package pdftex.def Info: DruidSageZine.pdf , page3 used on input line 7.
@@ -376,6 +387,10 @@ Package pdftex.def Info: DruidSageZine.pdf , page3 used on input line 7.
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 3>
 Package pdftex.def Info: DruidSageZine.pdf , page3 used on input line 7.
+(pdftex.def)             Requested size: 422.72044pt x 547.05pt.
+File: DruidSageZine.pdf Graphic file (type pdf)
+<use DruidSageZine.pdf, page 10>
+Package pdftex.def Info: DruidSageZine.pdf , page10 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 3>
@@ -383,8 +398,8 @@ Package pdftex.def Info: DruidSageZine.pdf , page3 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
  [3
 
- <./DruidSageZine.pdf>]
-<DruidSageZine.pdf, id=30, page=4, 614.295pt x 794.97pt>
+ <./DruidSageZine.pdf> <./DruidSageZine.pdf>]
+<DruidSageZine.pdf, id=42, page=4, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 4>
 Package pdftex.def Info: DruidSageZine.pdf , page4 used on input line 7.
@@ -393,7 +408,7 @@ File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 4>
 Package pdftex.def Info: DruidSageZine.pdf , page4 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<DruidSageZine.pdf, id=31, page=9, 614.295pt x 794.97pt>
+<DruidSageZine.pdf, id=43, page=9, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 9>
 Package pdftex.def Info: DruidSageZine.pdf , page9 used on input line 7.
@@ -413,7 +428,7 @@ Package pdftex.def Info: DruidSageZine.pdf , page9 used on input line 7.
  [4
 
  <./DruidSageZine.pdf> <./DruidSageZine.pdf>]
-<DruidSageZine.pdf, id=44, page=8, 614.295pt x 794.97pt>
+<DruidSageZine.pdf, id=50, page=8, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 8>
 Package pdftex.def Info: DruidSageZine.pdf , page8 used on input line 7.
@@ -422,7 +437,7 @@ File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 8>
 Package pdftex.def Info: DruidSageZine.pdf , page8 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<DruidSageZine.pdf, id=45, page=5, 614.295pt x 794.97pt>
+<DruidSageZine.pdf, id=51, page=5, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 5>
 Package pdftex.def Info: DruidSageZine.pdf , page5 used on input line 7.
@@ -442,7 +457,7 @@ Package pdftex.def Info: DruidSageZine.pdf , page5 used on input line 7.
  [5
 
  <./DruidSageZine.pdf> <./DruidSageZine.pdf>]
-<DruidSageZine.pdf, id=49, page=6, 614.295pt x 794.97pt>
+<DruidSageZine.pdf, id=55, page=6, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 6>
 Package pdftex.def Info: DruidSageZine.pdf , page6 used on input line 7.
@@ -451,7 +466,7 @@ File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 6>
 Package pdftex.def Info: DruidSageZine.pdf , page6 used on input line 7.
 (pdftex.def)             Requested size: 422.72044pt x 547.05pt.
-<DruidSageZine.pdf, id=50, page=7, 614.295pt x 794.97pt>
+<DruidSageZine.pdf, id=56, page=7, 614.295pt x 794.97pt>
 File: DruidSageZine.pdf Graphic file (type pdf)
 <use DruidSageZine.pdf, page 7>
 Package pdftex.def Info: DruidSageZine.pdf , page7 used on input line 7.
@@ -477,20 +492,20 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 6311 strings out of 467392
- 131903 string characters out of 5405638
+ 6320 strings out of 467392
+ 132221 string characters out of 5405638
  670017 words of memory out of 5000000
- 35648 multiletter control sequences out of 15000+600000
+ 35657 multiletter control sequences out of 15000+600000
  629889 words of font info for 43 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,17n,107p,11247b,478s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,17n,107p,11247b,476s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on DruidSage-Zine.pdf (6 pages, 2027828 bytes).
+Output written on DruidSage-Zine.pdf (6 pages, 3188708 bytes).
 PDF statistics:
- 58 PDF objects out of 1000 (max. 8388607)
+ 64 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 56 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 71 words of extra memory for PDF output out of 10000 (max. 10000000)
 

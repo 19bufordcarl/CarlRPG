@@ -41,8 +41,24 @@ Sage}
 \date{}
 \maketitle
 
+\clearpage
+\pagestyle{empty}
+\twocolumn
+\input{0DruidSageZine-cheatsheet}
+\onecolumn
+\pagestyle{plain}
+\clearpage
 
 
+\clearpage
+\thispagestyle{empty}
+\begin{center}
+\vspace*{\fill}
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{oseDruid2.png}\par
+\vspace{0.4cm}
+{\itshape Animals are a druid's most trusted allies.}\par
+\vspace*{\fill}
+\end{center}
 
 \clearpage
 \twocolumn
@@ -223,8 +239,6 @@ Nature}\label{level-3-defender-of-nature}
 
 You add your Damage Bonus to the damage you deal with any Druid cantrip.
 
-\newpage
-
 \section{Druid Sage Spells}\label{druid-sage-spells}
 
 \emph{Random spell generation optional.}
@@ -260,6 +274,8 @@ Cantrip
 *You gain this cantrip via the Sage of Nature class feature; reroll it
 if you gain it randomly.
 
+\newpage
+
 \subsection{Level 1 Spells}\label{level-1-spells}
 
 \needspace{13\baselineskip}
@@ -272,7 +288,7 @@ if you gain it randomly.
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8235}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-d4
+d6
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Level 1
 \end{minipage} \\
@@ -300,7 +316,7 @@ Level 1
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8500}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-d4
+d6
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Level 2
 \end{minipage} \\
@@ -316,33 +332,35 @@ Level 2
 \end{table}
 }
 
-\newpage
-
 \subsection{Level 3 Spells}\label{level-3-spells}
 
-\needspace{9\baselineskip}
+\needspace{13\baselineskip}
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{table}[!htbp]
 \centering
 \begin{tabular}{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1667}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8333}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8500}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-d4
+d6
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Level 3
 \end{minipage} \\
 \midrule\noalign{}
-1 & Fly \\
-2 & Lightning Bolt \\
-3 & Revivify \\
-4 & Water Breathing \\
+1 & Contact Dryad \\
+2 & Fly \\
+3 & Lightning Bolt \\
+4 & Revivify \\
+5 & Speak with Plants \\
+6 & Water Breathing \\
 \bottomrule\noalign{}
 \end{tabular}
 \end{table}
 }
+
+\newpage
 
 \subsection{Augury}\label{augury}
 
@@ -352,6 +370,36 @@ You receive an omen from mystical forces about the results of a course
 of action that you plan to take within the next 30 minutes. The DM
 chooses whether to answer weal, woe, or a mix of the two, depending on
 the most likely outcome of the action.
+
+\subsection{Contact Dryad}\label{contact-dryad}
+
+\textbf{Level:} 3
+
+\textbf{Duration:} Until dispelled
+
+You must spend 1 hour casting this spell in an old area filled with
+wilderness. You contact a nature spirit, a dryad. This spirit is
+intelligent and is loyal to you and your cause. It will fight with you
+until it is defeated. As long as the spirit's homeland was not
+destroyed, you can cast this spell again as an action to resummon the
+spirit. The spirit uses the statistics listed below.
+
+\begin{quote}
+\textbf{Dryad Spirit} \emph{Level 5 Medium Spirit}
+
+\textbf{AC:} 16
+
+\textbf{HP:} 30
+
+\textbf{Tests:} +2
+
+\textbf{Speed:} 30 ft., fly
+
+\textbf{Initiative 15: Thorn Whip.} Melee attack, +6 to hit. 2d6
+slashing damage, and the target is grappled until after its next turn.
+\end{quote}
+
+\newpage
 
 \subsection{Cure Wounds}\label{cure-wounds}
 
@@ -439,8 +487,6 @@ one.
 The damage increases to 3d10 piercing damage if you use a level 2 slot
 and 4d10 piercing damage if you use a level 3 slot.
 
-\newpage
-
 \subsection{Levitate}\label{levitate}
 
 \textbf{Level:} 2
@@ -475,8 +521,6 @@ still aloft.
 An object you touch sheds dim light in a 30-foot radius and Dim Light
 for an additional 20 feet. The spell ends if you cast it again.
 
-\newpage
-
 \subsection{Lightning Bolt}\label{lightning-bolt}
 
 \textbf{Level:} 3
@@ -497,6 +541,8 @@ attack one. If the attack misses, the target takes half damage.
 This spell repairs a single break or tear in an object you touch. If the
 break or tear is no larger than 1 foot in any dimension, you mend it,
 leaving no trace of the former damage.
+
+\newpage
 
 \subsection{Ray of Frost}\label{ray-of-frost}
 
@@ -552,6 +598,29 @@ visible.
 Choose a living creature within range that has 0 hit points. It regains
 1 hit point.
 
+\subsection{Speak with Plants}\label{speak-with-plants}
+
+\textbf{Level:} 3
+
+\textbf{Range:} 30 feet
+
+You imbue plants within 30 feet of you with limited sentience and
+animation, giving them the ability to communicate with you and follow
+your simple commands. You can question plants about events in the
+spell's area within the past day, gaining information about creatures
+that have passed, weather, and other circumstances.
+
+You can also turn difficult terrain caused by plant growth (such as
+thickets and undergrowth) into ordinary terrain that lasts for the
+duration. Or you can turn ordinary terrain where plants are present into
+difficult terrain that lasts for the duration.
+
+The spell doesn't enable plants to uproot themselves and move about, but
+they can move their branches, tendrils, and stalks for you.
+
+If a plant-creature is in the area, you can communicate with it as if
+you shared a common language.
+
 \newpage
 
 \subsection{Spike Growth}\label{spike-growth}
@@ -584,8 +653,6 @@ creature up to 10 feet closer to you.
 
 The damage increases to 2d6 at Druid level 5 and 3d6 at Druid level 9.
 
-\newpage
-
 \subsection{Wall of Fog}\label{wall-of-fog}
 
 \textbf{Level:} 1
@@ -610,8 +677,6 @@ range when you create it.
 This spell grants up to ten willing creatures of your choice within
 range the ability to breathe underwater until the spell ends. Affected
 creatures also retain their normal mode of respiration.
-
-\newpage
 
 \subsection{Warding Wind}\label{warding-wind}
 

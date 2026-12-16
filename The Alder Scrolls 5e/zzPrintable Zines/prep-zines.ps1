@@ -57,9 +57,9 @@ $Classes = [ordered]@{
     }
     "Druid, Sage" = @{
         Title = "Druid Sage"; Tagline = ""
-        CoverArt = "lizardDruid.jpg"; SplashArt = ""; SplashArtCaption = ""
+        CoverArt = "lizardDruid.jpg"; SplashArt = "oseDruid2.png"; SplashArtCaption = "Animals are a druid's most trusted allies."
         EndArt = "oseDruid.png"; EndArtCaption = "The sage druids are guardians of the natural world."
-        CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
+        CheatSheetCover = "TwoPager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Druid, Shifter" = @{
         Title = "Druid Shifter"; Tagline = ""

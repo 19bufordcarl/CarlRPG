@@ -285,9 +285,7 @@ The force is incapable of moving objects, opening doors, and so on. The damage f
 >
 >**Tests:** +0
 >
->**Spd:** 40
->
->**XP:** 0
+>**Speed:** 40
 >
 >**Initiative 20: Phantasmal Strike.** Melee attack, +4 to hit. 2d6 psychic damage, and the target is either goaded for 1 round or it is pushed 10 feet.
 
@@ -386,9 +384,7 @@ The force is incapable of moving objects, opening doors, and so on. The damage f
 >
 >**Tests:** +0
 >
->**Spd:** 30
->
->**XP:** 0
+>**Speed:** 30
 >
 >**Skirmisher.** Can dash without using an action.
 >
@@ -447,9 +443,7 @@ The force is incapable of moving objects, opening doors, and so on. The damage f
 >
 >**Tests:** +2
 >
->**Spd:** 40 ft., fly
->
->**XP:** 0
+>**Speed:** 40 ft., fly
 >
 >**Initiative 20: Phantasmal Strike.** Melee attack, +6 to hit. 2d8 psychic damage, and the target is either goaded or frightened until after its next turn.
 
