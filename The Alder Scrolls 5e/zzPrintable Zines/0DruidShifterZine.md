@@ -2,7 +2,7 @@
 title: Druid Shifter
 author: Class Handbook
 tagline: 
-coverart: elk.jpg
+coverart: wolf.jpg
 splashart: 
 splashart-caption: 
 endart: malfurion.jpg

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 20:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 23:37
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1272,13 +1272,11 @@ LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
 (Font)              Font shape `T1/pbk/l/it' tried instead on input line 238.
  [6
 
-] [7] [8] [9] [10] [11
-
-]
+] [7] [8] [9] [10] [11]
 <mageThief.jpg, id=45, 416.55624pt x 584.1825pt>
 File: mageThief.jpg Graphic file (type jpg)
 <use mageThief.jpg>
-Package pdftex.def Info: mageThief.jpg  used on input line 745.
+Package pdftex.def Info: mageThief.jpg  used on input line 749.
 (pdftex.def)             Requested size: 354.12144pt x 496.64659pt.
  [12
 
@@ -1301,7 +1299,7 @@ Here is how much of TeX's memory you used:
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on IllusionistZine.pdf (12 pages, 1212896 bytes).
+Output written on IllusionistZine.pdf (12 pages, 1212878 bytes).
 PDF statistics:
  64 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)

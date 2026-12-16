@@ -63,7 +63,7 @@ $Classes = [ordered]@{
     }
     "Druid, Shifter" = @{
         Title = "Druid Shifter"; Tagline = ""
-        CoverArt = "elk.jpg"; SplashArt = ""; SplashArtCaption = ""
+        CoverArt = "wolf.jpg"; SplashArt = ""; SplashArtCaption = ""
         EndArt = "malfurion.jpg"; EndArtCaption = "Nature shall rise against you."
         CheatSheetCover = "TwoPager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
@@ -164,9 +164,9 @@ $Classes = [ordered]@{
         CheatSheetCover = "TwoPager"; CheatSheetStart = ""; CheatSheetEnd = ""
     }
     "Wizard" = @{
-        Title = "Wizard"; Tagline = "Your trusty class handbook for fantasy gaming."
-        CoverArt = "classicWizard.png"; SplashArt = "spellbook.png"; SplashArtCaption = "Every wizard needs a spellbook."
-        EndArt = "magicBook.jpg"; EndArtCaption = "Does the wizard make the spellbook? Or does the spellbook make the wizard?"
+        Title = "Wizard"; Tagline = ""
+        CoverArt = "classicWizard.png"; SplashArt = ""; SplashArtCaption = ""
+        EndArt = "magicBook.jpg"; EndArtCaption = "Every wizard needs a spellbook."
         CheatSheetCover = ""; CheatSheetStart = ""; CheatSheetEnd = ""
     }
 }

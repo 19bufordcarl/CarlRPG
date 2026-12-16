@@ -64,6 +64,8 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 | 9     | 4   | 3   | 2   |
 | 10    | 4   | 3   | 2   |
 
+<!-- latex: \newpage -->
+
 ## Level 1: Sage of Nature
 
 As a Druid Sage, you know a variety of secret rites and rituals to help mortals coexist with the natural world. You gain the druidcraft cantrip.
@@ -75,6 +77,8 @@ Your druidic magic has taught you how to perform a ritual that allows you to spe
 ## Level 3: Defender of Nature
 
 You add your Damage Bonus to the damage you deal with any Druid cantrip.
+
+<!-- latex: \newpage -->
 
 # Druid Sage Spells
 
@@ -104,8 +108,6 @@ You add your Damage Bonus to the damage you deal with any Druid cantrip.
 | 5   | Thunderwave    |
 | 6   | Wall of Fog    |
 
-<!-- latex: \newpage -->
-
 ## Level 2 Spells
 
 | d4  | Level 2           |
@@ -116,6 +118,8 @@ You add your Damage Bonus to the damage you deal with any Druid cantrip.
 | 4   | See Invisibility  |
 | 5   | Spike Growth      |
 | 6   | Warding Wind      |
+
+<!-- latex: \newpage -->
 
 ## Level 3 Spells
 
@@ -172,8 +176,6 @@ Whispering to the spirits of nature, you cause a minor natural wonder within ran
 
 ---
 
-<!-- latex: \newpage -->
-
 ## Entangle
 
 **Level:** 1
@@ -214,6 +216,8 @@ The damage increases to 3d10 piercing damage if you use a level 2 slot and 4d10 
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Levitate
 
 **Level:** 2
@@ -241,6 +245,8 @@ When the spell ends, the target floats gently to the ground if it is still aloft
 An object you touch sheds dim light in a 30-foot radius and Dim Light for an additional 20 feet. The spell ends if you cast it again.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Lightning Bolt
 
@@ -342,6 +348,8 @@ The damage increases to 2d6 at Druid level 5 and 3d6 at Druid level 9.
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Wall of Fog
 
 **Level:** 1
@@ -365,6 +373,8 @@ You create a thick, billowing wall of fog that blocks sight and sound. It is one
 This spell grants up to ten willing creatures of your choice within range the ability to breathe underwater until the spell ends. Affected creatures also retain their normal mode of respiration.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Warding Wind
 

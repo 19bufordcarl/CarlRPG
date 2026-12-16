@@ -49,6 +49,8 @@ You have a spellbook that contains all your known spells. You start with three l
 
 You regain all expended spell slots when you finish a long rest. Once per day, you may regain 1 expended spell slot when you finish a short rest.
 
+<!-- latex: \newpage -->
+
 ## Spell Slots by Level
 
 | Level | 1   | 2   | 3   |
@@ -64,11 +66,13 @@ You regain all expended spell slots when you finish a long rest. Once per day, y
 | 9     | 4   | 3   | 2   |
 | 10    | 4   | 3   | 2   |
 
-## Wizard Spells
+<!-- latex: \clearpage -->
 
-The tables are numbered to allow quick generation of spells known for a new character.
+# Wizard Spells
 
-### Cantrips
+*Random spell generation optional.*
+
+## Cantrips
 
 | d6  | Cantrip          |
 | --- | ---------------- |
@@ -79,7 +83,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 5   | Prestidigitation |
 | 6   | Ray of Frost     |
 
-### Level 1 Spells
+## Level 1 Spells
 
 | d10 | Level 1              |
 | --- | -------------------- |
@@ -94,7 +98,9 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 9   | Magic Missile        |
 | 10  | Thunderwave          |
 
-### Level 2 Spells
+<!-- latex: \newpage -->
+
+## Level 2 Spells
 
 | d8  | Level 2          |
 | --- | ---------------- |
@@ -107,7 +113,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 7   | Scorching Ray    |
 | 8   | See Invisibility |
 
-### Level 3 Spells
+## Level 3 Spells
 
 | d8  | Level 3         |
 | --- | --------------- |
@@ -120,9 +126,7 @@ The tables are numbered to allow quick generation of spells known for a new char
 | 7   | Speak with Dead |
 | 8   | Water Breathing |
 
-# Wizard Spell List
-
-Spells descriptions are listed below.
+<!-- latex: \clearpage -->
 
 ---
 
@@ -225,6 +229,8 @@ The changes wrought by this spell fail to hold up to physical inspection.
 An observer can notice this is an illusion with a successful Investigation check against your spell save DC.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Dispel Magic
 
@@ -366,6 +372,8 @@ An object you touch sheds dim light in a 30-foot radius and Dim Light for an add
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Lightning Bolt
 
 **Level:** 3
@@ -389,6 +397,8 @@ You touch a creature. Until the spell ends, the target has an AC of 13 if its AC
 If you cast this spell with a level 2 slot, the AC is 14, and with a level 3 slot the AC is 15.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Mage Hand
 
@@ -420,6 +430,8 @@ The damage increases to 2d4 + 2 force damage if you use a level 2 slot and 3d4 +
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Minor Illusion
 
 **Level:** Cantrip
@@ -437,6 +449,8 @@ A creature can determine that it is an illusion with a successful Investigation 
 **Image.** An image you create cannot be larger than a 5-foot cube or a size Medium creature. The image can't create sound, light, smell, or any other sensory effect. Physical interaction with the image reveals it to be an illusion.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Mirror Image
 
@@ -463,6 +477,8 @@ A creature is unaffected by this spell if it cannot see or can use other senses 
 Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space you can see. Casting this spell does not use your action.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Prestidigitation
 
@@ -527,6 +543,8 @@ Until the spell ends, you can ask the spirit of the corpse up to five questions.
 The dead often demand a service in return for the information they provide. If you accept such a deal, you cannot cast this spell again until you complete the task or make a good faith effort to do so.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Thunderwave
 

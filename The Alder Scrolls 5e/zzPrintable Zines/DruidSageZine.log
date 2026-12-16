@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 21:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.11)  15 DEC 2026 23:42
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1257,27 +1257,23 @@ LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <8> not available
 
 
 
+] [3
+
 ]
 LaTeX Font Info:    Font shape `T1/pbk/m/it' in size <12> not available
-(Font)              Font shape `T1/pbk/l/it' tried instead on input line 226.
- [3
-
-] [4]
-Underfull \vbox (badness 1648) has occurred while \output is active []
-
- [5]
-[6]
+(Font)              Font shape `T1/pbk/l/it' tried instead on input line 230.
+ [4] [5] [6] [7]
 LaTeX Font Info:    Font shape `T1/pbk/m/n' in size <10> not available
-(Font)              Font shape `T1/pbk/l/n' tried instead on input line 623.
+(Font)              Font shape `T1/pbk/l/n' tried instead on input line 633.
 LaTeX Font Info:    Font shape `TS1/pbk/m/n' in size <10> not available
-(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 623.
- [7]
-<oseDruid.png, id=31, 552.56438pt x 479.54156pt>
+(Font)              Font shape `TS1/pbk/l/n' tried instead on input line 633.
+ [8]
+<oseDruid.png, id=34, 552.56438pt x 479.54156pt>
 File: oseDruid.png Graphic file (type png)
 <use oseDruid.png>
-Package pdftex.def Info: oseDruid.png  used on input line 643.
+Package pdftex.def Info: oseDruid.png  used on input line 653.
 (pdftex.def)             Requested size: 354.12144pt x 307.32263pt.
- [8
+ [9
 
 
  <./oseDruid.png>] (DruidSageZine.aux)
@@ -1287,20 +1283,20 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26786 strings out of 467392
- 570454 string characters out of 5405638
- 1042852 words of memory out of 5000000
- 55465 multiletter control sequences out of 15000+600000
+ 26788 strings out of 467392
+ 570495 string characters out of 5405638
+ 1042897 words of memory out of 5000000
+ 55467 multiletter control sequences out of 15000+600000
  658472 words of font info for 162 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 136i,17n,156p,1012b,867s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 136i,17n,156p,1012b,861s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.
 pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkl8
 a.pfb><C:/Users/carld/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubk
 li8a.pfb>
-Output written on DruidSageZine.pdf (8 pages, 2021127 bytes).
+Output written on DruidSageZine.pdf (9 pages, 2022070 bytes).
 PDF statistics:
- 52 PDF objects out of 1000 (max. 8388607)
+ 55 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  54807 words of extra memory for PDF output out of 61914 (max. 10000000)
 

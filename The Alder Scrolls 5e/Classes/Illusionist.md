@@ -396,6 +396,8 @@ The force is incapable of moving objects, opening doors, and so on. The damage f
 
 ---
 
+<!-- latex: \newpage -->
+
 ## Prestidigitation
 
 **Level:** Cantrip
@@ -452,6 +454,8 @@ The force is incapable of moving objects, opening doors, and so on. The damage f
 >**Initiative 20: Phantasmal Strike.** Melee attack, +6 to hit. 2d8 psychic damage, and the target is either goaded or frightened until after its next turn.
 
 ---
+
+<!-- latex: \newpage -->
 
 ## Wall of Fog
 
